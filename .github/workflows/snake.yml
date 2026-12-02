@@ -8,6 +8,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: profile-main-push
+  cancel-in-progress: false
+
 jobs:
   generate:
     runs-on: ubuntu-latest
@@ -44,5 +48,6 @@ jobs:
           git add assets/snake-dark.svg assets/snake-light.svg README.md
           if ! git diff --cached --quiet; then
             git commit -m "chore: update contribution snake SVGs [skip ci]"
+            git pull --rebase origin main
             git push
           fi
