@@ -121,7 +121,7 @@ Cybersecurity undergraduate (`B.Tech–M.Tech CSE-CyberSecurity`, 2025–2030) a
 
 </details>
 
-<!-- SNAKE_BLOCK_START
+<!-- SNAKE_BLOCK_START -->
 ---
 
 ## GitHub Activity
@@ -135,7 +135,7 @@ Cybersecurity undergraduate (`B.Tech–M.Tech CSE-CyberSecurity`, 2025–2030) a
 </picture>
 
 </div>
-SNAKE_BLOCK_END -->
+<!-- SNAKE_BLOCK_END -->
 
 <!-- METRICS_BLOCK_START
 <div align="center">
