@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="32" viewBox="0 0 860 32" role="img" aria-label="Samurai katana slash section divider">
+  <defs>
+    <linearGradient id="katana_light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c1121f" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#c1121f"/>
+      <stop offset="75%" stop-color="#e63946"/>
+      <stop offset="100%" stop-color="#111827" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      @media (prefers-reduced-motion: no-preference) {
+        @keyframes bladeSweep {
+          0% { stroke-dashoffset: 840; opacity: 0.3; }
+          30% { stroke-dashoffset: 0; opacity: 1; }
+          85% { stroke-dashoffset: 0; opacity: 0.85; }
+          100% { stroke-dashoffset: -840; opacity: 0.3; }
+        }
+        @keyframes sparkRun {
+          0% { transform: translateX(0); opacity: 0; }
+          8% { opacity: 1; }
+          32% { transform: translateX(780px); opacity: 1; }
+          40%, 100% { transform: translateX(780px); opacity: 0; }
+        }
+        .blade { stroke-dasharray: 840; animation: bladeSweep 7s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+        .spark { animation: sparkRun 7s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .petal-anim { display: none; }
+      }
+    </style>
+  </defs>
+  <line x1="20" y1="16" x2="840" y2="16" stroke="#d6cfc7" stroke-width="1"/>
+  <path class="blade" d="M 30 18 Q 430 13 830 15" fill="none" stroke="url(#katana_light)" stroke-width="2.6" stroke-linecap="round"/>
+  <g class="spark">
+    <polygon points="36,16 44,10 42,16 49,17 42,19 44,23 36,18 28,17" fill="#e63946"/>
+  </g>
+</svg>

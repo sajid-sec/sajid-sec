@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="106" viewBox="0 0 860 106" role="img" aria-label="Footer quote: Detect anomalies in the noise, verify trust in the chain.">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      @media (prefers-reduced-motion: reduce) {
+        .petal-anim { display: none; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .petal-anim { display: none; }
+      }
+    </style>
+  </defs>
+  <rect width="860" height="106" rx="10" fill="#faf7f2" stroke="#d6cfc7" stroke-width="1.2"/>
+  <rect x="0" y="0" width="860" height="3" rx="1.5" fill="#c1121f"/>
+  <g class="petal-anim">
+    <path d="M 70 -13.9 C 74.2 -11.4, 75.1 -4.6, 70 -2.0 C 64.9 -4.6, 65.8 -11.4, 70 -13.9 Z" fill="#e63946" opacity="0.6">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 26,135" dur="8.5s" begin="0s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.75;0.75;0" dur="8.5s" begin="0s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 190 -14.9 C 193.5 -12.8, 194.2 -7.2, 190 -5.1 C 185.8 -7.2, 186.5 -12.8, 190 -14.9 Z" fill="#e63946" opacity="0.6">
+      <animateTransform attributeName="transform" type="translate" values="0,0; -22,135" dur="9.5s" begin="1.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.75;0.75;0" dur="9.5s" begin="1.6s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 360 -14.3 C 364.5 -11.6, 365.4 -4.4, 360 -1.7 C 354.6 -4.4, 355.5 -11.6, 360 -14.3 Z" fill="#e63946" opacity="0.6">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 30,135" dur="10s" begin="0.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.75;0.75;0" dur="10s" begin="0.8s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 540 -17.2 C 543.8 -15.0, 544.5 -9.0, 540 -6.8 C 535.5 -9.0, 536.2 -15.0, 540 -17.2 Z" fill="#e63946" opacity="0.6">
+      <animateTransform attributeName="transform" type="translate" values="0,0; -24,135" dur="9s" begin="2.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.75;0.75;0" dur="9s" begin="2.5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 710 -13.9 C 714.2 -11.4, 715.1 -4.6, 710 -2.0 C 704.9 -4.6, 705.8 -11.4, 710 -13.9 Z" fill="#e63946" opacity="0.6">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 22,135" dur="8.8s" begin="1.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.75;0.75;0" dur="8.8s" begin="1.2s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 800 -14.9 C 803.5 -12.8, 804.2 -7.2, 800 -5.1 C 795.8 -7.2, 796.5 -12.8, 800 -14.9 Z" fill="#e63946" opacity="0.6">
+      <animateTransform attributeName="transform" type="translate" values="0,0; -18,135" dur="9.2s" begin="3.1s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.75;0.75;0" dur="9.2s" begin="3.1s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <rect x="28" y="34" width="32" height="32" rx="4" fill="#c1121f"/>
+  <text x="44" y="56" text-anchor="middle" fill="#faf7f2" font-size="16" font-weight="700" class="sans">守</text>
+  <text x="430" y="48" text-anchor="middle" fill="#111827" font-size="14.5" font-weight="700" class="mono">"Detect anomalies in the noise, verify trust in the chain."</text>
+  <text x="430" y="74" text-anchor="middle" fill="#4b5563" font-size="11.5" class="mono">sajid-sec · Samurai Ink Theme · Credit: sakuga-vfx (MIT)</text>
+</svg>

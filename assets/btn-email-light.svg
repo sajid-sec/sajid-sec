@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="44" viewBox="0 0 210 44" role="img" aria-label="EMAIL">
+  <rect x="1.5" y="1.5" width="207" height="41" rx="7" fill="#ffffff" stroke="#c1121f" stroke-width="1.6"/>
+  <rect x="1.5" y="1.5" width="42" height="41" rx="7" fill="#c1121f"/>
+  <text x="22.5" y="27" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" font-weight="800">@</text>
+  <text x="125.0" y="27" text-anchor="middle" fill="#111827" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700">EMAIL</text>
+</svg>
