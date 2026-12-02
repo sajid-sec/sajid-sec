@@ -26,16 +26,16 @@ def make_badge_svg(
     accent = "#B83A45" if dark else "#A52D3A"
     secondary = "#687C80" if dark else "#64777A"
 
-    f_word = "findings" if findings != 1 else "finding"
-    line1 = f"ChainSentry scan of {targets_label}"
-    line2 = f"{scanned} packages, {findings} {f_word} ({high} high, {medium} medium, {low} low) · OSV.dev + Levenshtein + PyPI"
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="860" height="76" viewBox="0 0 860 76" role="img" aria-label="{line1}: {scanned} packages, {findings} {f_word} ({high} high, {medium} medium), updated {updated}">
+    f_word = "flagged"
+    line1 = f"ChainSentry scan: {targets_label}"
+    line2 = f"{scanned} package entries scanned — {findings} {f_word} ({high} HIGH, {medium} MEDIUM), {low} LOW · OSV.dev + Levenshtein + PyPI"
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="860" height="76" viewBox="0 0 860 76" role="img" aria-label="{line1}: {scanned} package entries scanned, {findings} flagged ({high} high, {medium} medium), {low} low, updated {updated}">
   <rect width="860" height="76" rx="5" fill="{bg}" stroke="{border}" stroke-width="1"/>
   <rect x="8" y="8" width="844" height="60" rx="4" fill="{surface}" stroke="{border}" stroke-width="1"/>
   <rect x="8" y="8" width="4" height="60" fill="{accent}"/>
   <text x="26" y="33" fill="{text_hi}" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700">{line1}</text>
   <text x="836" y="33" text-anchor="end" fill="{primary}" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">{updated}</text>
-  <text x="26" y="54" fill="{secondary}" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">{line2}</text>
+  <text x="26" y="54" fill="{secondary}" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8">{line2}</text>
 </svg>
 """
 

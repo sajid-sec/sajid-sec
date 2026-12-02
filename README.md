@@ -28,11 +28,11 @@
   </picture>
 </a>
 &nbsp;
-<a href="https://sajid-sec.github.io/sajid-sec/#hire-me">
+<a href="https://www.linkedin.com/in/sajid-ali-ansari-466644288">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/kinetic-badge-hire.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/kinetic-badge-hire-light.svg" />
-    <img alt="Open to SOC Analyst and detection engineering roles" src="./assets/kinetic-badge-hire.svg" width="205" />
+    <img alt="Open to SOC Analyst and detection engineering roles (LinkedIn)" src="./assets/kinetic-badge-hire.svg" width="205" />
   </picture>
 </a>
 
@@ -133,13 +133,13 @@ I'm a cybersecurity student at **UPSIFS Lucknow** (affiliated with **NFSU Gandhi
   <source media="(prefers-color-scheme: dark)" srcset="./assets/chainsentry-badge.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/chainsentry-badge-light.svg" />
   <img
-    alt="ChainSentry scan of ChainSentry/requirements.txt and Skewsentry/requirements.txt: 36 packages, 7 findings (3 high, 4 medium)"
+    alt="ChainSentry scan of ChainSentry/requirements.txt and Skewsentry/requirements.txt: 36 package entries scanned, 7 flagged (3 high, 4 medium), and 29 low risk"
     src="./assets/chainsentry-badge.svg"
     width="100%"
   />
 </picture>
 
-<sub>ChainSentry scan of <code>ChainSentry/requirements.txt</code> + <code>Skewsentry/requirements.txt</code>: 36 packages, 7 findings (3 high, 4 medium).</sub>
+<sub>ChainSentry scan of <code>ChainSentry/requirements.txt</code> + <code>Skewsentry/requirements.txt</code>: 36 package entries scanned — 7 flagged (3 high, 4 medium) and 29 low risk.</sub>
 
 <br/><br/>
 
@@ -216,14 +216,6 @@ METRICS_BLOCK_END -->
 
 <div align="center">
 
-<a href="https://sajid-sec.github.io/sajid-sec/">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/kinetic-btn-experience.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/kinetic-btn-experience-light.svg" />
-    <img alt="View portfolio page with interactive sakuga-vfx controls" src="./assets/kinetic-btn-experience.svg" width="270" />
-  </picture>
-</a>
-&nbsp;
 <a href="https://www.linkedin.com/in/sajid-ali-ansari-466644288">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/kinetic-btn-linkedin.svg" />

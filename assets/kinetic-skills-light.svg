@@ -13,8 +13,8 @@
     <rect x="16" y="46" width="3" height="104" fill="#A52D3A"/>
     <text x="32" y="70" fill="#A52D3A" font-size="12.5" font-weight="700" class="sans">Detection &amp; SIEM</text>
     <line x1="32" y1="80" x2="408" y2="80" stroke="#CFC9BD" stroke-width="1"/>
-    <text x="32" y="100" fill="#171719" font-size="11.5" class="mono">Splunk · Google Chronicle · Wazuh · Wireshark ·</text>
-    <text x="32" y="118" fill="#64777A" font-size="11.5" class="mono">tcpdump</text>
+    <text x="32" y="100" fill="#171719" font-size="11.5" class="mono">Splunk · Google Chronicle · Wazuh (Exploratory)</text>
+    <text x="32" y="118" fill="#64777A" font-size="11.5" class="mono">Wireshark · tcpdump</text>
     <text x="32" y="136" fill="#64777A" font-size="11.5" class="mono"></text>
   </g>
   <g>
