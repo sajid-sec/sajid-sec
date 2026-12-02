@@ -1,0 +1,35 @@
+name: Contribution Snake
+
+on:
+  schedule:
+    - cron: "15 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate contribution snake SVGs
+        uses: Platane/snk@v3.5.0
+        with:
+          github_user_name: sajid-sec
+          github_token: ${{ secrets.METRICS_TOKEN || github.token }}
+          outputs: |
+            assets/snake-dark.svg?palette=github-dark&color_snake=#00ff9c
+            assets/snake-light.svg?palette=github-light&color_snake=#0969da
+
+      - name: Commit and push snake SVGs
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add assets/snake-dark.svg assets/snake-light.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update contribution snake SVGs [skip ci]"
+            git push
+          fi

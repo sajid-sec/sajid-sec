@@ -1,0 +1,31 @@
+name: GitHub Metrics
+
+on:
+  schedule:
+    - cron: "0 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate GitHub metrics SVG
+        uses: lowlighter/metrics@v3.34
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: sajid-sec
+          repo: sajid-sec
+          committer_branch: main
+          committer_message: "chore: update GitHub metrics SVG [skip ci]"
+          filename: assets/metrics.svg
+          template: terminal
+          base: header, metadata
+          config_timezone: Asia/Kolkata
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: half-year
+          plugin_languages: yes
+          plugin_languages_limit: 6
+          plugin_lines: yes
