@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="92" viewBox="0 0 860 92" role="img" aria-label="Footer quote: Detect anomalies in the noise, verify trust in the chain.">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect width="860" height="92" rx="5" fill="#101014" stroke="#2D2E35" stroke-width="1"/>
+  <rect x="0" y="0" width="140" height="3" fill="#B83A45"/>
+  <circle cx="816" cy="28" r="3" fill="#B83A45" opacity="0.65"/>
+  <circle cx="828" cy="38" r="1.8" fill="#687C80" opacity="0.65"/>
+  <text x="430" y="42" text-anchor="middle" fill="#E8E0D2" font-size="14" font-weight="700" class="mono">"Detect anomalies in the noise, verify trust in the chain."</text>
+  <text x="430" y="66" text-anchor="middle" fill="#687C80" font-size="11" class="mono">sajid-sec · KINETIC INK · Interactive components credit: finktheartist/sakuga-vfx (MIT)</text>
+</svg>

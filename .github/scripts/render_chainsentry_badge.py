@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render ChainSentry JSON reports into summary JSON and dark/light SVG badges."""
+"""Render ChainSentry JSON reports into summary JSON and KINETIC INK dark/light SVG badges."""
 
 import argparse
 import json
@@ -17,31 +17,25 @@ def make_badge_svg(
     updated: str,
     dark: bool,
 ) -> str:
-    bg = "#0d1117" if dark else "#f6f8fa"
-    card = "#161b22" if dark else "#ffffff"
-    border = "#30363d" if dark else "#d0d7de"
-    text_main = "#e6edf3" if dark else "#1f2328"
-    text_muted = "#8b949e" if dark else "#57606a"
-    accent = "#00ff9c" if dark else "#047857"
-    info = "#58a6ff" if dark else "#0969da"
-    if high > 0:
-        status_color = "#f85149" if dark else "#cf222e"
-    elif medium > 0:
-        status_color = "#e3b341" if dark else "#9a6700"
-    else:
-        status_color = accent
+    bg = "#101014" if dark else "#F0EDE5"
+    surface = "#1B1B20" if dark else "#E5E0D6"
+    border = "#2D2E35" if dark else "#CFC9BD"
+    primary = "#D6D0C4" if dark else "#171719"
+    highlight = "#E8E0D2" if dark else "#FFFFFF"
+    text_hi = "#E8E0D2" if dark else "#171719"
+    accent = "#B83A45" if dark else "#A52D3A"
+    secondary = "#687C80" if dark else "#64777A"
 
     label = "findings" if findings != 1 else "finding"
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="860" height="72" viewBox="0 0 860 72" role="img" aria-label="ChainSentry live audit: Supply chain {findings} {label} across {scanned} packages (HIGH {high}, MEDIUM {medium}, LOW {low}), updated {updated}">
-  <rect width="860" height="72" rx="8" fill="{bg}" stroke="{border}" stroke-width="1.2"/>
-  <rect x="8" y="8" width="844" height="56" rx="6" fill="{card}"/>
-  <rect x="8" y="8" width="4" height="56" rx="2" fill="{status_color}"/>
-  <circle cx="28" cy="27" r="5" fill="{status_color}"/>
-  <text x="42" y="31" fill="{accent}" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700">CHAINSENTRY LIVE AUDIT</text>
-  <text x="235" y="31" fill="{text_main}" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="600">Supply chain: {findings} {label}</text>
-  <text x="440" y="31" fill="{text_muted}" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">({scanned} direct pkgs across public repos)</text>
-  <text x="836" y="31" text-anchor="end" fill="{info}" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">Updated {updated}</text>
-  <text x="42" y="52" fill="{text_muted}" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">Severity breakdown: HIGH {high}  ·  MEDIUM {medium}  ·  LOW {low}  (OSV.dev + Levenshtein + PyPI metadata)</text>
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="860" height="80" viewBox="0 0 860 80" role="img" aria-label="ChainSentry live audit: Supply chain {findings} {label} across {scanned} packages (HIGH {high}, MEDIUM {medium}, LOW {low}), updated {updated}">
+  <rect width="860" height="80" rx="5" fill="{bg}" stroke="{border}" stroke-width="1"/>
+  <rect x="8" y="8" width="844" height="64" rx="4" fill="{surface}" stroke="{border}" stroke-width="1"/>
+  <rect x="8" y="8" width="4" height="64" fill="{accent}"/>
+  <text x="28" y="34" fill="{accent}" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2">CHAINSENTRY // LIVE AUDIT</text>
+  <text x="270" y="34" fill="{text_hi}" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13" font-weight="700">Supply chain: {findings} {label}</text>
+  <text x="462" y="34" fill="{secondary}" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">({scanned} direct pkgs across public repos)</text>
+  <text x="836" y="34" text-anchor="end" fill="{secondary}" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">{updated}</text>
+  <text x="28" y="56" fill="{primary}" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5">HIGH {high}  ·  MEDIUM {medium}  ·  LOW {low}  (OSV.dev API + Levenshtein + PyPI metadata)</text>
 </svg>
 """
 
@@ -87,25 +81,15 @@ def main() -> None:
     )
     (out_dir / "chainsentry-badge.svg").write_text(
         make_badge_svg(
-            findings=findings,
-            high=high,
-            medium=medium,
-            low=low,
-            scanned=scanned,
-            updated=updated,
-            dark=True,
+            findings=findings, high=high, medium=medium, low=low,
+            scanned=scanned, updated=updated, dark=True,
         ),
         encoding="utf-8",
     )
     (out_dir / "chainsentry-badge-light.svg").write_text(
         make_badge_svg(
-            findings=findings,
-            high=high,
-            medium=medium,
-            low=low,
-            scanned=scanned,
-            updated=updated,
-            dark=False,
+            findings=findings, high=high, medium=medium, low=low,
+            scanned=scanned, updated=updated, dark=False,
         ),
         encoding="utf-8",
     )
