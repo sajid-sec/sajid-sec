@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8"/>
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
-  <title>Sajid Ali Ansari (sajid-sec) — KINETIC INK</title>
-  <meta name="description" content="Sajid Ali Ansari (sajid-sec) — Security Engineering, Detection Engineering, and Python security tooling."/>
+  <title>Sajid Ali Ansari (sajid-sec) — Cybersecurity &amp; Detection Engineering</title>
+  <meta name="description" content="Sajid Ali Ansari (sajid-sec) — Cybersecurity student building Python tools for log anomaly detection and supply chain auditing."/>
   <style>
     :root {
       --bg: #101014;
@@ -16,7 +16,6 @@
       --border: #2D2E35;
       --track: #24252C;
 
-      /* sakuga-vfx KINETIC INK dark tokens */
       --sk-card: #1B1B20;
       --sk-ink: #E8E0D2;
       --sk-dim: #687C80;
@@ -45,7 +44,6 @@
       --border: #CFC9BD;
       --track: #D8D2C6;
 
-      /* sakuga-vfx KINETIC INK light tokens */
       --sk-card: #E5E0D6;
       --sk-ink: #171719;
       --sk-dim: #64777A;
@@ -71,17 +69,16 @@
       line-height: 1.55;
       overflow-x: clip;
     }
-    .mono {
-      font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace;
-    }
+    a { color: var(--highlight); }
+    html[data-theme="light"] a { color: var(--primary); }
+    .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace; }
 
     .wrap {
-      max-width: 980px;
+      max-width: 960px;
       margin: 0 auto;
-      padding: 20px 18px 60px;
+      padding: 20px 18px 56px;
     }
 
-    /* Editorial Top Bar */
     .topbar {
       display: flex;
       flex-wrap: wrap;
@@ -93,14 +90,12 @@
       margin-bottom: 24px;
     }
     .topbar-left {
-      font-size: 12px;
+      font-size: 13px;
       font-weight: 700;
-      letter-spacing: 1.6px;
       color: var(--secondary);
     }
-    .topbar-left span { color: var(--accent); }
+    .topbar-left strong { color: var(--accent); }
 
-    /* Custom sumi-e ink-smear theme toggle */
     .ink-switch {
       display: inline-flex;
       align-items: center;
@@ -113,18 +108,15 @@
       cursor: pointer;
       font-size: 11.5px;
       font-weight: 700;
-      letter-spacing: 0.8px;
       transition: transform 0.25s cubic-bezier(0.22, 1.28, 0.36, 1), border-color 0.2s ease;
     }
     .ink-switch:hover { border-color: var(--accent); }
     .ink-switch:active { transform: scaleX(1.08) scaleY(0.92); }
     .ink-track {
-      width: 34px;
-      height: 14px;
+      width: 34px; height: 14px;
       background: var(--track);
       border-radius: 2px;
       position: relative;
-      overflow: hidden;
     }
     .ink-knob {
       position: absolute;
@@ -134,132 +126,93 @@
       border-radius: 1px;
       transition: transform 0.35s cubic-bezier(0.22, 1.28, 0.36, 1);
     }
-    html[data-theme="light"] .ink-knob {
-      transform: translateX(16px);
-    }
+    html[data-theme="light"] .ink-knob { transform: translateX(16px); }
 
-    /* Asymmetrical Hero */
     .hero {
       display: grid;
       grid-template-columns: 1.35fr 0.65fr;
       gap: 20px;
-      align-items: stretch;
-      margin-bottom: 34px;
+      margin-bottom: 32px;
     }
     .hero-main {
       background: var(--surface);
       border: 1px solid var(--border);
       border-top: 3px solid var(--accent);
       border-radius: 5px;
-      padding: 26px 22px;
-    }
-    .eyebrow {
-      font-size: 11px;
-      letter-spacing: 1.6px;
-      color: var(--secondary);
-      font-weight: 700;
-      margin-bottom: 10px;
+      padding: 24px 22px;
     }
     h1 {
-      margin: 0 0 10px;
-      font-size: clamp(1.85rem, 4.5vw, 2.75rem);
+      margin: 0 0 8px;
+      font-size: clamp(1.85rem, 4.5vw, 2.65rem);
       line-height: 1.08;
-      letter-spacing: -0.5px;
       color: var(--highlight);
       animation: smearIn 0.85s cubic-bezier(0.22, 1.28, 0.36, 1) both;
     }
     html[data-theme="light"] h1 { color: var(--primary); }
-
     @keyframes smearIn {
-      0% { opacity: 0; transform: translateX(-34px) skewX(-16deg) scaleX(1.16); }
-      60% { opacity: 1; transform: translateX(5px) skewX(4deg) scaleX(0.98); }
+      0% { opacity: 0; transform: translateX(-30px) skewX(-14deg) scaleX(1.14); }
+      65% { opacity: 1; transform: translateX(4px) skewX(3deg) scaleX(0.99); }
       100% { opacity: 1; transform: translateX(0) skewX(0deg) scaleX(1); }
     }
-
-    .rule-cut {
-      height: 2.5px;
-      width: 100%;
-      max-width: 340px;
-      background: var(--accent);
-      margin: 12px 0 14px;
-    }
-    .subtitle {
-      font-size: 13.5px;
-      font-weight: 700;
-      color: var(--primary);
-      margin-bottom: 14px;
-    }
-    .bio {
-      margin: 0 0 20px;
-      font-size: 0.94rem;
-      color: var(--primary);
-      opacity: 0.9;
-    }
-    .actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      align-items: center;
-    }
+    .rule-cut { height: 2.5px; max-width: 320px; background: var(--accent); margin: 10px 0 12px; }
+    .subtitle { font-size: 13.5px; font-weight: 700; margin-bottom: 12px; }
+    .bio { margin: 0 0 18px; font-size: 0.95rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
 
     .hero-aside {
       background: var(--surface);
       border: 1px solid var(--border);
       border-radius: 5px;
       padding: 18px;
+      position: relative;
+      overflow: hidden;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
-      position: relative;
-      overflow: hidden;
-      min-height: 220px;
+      min-height: 210px;
     }
-    #ink-canvas {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      pointer-events: none;
-    }
-    .aside-meta {
-      position: relative;
-      z-index: 1;
-      display: grid;
-      gap: 10px;
-      font-size: 12px;
-    }
-    .meta-row {
-      padding-top: 8px;
-      border-top: 1px solid var(--border);
-    }
-    .meta-k { color: var(--secondary); font-size: 10.5px; letter-spacing: 1px; }
-    .meta-v { color: var(--primary); font-weight: 700; margin-top: 2px; }
+    #ink-canvas { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+    .aside-meta { position: relative; z-index: 1; display: grid; gap: 10px; font-size: 12.5px; }
+    .meta-row { padding-top: 8px; border-top: 1px solid var(--border); }
+    .meta-k { color: var(--secondary); font-size: 11px; }
+    .meta-v { font-weight: 700; margin-top: 2px; }
 
-    /* Section Heading */
     .sec-head {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 12px;
       border-bottom: 1px solid var(--border);
       padding-bottom: 8px;
-      margin: 34px 0 18px;
+      margin: 34px 0 16px;
     }
     .sec-head h2 {
       margin: 0;
-      font-size: 13px;
-      letter-spacing: 1.6px;
+      font-size: 1.08rem;
       font-weight: 800;
       color: var(--highlight);
     }
     html[data-theme="light"] .sec-head h2 { color: var(--primary); }
-    .sec-idx { color: var(--accent); margin-right: 8px; }
-    .sec-sub { font-size: 11px; color: var(--secondary); }
 
-    /* Asymmetrical Project Grid */
+    .hire-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: 5px;
+      padding: 20px;
+      display: grid;
+      gap: 14px;
+    }
+    .role-pills { display: flex; flex-wrap: wrap; gap: 8px; }
+    .role-pill {
+      padding: 4px 10px;
+      border-radius: 3px;
+      background: var(--bg);
+      border: 1px solid var(--accent);
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .hire-links { display: flex; flex-wrap: wrap; gap: 12px; font-size: 13px; }
+
     .projects {
       display: grid;
-      grid-template-columns: 1.12fr 0.88fr;
+      grid-template-columns: 1.1fr 0.9fr;
       gap: 16px;
     }
     .p-card {
@@ -272,33 +225,20 @@
       gap: 10px;
       position: relative;
     }
-    .p-card::before {
-      content: "";
-      position: absolute;
-      top: 0; left: 0;
-      width: 72px; height: 3px;
-      background: var(--accent);
-    }
-    .p-tag { font-size: 11px; font-weight: 700; color: var(--accent); letter-spacing: 1.1px; }
+    .p-card::before { content: ""; position: absolute; top: 0; left: 0; width: 72px; height: 3px; background: var(--accent); }
+    .p-tag { font-size: 11.5px; font-weight: 700; color: var(--accent); }
     .p-card h3 { margin: 0; font-size: 1.15rem; color: var(--highlight); }
     html[data-theme="light"] .p-card h3 { color: var(--primary); }
-    .p-card p { margin: 0; font-size: 0.9rem; color: var(--primary); opacity: 0.88; flex: 1; }
+    .p-card p { margin: 0; font-size: 0.9rem; flex: 1; }
     .chips { display: flex; flex-wrap: wrap; gap: 6px; }
-    .chip {
-      font-size: 11px;
-      padding: 2px 8px;
-      border-radius: 3px;
-      background: var(--bg);
-      border: 1px solid var(--border);
-    }
+    .chip { font-size: 11px; padding: 2px 8px; border-radius: 3px; background: var(--bg); border: 1px solid var(--border); }
 
-    /* Interactive Sandbox */
     .sandbox {
       background: var(--surface);
       border: 1px solid var(--border);
       border-left: 3px solid var(--accent);
       border-radius: 5px;
-      padding: 22px 18px;
+      padding: 20px 18px;
       display: flex;
       flex-wrap: wrap;
       align-items: center;
@@ -307,7 +247,6 @@
     }
     sakuga-slider { --sk-slider-width: min(260px, 74vw); }
 
-    /* Skills Index */
     .skills-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
@@ -321,38 +260,10 @@
       padding: 14px 16px;
     }
     .skill-block:nth-child(odd) { border-left-color: var(--accent); }
-    .skill-head {
-      display: flex;
-      justify-content: space-between;
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 1px;
-      margin-bottom: 8px;
-      color: var(--secondary);
-    }
-    .skill-block:nth-child(odd) .skill-head span:first-child { color: var(--accent); }
-    .bar-track {
-      height: 4px;
-      background: var(--track);
-      border-radius: 2px;
-      margin-bottom: 10px;
-      overflow: hidden;
-    }
-    .bar-fill {
-      height: 100%;
-      width: var(--w, 85%);
-      background: var(--accent);
-      transform-origin: left center;
-      animation: fillSweep 0.85s cubic-bezier(0.22, 1.28, 0.36, 1) both;
-    }
-    .skill-block:nth-child(even) .bar-fill { background: var(--secondary); }
-    @keyframes fillSweep {
-      from { transform: scaleX(0); }
-      to { transform: scaleX(1); }
-    }
-    .skill-items { font-size: 12px; color: var(--primary); }
+    .skill-title { font-size: 13px; font-weight: 700; margin-bottom: 8px; color: var(--highlight); }
+    html[data-theme="light"] .skill-title { color: var(--primary); }
+    .skill-items { font-size: 12.5px; color: var(--primary); }
 
-    /* Credentials */
     .cred-grid {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -364,12 +275,7 @@
       border-radius: 5px;
       padding: 16px 18px;
     }
-    .cred-card h3 {
-      margin: 0 0 10px;
-      font-size: 12px;
-      letter-spacing: 1.2px;
-      color: var(--accent);
-    }
+    .cred-card h3 { margin: 0 0 10px; font-size: 14px; color: var(--accent); }
     .cred-card ul { margin: 0; padding-left: 18px; font-size: 0.9rem; }
     .cred-card li + li { margin-top: 6px; }
 
@@ -384,15 +290,12 @@
       font-size: 11.5px;
       color: var(--secondary);
     }
-    footer a { color: var(--primary); }
 
     @media (max-width: 720px) {
-      .hero, .projects, .skills-grid, .cred-grid {
-        grid-template-columns: 1fr;
-      }
+      .hero, .projects, .skills-grid, .cred-grid { grid-template-columns: 1fr; }
     }
     @media (prefers-reduced-motion: reduce) {
-      h1, .bar-fill { animation: none !important; }
+      h1 { animation: none !important; }
       .ink-knob, .ink-switch { transition: none !important; }
       #ink-canvas { display: none; }
     }
@@ -401,153 +304,170 @@
 <body>
   <main class="wrap">
     <header class="topbar">
-      <div class="topbar-left mono"><span>00 //</span> SAJID-SEC · KINETIC INK</div>
+      <div class="topbar-left mono"><strong>sajid-sec</strong> · Sajid Ali Ansari · Kolkata, India</div>
       <button id="theme-btn" class="ink-switch mono" type="button" aria-pressed="false" aria-label="Toggle dark and light theme">
-        <span id="theme-label">SUMI DARK</span>
+        <span id="theme-label">Dark ink</span>
         <span class="ink-track" aria-hidden="true"><span class="ink-knob"></span></span>
       </button>
     </header>
 
     <section class="hero">
       <div class="hero-main">
-        <div class="eyebrow mono">SECURITY ENGINEERING · DETECTION ENGINEERING · PYTHON</div>
         <h1>SAJID ALI ANSARI</h1>
         <div class="rule-cut"></div>
-        <div class="subtitle mono">Statistical Log Anomaly Detection &amp; Supply-Chain Auditing</div>
+        <div class="subtitle mono">Security Engineering · Detection Engineering · Python</div>
         <p class="bio">
-          Cybersecurity undergraduate (B.Tech–M.Tech CSE-CyberSecurity, 2025–2030) at <strong>UPSIFS Lucknow</strong>
-          (affiliated with <strong>NFSU Gandhinagar</strong>), based in Kolkata, India. Top 2% on TryHackMe, Dean's Letter of
-          Recommendation recipient, and Google Professional Cybersecurity Certificate holder. Targeting SOC Analyst and
-          detection engineering roles.
+          I'm a cybersecurity student at <strong>UPSIFS Lucknow</strong> (affiliated with <strong>NFSU Gandhinagar</strong>)
+          building Python tools for log anomaly detection and supply chain auditing. I enjoy writing small, testable
+          security utilities and practicing blue-team log analysis, and I'm aiming for SOC analyst and detection engineering roles.
         </p>
         <div class="actions">
           <sakuga-button data-href="https://github.com/sajid-sec">GitHub</sakuga-button>
-          <sakuga-button variant="secondary" data-href="https://www.linkedin.com/in/sajid-ali-ansari-466644288">LinkedIn</sakuga-button>
-          <sakuga-button variant="secondary" data-href="mailto:sajidali20071901@gmail.com">Email</sakuga-button>
+          <sakuga-button variant="secondary" data-href="https://tryhackme.com/p/Tzaphkiel">TryHackMe (Top 2%)</sakuga-button>
+          <sakuga-button variant="secondary" data-href="https://coursera.org/share/e3b2de36af10d1595fd6193c1cb717db">Google Cyber Cert</sakuga-button>
         </div>
       </div>
 
-      <aside class="hero-aside" aria-label="Profile telemetry summary">
+      <aside class="hero-aside" aria-label="Student summary">
         <canvas id="ink-canvas" aria-hidden="true"></canvas>
         <div class="aside-meta mono">
           <div>
-            <div class="meta-k">STATUS</div>
-            <div class="meta-v" style="color:var(--accent);">Open to SOC &amp; Detection Roles</div>
+            <div class="meta-k">Degree</div>
+            <div class="meta-v">B.Tech–M.Tech CSE-CyberSecurity (2025–2030)</div>
           </div>
           <div class="meta-row">
-            <div class="meta-k">LOCATION</div>
-            <div class="meta-v">Kolkata, India</div>
+            <div class="meta-k">Institution</div>
+            <div class="meta-v">UPSIFS Lucknow · NFSU Gandhinagar</div>
           </div>
           <div class="meta-row">
-            <div class="meta-k">INSTITUTION</div>
-            <div class="meta-v">UPSIFS · NFSU Gandhinagar</div>
+            <div class="meta-k">Standing</div>
+            <div class="meta-v">Dean's Letter of Recommendation · Top 2% TryHackMe</div>
           </div>
           <div class="meta-row">
-            <div class="meta-k">STANDING</div>
-            <div class="meta-v">TryHackMe Top 2% · Dean's LoR</div>
+            <div class="meta-k">Looking for</div>
+            <div class="meta-v"><a href="#hire-me">Open to SOC &amp; detection roles</a></div>
           </div>
         </div>
       </aside>
     </section>
 
+    <div class="sec-head" id="hire-me">
+      <h2>Hire me / Roles I'm looking for</h2>
+    </div>
+    <section class="hire-card">
+      <div class="role-pills mono">
+        <span class="role-pill">SOC Analyst</span>
+        <span class="role-pill">Junior Detection Engineer</span>
+        <span class="role-pill">Security Internships</span>
+      </div>
+      <p style="margin:0;font-size:0.95rem;">
+        I write Python detection and auditing tools that parse raw authentication and web logs, spot brute-force bursts and
+        statistical anomalies without black-box ML, and check Python dependencies against OSV.dev and PyPI metadata.
+        I am comfortable triaging alerts, inspecting packet captures and forensic artifacts in Splunk, Google Chronicle,
+        Wazuh, Wireshark, and Linux CLI, and documenting clear incident reports.
+      </p>
+      <div class="hire-links mono">
+        <a href="https://github.com/sajid-sec/Skewsentry">Skewsentry</a>
+        <a href="https://github.com/sajid-sec/ChainSentry">ChainSentry</a>
+        <a href="https://github.com/sajid-sec/log-analyzer">log-analyzer</a>
+        <a href="https://github.com/sajid-sec/brute-force-simulator">brute-force-simulator</a>
+      </div>
+      <div class="actions">
+        <sakuga-button data-href="https://www.linkedin.com/in/sajid-ali-ansari-466644288">LinkedIn</sakuga-button>
+        <sakuga-button variant="secondary" data-href="mailto:sajidali20071901@gmail.com">Email sajidali20071901@gmail.com</sakuga-button>
+      </div>
+    </section>
+
     <div class="sec-head">
-      <h2 class="mono"><span class="sec-idx">01 //</span>SELECTED SECURITY TOOLING</h2>
-      <span class="sec-sub mono">4 VERIFIED REPOSITORIES</span>
+      <h2>Projects</h2>
     </div>
     <section class="projects">
       <article class="p-card">
-        <div class="p-tag mono">01 / DETECTION</div>
+        <div class="p-tag mono">Detection</div>
         <h3>Skewsentry</h3>
-        <p>Statistical log anomaly detector applying Pearson's skewness across sliding windows of SSH and Apache/Nginx logs to detect brute-force spikes and slow exfiltration (no ML/signatures; 68 automated tests).</p>
+        <p>Computes Pearson's skewness on sliding windows of SSH and Apache/Nginx logs to catch brute-force spikes and slow exfiltration without ML or signatures (68 automated tests).</p>
         <div class="chips mono"><span class="chip">Python</span><span class="chip">SciPy</span><span class="chip">Rich</span><span class="chip">pytest</span></div>
-        <div><sakuga-button variant="secondary" data-href="https://github.com/sajid-sec/Skewsentry">Inspect Repo</sakuga-button></div>
+        <div><sakuga-button variant="secondary" data-href="https://github.com/sajid-sec/Skewsentry">View on GitHub</sakuga-button></div>
       </article>
 
       <article class="p-card">
-        <div class="p-tag mono">02 / SUPPLY-CHAIN</div>
+        <div class="p-tag mono">Supply chain</div>
         <h3>ChainSentry</h3>
-        <p>CLI Python supply-chain auditor checking CVEs via the OSV.dev API, typosquatting via Levenshtein distance, and PyPI staleness with HIGH/MEDIUM/LOW risk scoring and JSON export.</p>
+        <p>Checks requirements.txt dependencies against OSV.dev CVEs, Levenshtein typosquatting, and PyPI staleness, scoring each package HIGH, MEDIUM, or LOW.</p>
         <div class="chips mono"><span class="chip">Python</span><span class="chip">OSV.dev</span><span class="chip">Levenshtein</span><span class="chip">Rich</span></div>
-        <div><sakuga-button variant="secondary" data-href="https://github.com/sajid-sec/ChainSentry">Inspect Repo</sakuga-button></div>
+        <div><sakuga-button variant="secondary" data-href="https://github.com/sajid-sec/ChainSentry">View on GitHub</sakuga-button></div>
       </article>
 
       <article class="p-card">
-        <div class="p-tag mono">03 / LOG-TRIAGE</div>
+        <div class="p-tag mono">Log analysis</div>
         <h3>log-analyzer</h3>
-        <p>Regex HTTP log analyzer flagging 4+ failed logins in a 5-minute window, correlating post-attack [COMPROMISED] sessions, and exporting JSON threat reports.</p>
+        <p>Scans Apache/Nginx access logs for 4+ failed logins in 5 minutes, flags IPs that later receive HTTP 200/302 as compromised, and exports JSON threat reports.</p>
         <div class="chips mono"><span class="chip">Python</span><span class="chip">Regex</span><span class="chip">JSON</span></div>
-        <div><sakuga-button variant="secondary" data-href="https://github.com/sajid-sec/log-analyzer">Inspect Repo</sakuga-button></div>
+        <div><sakuga-button variant="secondary" data-href="https://github.com/sajid-sec/log-analyzer">View on GitHub</sakuga-button></div>
       </article>
 
       <article class="p-card">
-        <div class="p-tag mono">04 / SIMULATION LAB</div>
+        <div class="p-tag mono">Lab</div>
         <h3>brute-force-simulator</h3>
-        <p>Educational local-only Flask login lab paired with a requests dictionary client to demonstrate authentication brute-force mechanics and generate defensive test telemetry.</p>
+        <p>Local-only educational lab pairing a small Flask login page with a Python requests script to study dictionary attacks and generate test logs.</p>
         <div class="chips mono"><span class="chip">Python</span><span class="chip">Flask</span><span class="chip">Requests</span></div>
-        <div><sakuga-button variant="secondary" data-href="https://github.com/sajid-sec/brute-force-simulator">Inspect Repo</sakuga-button></div>
+        <div><sakuga-button variant="secondary" data-href="https://github.com/sajid-sec/brute-force-simulator">View on GitHub</sakuga-button></div>
       </article>
     </section>
 
     <div class="sec-head">
-      <h2 class="mono"><span class="sec-idx">02 //</span>SKEWSENTRY THRESHOLD SANDBOX</h2>
-      <span class="sec-sub mono">SAKUGA-VFX INTERACTION</span>
+      <h2>SkewSentry skewness threshold check</h2>
     </div>
     <section class="sandbox">
       <div>
-        <div class="mono" style="font-size:11px;color:var(--accent);font-weight:700;letter-spacing:1px;">PEARSON MEDIAN SKEWNESS |sk|</div>
+        <div class="mono" style="font-size:11.5px;color:var(--accent);font-weight:700;">Pearson median skewness |sk|</div>
         <div id="skew-readout" class="mono" style="margin-top:6px;font-size:13.5px;font-weight:700;">|sk| = 1.5 -> WARNING (Probable attack pattern)</div>
       </div>
       <sakuga-slider id="skew-slider" min="0.5" max="3.0" step="0.1" value="1.5" unit="" label="Skewness Threshold"></sakuga-slider>
     </section>
 
     <div class="sec-head">
-      <h2 class="mono"><span class="sec-idx">03 //</span>TECHNICAL CAPABILITY INDEX</h2>
-      <span class="sec-sub mono">VERIFIED STACK</span>
+      <h2>Technical skills</h2>
     </div>
     <section class="skills-grid">
       <div class="skill-block">
-        <div class="skill-head mono"><span>01 / DETECTION &amp; TELEMETRY</span><span>88%</span></div>
-        <div class="bar-track"><div class="bar-fill" style="--w:88%"></div></div>
+        <div class="skill-title">Detection &amp; SIEM</div>
         <div class="skill-items mono">Splunk · Google Chronicle · Wazuh · Wireshark · tcpdump</div>
       </div>
       <div class="skill-block">
-        <div class="skill-head mono"><span>02 / SCRIPTING &amp; SYSTEMS</span><span>92%</span></div>
-        <div class="bar-track"><div class="bar-fill" style="--w:92%"></div></div>
-        <div class="skill-items mono">Python (scipy, matplotlib, rich, pytest, Requests, Flask, Regex) · C · C++ · Bash · SQL</div>
+        <div class="skill-title">Offensive &amp; Analysis</div>
+        <div class="skill-items mono">Nmap · Burp Suite · Metasploit · John the Ripper · Hashcat · CyberChef · ExifTool · fcrackzip</div>
       </div>
       <div class="skill-block">
-        <div class="skill-head mono"><span>03 / OFFENSIVE &amp; TRIAGE</span><span>82%</span></div>
-        <div class="bar-track"><div class="bar-fill" style="--w:82%"></div></div>
-        <div class="skill-items mono">Nmap · Burp Suite · Metasploit · John the Ripper · Hashcat · CyberChef</div>
+        <div class="skill-title">Scripting</div>
+        <div class="skill-items mono">Python (scipy, matplotlib, rich, pytest, Requests, python-Levenshtein, Flask, Regex, JSON) · C · C++ · Bash · SQL</div>
       </div>
       <div class="skill-block">
-        <div class="skill-head mono"><span>04 / FRAMEWORKS &amp; ENV</span><span>86%</span></div>
-        <div class="bar-track"><div class="bar-fill" style="--w:86%"></div></div>
-        <div class="skill-items mono">NIST CSF · OWASP Top 10 · Linux (Ubuntu, Kali) · Git / GitHub</div>
+        <div class="skill-title">Frameworks &amp; Environment</div>
+        <div class="skill-items mono">NIST CSF · OWASP Top 10 · Defense in Depth · Linux (Ubuntu, Kali) · Git · GitHub</div>
       </div>
     </section>
 
     <div class="sec-head">
-      <h2 class="mono"><span class="sec-idx">04 //</span>CREDENTIALS &amp; RECOGNITION</h2>
-      <span class="sec-sub mono">VERIFIED RECORDS</span>
+      <h2>Achievements &amp; Certifications</h2>
     </div>
     <section class="cred-grid">
       <div class="cred-card">
-        <h3 class="mono">ACHIEVEMENTS &amp; CTF</h3>
+        <h3>Achievements</h3>
         <ul>
-          <li><strong>Smart India Hackathon (College Qualifier):</strong> Winner (NER-SAFE 2026, team of 6)</li>
-          <li><strong>Digital Domination 2.0 CTF (CIC Lucknow):</strong> Placed 14th / 60, Team Lead of <em>Byte Battalion</em></li>
-          <li><strong>Indian Army Terrier Cyber Quest 2026:</strong> Participant</li>
-          <li><strong>TryHackMe:</strong> Top 2% global rank</li>
-          <li><strong>Academic Recognition:</strong> Dean's Letter of Recommendation (UPSIFS Lucknow)</li>
+          <li>Smart India Hackathon college-level qualifier winner (NER-SAFE 2026, team of 6)</li>
+          <li>CTF: placed 14th of 60 at Digital Domination 2.0 (CIC Lucknow) as Team Lead of <em>Byte Battalion</em></li>
+          <li>Indian Army Terrier Cyber Quest 2026 (participant)</li>
+          <li>TryHackMe top 2% (<a href="https://tryhackme.com/p/Tzaphkiel">profile</a>)</li>
+          <li>Dean's Letter of Recommendation (UPSIFS Lucknow)</li>
         </ul>
       </div>
       <div class="cred-card">
-        <h3 class="mono">CERTIFICATIONS &amp; SIMULATIONS</h3>
+        <h3>Certifications</h3>
         <ul>
-          <li><strong>Google Professional Cybersecurity Certificate</strong> (Feb 2026)</li>
-          <li><strong>TryHackMe Cyber Security 101 Path</strong></li>
-          <li><strong>Deloitte Cyber Job Simulation</strong> (Forage)</li>
+          <li><a href="https://coursera.org/share/e3b2de36af10d1595fd6193c1cb717db">Google Professional Cybersecurity Certificate</a> (Feb 2026)</li>
+          <li>TryHackMe Cyber Security 101</li>
+          <li>Deloitte Cyber Job Simulation (Forage)</li>
         </ul>
       </div>
     </section>
@@ -555,8 +475,8 @@
     <footer class="mono">
       <span>"Detect anomalies in the noise, verify trust in the chain."</span>
       <span>
-        Impact controls by <a href="https://github.com/finktheartist/sakuga-vfx">finktheartist/sakuga-vfx</a> (MIT) ·
-        <a href="https://github.com/sajid-sec/sajid-sec">Repository</a>
+        UI effects: <a href="https://github.com/finktheartist/sakuga-vfx">sakuga-vfx</a> by Justin Finkelman (MIT License) ·
+        <a href="https://github.com/sajid-sec/sajid-sec">Source</a>
       </span>
     </footer>
   </main>
@@ -570,7 +490,7 @@
 
     function applyTheme(mode) {
       rootEl.dataset.theme = mode;
-      themeLabel.textContent = mode === 'light' ? 'WASHI LIGHT' : 'SUMI DARK';
+      themeLabel.textContent = mode === 'light' ? 'Light paper' : 'Dark ink';
       themeBtn.setAttribute('aria-pressed', mode === 'light' ? 'true' : 'false');
     }
     applyTheme(matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
@@ -578,7 +498,6 @@
       applyTheme(rootEl.dataset.theme === 'light' ? 'dark' : 'light');
     });
 
-    // Impact-burst navigation buttons
     document.querySelectorAll('sakuga-button[data-href]').forEach((btn) => {
       btn.addEventListener('click', () => {
         const href = btn.getAttribute('data-href');
@@ -593,7 +512,6 @@
       });
     });
 
-    // SkewSentry threshold slider
     const slider = document.getElementById('skew-slider');
     const readout = document.getElementById('skew-readout');
     const updateReadout = () => {
@@ -606,7 +524,6 @@
     slider.addEventListener('input', updateReadout);
     slider.addEventListener('change', updateReadout);
 
-    // Subtle sumi-e ink dispersion droplets inside hero aside (no sakura petals)
     const canvas = document.getElementById('ink-canvas');
     const reduce = matchMedia('(prefers-reduced-motion: reduce)');
     if (!reduce.matches && canvas.getContext) {
@@ -618,31 +535,27 @@
         w = canvas.width = box.clientWidth;
         h = canvas.height = box.clientHeight;
       });
-      const drops = Array.from({ length: 16 }, (_, i) => ({
+      const drops = Array.from({ length: 14 }, (_, i) => ({
         x: Math.random() * w,
         y: Math.random() * h,
         vx: -0.2 + Math.random() * 0.4,
-        vy: -0.25 + Math.random() * 0.5,
-        r: 1.5 + Math.random() * 3.2,
+        vy: -0.2 + Math.random() * 0.4,
+        r: 1.5 + Math.random() * 3.0,
         accent: i % 3 === 0,
       }));
       function tick() {
-        if (reduce.matches) {
-          ctx.clearRect(0, 0, w, h);
-          return;
-        }
+        if (reduce.matches) { ctx.clearRect(0, 0, w, h); return; }
         ctx.clearRect(0, 0, w, h);
         const light = rootEl.dataset.theme === 'light';
         for (const d of drops) {
-          d.x += d.vx;
-          d.y += d.vy;
+          d.x += d.vx; d.y += d.vy;
           if (d.x < -10) d.x = w + 10;
           if (d.x > w + 10) d.x = -10;
           if (d.y < -10) d.y = h + 10;
           if (d.y > h + 10) d.y = -10;
           ctx.fillStyle = d.accent
-            ? (light ? 'rgba(165,45,58,0.28)' : 'rgba(184,58,69,0.34)')
-            : (light ? 'rgba(100,119,122,0.24)' : 'rgba(104,124,128,0.28)');
+            ? (light ? 'rgba(165,45,58,0.26)' : 'rgba(184,58,69,0.32)')
+            : (light ? 'rgba(100,119,122,0.22)' : 'rgba(104,124,128,0.26)');
           ctx.beginPath();
           ctx.arc(d.x, d.y, d.r, 0, Math.PI * 2);
           ctx.fill();

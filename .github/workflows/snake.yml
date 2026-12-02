@@ -41,6 +41,9 @@ jobs:
           '
           fi
 
+      - name: Style snake SVGs cleanly for KINETIC INK
+        run: python3 .github/scripts/style_snake.py assets
+
       - name: Commit and push snake SVGs
         run: |
           git config user.name "github-actions[bot]"

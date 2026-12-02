@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="172" viewBox="0 0 420 172" role="img" aria-label="03 / LOG-TRIAGE log-analyzer: Flags 4+ failed HTTP logins in 5m, correlates [COMPROMISED] IPs, and exports JSON reports.">
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="172" viewBox="0 0 420 172" role="img" aria-label="Log analysis: log-analyzer — Flags 4+ failed HTTP logins in 5m, spots post-attack 200/302 compromises, and exports JSON threat reports.">
   <defs>
     <style>
       .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace; }
@@ -18,19 +18,18 @@
   </defs>
 
   <rect width="420" height="172" rx="5" fill="#E5E0D6" stroke="#CFC9BD" stroke-width="1"/>
-  <!-- Top-left directional accent rule -->
   <rect x="0" y="0" width="96" height="3.5" fill="#A52D3A"/>
   <g clip-path="url(#clip_log-analyzer_light)">
     <rect class="ink-sweep" x="0" y="0" width="84" height="3.5" fill="#FFFFFF"/>
   </g>
 
-  <text x="22" y="30" fill="#A52D3A" font-size="11" font-weight="700" letter-spacing="1.4" class="mono">03 / LOG-TRIAGE</text>
-  <text x="398" y="30" text-anchor="end" fill="#64777A" font-size="11" font-weight="700" class="mono">REPO -&gt;</text>
+  <text x="22" y="30" fill="#A52D3A" font-size="11.5" font-weight="700" class="mono">Log analysis</text>
+  <text x="398" y="30" text-anchor="end" fill="#64777A" font-size="11" class="mono">GitHub -&gt;</text>
 
-  <text x="22" y="62" fill="#171719" font-size="21" font-weight="800" class="sans">log-analyzer</text>
+  <text x="22" y="61" fill="#171719" font-size="21" font-weight="800" class="sans">log-analyzer</text>
 
-  <text x="22" y="90" fill="#171719" font-size="12.5" class="sans">Flags 4+ failed HTTP logins in 5m, correlates</text>
-  <text x="22" y="109" fill="#64777A" font-size="12.5" class="sans">[COMPROMISED] IPs, and exports JSON reports.</text>
+  <text x="22" y="89" fill="#171719" font-size="12" class="sans">Flags 4+ failed HTTP logins in 5m, spots post-attack</text>
+  <text x="22" y="108" fill="#64777A" font-size="12" class="sans">200/302 compromises, and exports JSON threat reports.</text>
 
   <g>
     <rect x="22" y="132" width="65" height="22" rx="3" fill="#F0EDE5" stroke="#CFC9BD"/><text x="54.4" y="147" text-anchor="middle" fill="#171719" font-size="11" class="mono">Python</text>

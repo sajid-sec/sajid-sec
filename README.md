@@ -4,7 +4,7 @@
   <source media="(prefers-color-scheme: dark)" srcset="./assets/kinetic-banner.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/kinetic-banner-light.svg" />
   <img
-    alt="Sajid Ali Ansari (sajid-sec) — KINETIC INK Security Engineering and Detection Engineering Banner"
+    alt="Sajid Ali Ansari (sajid-sec) — Security Engineering, Detection Engineering, Python"
     src="./assets/kinetic-banner.svg"
     width="100%"
   />
@@ -12,17 +12,29 @@
 
 <br/><br/>
 
-<a href="https://sajid-sec.github.io/sajid-sec/">
+<a href="https://tryhackme.com/p/Tzaphkiel">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/kinetic-btn-experience.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/kinetic-btn-experience-light.svg" />
-    <img alt="Enter the full experience — Open Sajid Ali Ansari KINETIC INK interactive site" src="./assets/kinetic-btn-experience.svg" width="300" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/kinetic-badge-thm.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/kinetic-badge-thm-light.svg" />
+    <img alt="Top 2% on TryHackMe profile" src="./assets/kinetic-badge-thm.svg" width="205" />
   </picture>
 </a>
-
-<br/>
-
-<sub><a href="https://sajid-sec.github.io/sajid-sec/">Enter the full experience</a> — interactive <code>sakuga-vfx</code> threshold sandbox &amp; editorial mini-site.</sub>
+&nbsp;
+<a href="https://coursera.org/share/e3b2de36af10d1595fd6193c1cb717db">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/kinetic-badge-cert.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/kinetic-badge-cert-light.svg" />
+    <img alt="Google Professional Cybersecurity Certificate verification" src="./assets/kinetic-badge-cert.svg" width="205" />
+  </picture>
+</a>
+&nbsp;
+<a href="https://sajid-sec.github.io/sajid-sec/#hire-me">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/kinetic-badge-hire.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/kinetic-badge-hire-light.svg" />
+    <img alt="Open to SOC Analyst and detection engineering roles" src="./assets/kinetic-badge-hire.svg" width="205" />
+  </picture>
+</a>
 
 </div>
 
@@ -32,20 +44,20 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/kinetic-divider.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/kinetic-divider-light.svg" />
-  <img alt="Sumi-e editorial ink divider" src="./assets/kinetic-divider.svg" width="100%" />
+  <img alt="Section divider" src="./assets/kinetic-divider.svg" width="100%" />
 </picture>
 </div>
 
-## 01 // Overview &amp; Capability Index
+## About
 
-Cybersecurity undergraduate (`B.Tech–M.Tech CSE-CyberSecurity`, 2025–2030) at **UPSIFS Lucknow** (affiliated with **NFSU Gandhinagar**), based in Kolkata, India — Top 2% on TryHackMe, Dean's Letter of Recommendation recipient, and Google Professional Cybersecurity Certificate holder. I build Python-based security tools for statistical log anomaly detection and software supply-chain auditing, targeting SOC Analyst and detection engineering roles.
+I'm a cybersecurity student at **UPSIFS Lucknow** (affiliated with **NFSU Gandhinagar**) building Python tools for log anomaly detection and supply chain auditing. I enjoy writing small, testable security utilities and practicing blue-team log analysis. I'm aiming for SOC analyst and detection engineering roles.
 
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/kinetic-skills.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/kinetic-skills-light.svg" />
   <img
-    alt="Technical Capability Index: 01 Detection and Telemetry (Splunk, Google Chronicle, Wazuh, Wireshark, tcpdump), 02 Scripting and Systems (Python with scipy, matplotlib, rich, pytest, Requests, Flask, Regex, C, C++, Bash, SQL), 03 Offensive and Triage (Nmap, Burp Suite, Metasploit, John the Ripper, Hashcat, CyberChef), 04 Frameworks and Environment (NIST CSF, OWASP Top 10, Linux Ubuntu and Kali, Git and GitHub)"
+    alt="Technical skills: Detection & SIEM (Splunk, Google Chronicle, Wazuh, Wireshark, tcpdump), Offensive & Analysis (Nmap, Burp Suite, Metasploit, John the Ripper, Hashcat, CyberChef, ExifTool, fcrackzip), Scripting (Python, C, C++, Bash, SQL), Frameworks & Environment (NIST CSF, OWASP Top 10, Defense in Depth, Linux Ubuntu and Kali, Git, GitHub)"
     src="./assets/kinetic-skills.svg"
     width="100%"
   />
@@ -56,11 +68,11 @@ Cybersecurity undergraduate (`B.Tech–M.Tech CSE-CyberSecurity`, 2025–2030) a
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/kinetic-divider.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/kinetic-divider-light.svg" />
-  <img alt="Sumi-e editorial ink divider" src="./assets/kinetic-divider.svg" width="100%" />
+  <img alt="Section divider" src="./assets/kinetic-divider.svg" width="100%" />
 </picture>
 </div>
 
-## 02 // Selected Projects
+## Projects
 
 <table width="100%">
   <tr>
@@ -69,7 +81,7 @@ Cybersecurity undergraduate (`B.Tech–M.Tech CSE-CyberSecurity`, 2025–2030) a
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/kinetic-card-skewsentry.svg" />
           <source media="(prefers-color-scheme: light)" srcset="./assets/kinetic-card-skewsentry-light.svg" />
-          <img alt="01 / DETECTION: Skewsentry — Statistical log anomaly detector using Pearson's skewness across sliding windows (68 tests)" src="./assets/kinetic-card-skewsentry.svg" width="100%" />
+          <img alt="Detection: Skewsentry — Computes Pearson's skewness on sliding log windows to catch brute-force spikes and slow exfiltration (68 tests)" src="./assets/kinetic-card-skewsentry.svg" width="100%" />
         </picture>
       </a>
     </td>
@@ -78,7 +90,7 @@ Cybersecurity undergraduate (`B.Tech–M.Tech CSE-CyberSecurity`, 2025–2030) a
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/kinetic-card-chainsentry.svg" />
           <source media="(prefers-color-scheme: light)" srcset="./assets/kinetic-card-chainsentry-light.svg" />
-          <img alt="02 / SUPPLY-CHAIN: ChainSentry — CLI Python dependency auditor checking OSV.dev CVEs, Levenshtein typosquatting, and PyPI staleness" src="./assets/kinetic-card-chainsentry.svg" width="100%" />
+          <img alt="Supply chain: ChainSentry — Checks requirements.txt for OSV.dev CVEs, Levenshtein typosquatting, and PyPI staleness" src="./assets/kinetic-card-chainsentry.svg" width="100%" />
         </picture>
       </a>
     </td>
@@ -89,7 +101,7 @@ Cybersecurity undergraduate (`B.Tech–M.Tech CSE-CyberSecurity`, 2025–2030) a
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/kinetic-card-log-analyzer.svg" />
           <source media="(prefers-color-scheme: light)" srcset="./assets/kinetic-card-log-analyzer-light.svg" />
-          <img alt="03 / LOG-TRIAGE: log-analyzer — Flags 4+ failed HTTP logins in 5m, correlates [COMPROMISED] IPs, and exports JSON reports" src="./assets/kinetic-card-log-analyzer.svg" width="100%" />
+          <img alt="Log analysis: log-analyzer — Flags 4+ failed HTTP logins in 5m, spots post-attack 200/302 compromises, and exports JSON threat reports" src="./assets/kinetic-card-log-analyzer.svg" width="100%" />
         </picture>
       </a>
     </td>
@@ -98,7 +110,7 @@ Cybersecurity undergraduate (`B.Tech–M.Tech CSE-CyberSecurity`, 2025–2030) a
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="./assets/kinetic-card-brute-force.svg" />
           <source media="(prefers-color-scheme: light)" srcset="./assets/kinetic-card-brute-force-light.svg" />
-          <img alt="04 / SIMULATION LAB: brute-force-simulator — Educational local-only Flask and Requests lab for studying web brute-force mechanics and telemetry" src="./assets/kinetic-card-brute-force.svg" width="100%" />
+          <img alt="Lab: brute-force-simulator — Local-only educational Flask login page and Python requests script to study attacks and generate test logs" src="./assets/kinetic-card-brute-force.svg" width="100%" />
         </picture>
       </a>
     </td>
@@ -109,11 +121,11 @@ Cybersecurity undergraduate (`B.Tech–M.Tech CSE-CyberSecurity`, 2025–2030) a
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/kinetic-divider.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/kinetic-divider-light.svg" />
-  <img alt="Sumi-e editorial ink divider" src="./assets/kinetic-divider.svg" width="100%" />
+  <img alt="Section divider" src="./assets/kinetic-divider.svg" width="100%" />
 </picture>
 </div>
 
-## 03 // Live from my tools
+## Tools I run daily
 
 <div align="center">
 
@@ -121,21 +133,23 @@ Cybersecurity undergraduate (`B.Tech–M.Tech CSE-CyberSecurity`, 2025–2030) a
   <source media="(prefers-color-scheme: dark)" srcset="./assets/chainsentry-badge.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/chainsentry-badge-light.svg" />
   <img
-    alt="ChainSentry live supply-chain audit summary across public Python repositories"
+    alt="ChainSentry scan of ChainSentry/requirements.txt and Skewsentry/requirements.txt: 36 packages, 7 findings (3 high, 4 medium)"
     src="./assets/chainsentry-badge.svg"
     width="100%"
   />
 </picture>
 
+<sub>ChainSentry scan of <code>ChainSentry/requirements.txt</code> + <code>Skewsentry/requirements.txt</code>: 36 packages, 7 findings (3 high, 4 medium).</sub>
+
 <br/><br/>
 
 <img
-  alt="SkewSentry live anomaly detection chart generated from bundled sample access log"
+  alt="SkewSentry chart generated from a bundled sample Apache access log"
   src="./assets/skewsentry-latest.png"
   width="100%"
 />
 
-<sub>Updated daily by <a href="./.github/workflows/live-security.yml"><code>live-security.yml</code></a> running <a href="https://github.com/sajid-sec/ChainSentry">ChainSentry</a> &amp; <a href="https://github.com/sajid-sec/Skewsentry">Skewsentry</a>.</sub>
+<sub>Chart generated by <a href="./.github/workflows/live-security.yml"><code>live-security.yml</code></a> from a bundled 120-minute sample Apache log (not live traffic).</sub>
 
 </div>
 
@@ -143,18 +157,18 @@ Cybersecurity undergraduate (`B.Tech–M.Tech CSE-CyberSecurity`, 2025–2030) a
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/kinetic-divider.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/kinetic-divider-light.svg" />
-  <img alt="Sumi-e editorial ink divider" src="./assets/kinetic-divider.svg" width="100%" />
+  <img alt="Section divider" src="./assets/kinetic-divider.svg" width="100%" />
 </picture>
 </div>
 
-## 04 // GitHub Activity
+## GitHub activity
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/snake-light.svg" />
-  <img alt="GitHub contribution snake animation for sajid-sec" src="./assets/snake-dark.svg" width="100%" />
+  <img alt="GitHub contribution snake for sajid-sec" src="./assets/snake-dark.svg" width="100%" />
 </picture>
 
 <!-- METRICS_BLOCK_START
@@ -162,7 +176,7 @@ Cybersecurity undergraduate (`B.Tech–M.Tech CSE-CyberSecurity`, 2025–2030) a
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/metrics.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/metrics.svg" />
-  <img alt="GitHub metrics terminal card for sajid-sec" src="./assets/metrics.svg" />
+  <img alt="GitHub metrics card for sajid-sec" src="./assets/metrics.svg" />
 </picture>
 METRICS_BLOCK_END -->
 
@@ -172,57 +186,57 @@ METRICS_BLOCK_END -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/kinetic-divider.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/kinetic-divider-light.svg" />
-  <img alt="Sumi-e editorial ink divider" src="./assets/kinetic-divider.svg" width="100%" />
+  <img alt="Section divider" src="./assets/kinetic-divider.svg" width="100%" />
 </picture>
 </div>
 
-## 05 // Credentials &amp; Recognition
+## Achievements &amp; Certifications
 
-<details>
-<summary><b>Achievements &amp; CTF Highlights</b> — SIH Qualifier Winner · TryHackMe Top 2% · Dean's LoR</summary>
+**Achievements**
+- Smart India Hackathon college-level qualifier winner (`NER-SAFE 2026`, team of 6)
+- CTF: placed `14th of 60` at Digital Domination 2.0 (CIC Lucknow) as Team Lead of *Byte Battalion*
+- Indian Army Terrier Cyber Quest 2026 (participant)
+- TryHackMe top 2% ([profile](https://tryhackme.com/p/Tzaphkiel))
+- Dean's Letter of Recommendation (UPSIFS Lucknow)
 
-- **Smart India Hackathon (College Qualifier):** Winner (`NER-SAFE 2026`, team of 6)
-- **Digital Domination 2.0 CTF (CIC Lucknow):** Placed `14th / 60`, Team Lead of *Byte Battalion*
-- **Indian Army Terrier Cyber Quest 2026:** Participant
-- **TryHackMe:** Top 2% global rank
-- **Academic Recognition:** Dean's Letter of Recommendation (UPSIFS Lucknow)
-
-</details>
-
-<details>
-<summary><b>Certifications &amp; Simulations</b> — Google Cybersecurity · TryHackMe 101 · Deloitte Forage</summary>
-
-- **Google Professional Cybersecurity Certificate** *(Feb 2026)*
-- **TryHackMe Cyber Security 101 Path**
-- **Deloitte Cyber Job Simulation** *(Forage)*
-
-</details>
+**Certifications**
+- [Google Professional Cybersecurity Certificate](https://coursera.org/share/e3b2de36af10d1595fd6193c1cb717db) (Feb 2026)
+- TryHackMe Cyber Security 101
+- Deloitte Cyber Job Simulation (Forage)
 
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/kinetic-divider.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/kinetic-divider-light.svg" />
-  <img alt="Sumi-e editorial ink divider" src="./assets/kinetic-divider.svg" width="100%" />
+  <img alt="Section divider" src="./assets/kinetic-divider.svg" width="100%" />
 </picture>
 </div>
 
-## 06 // Connect
+## Contact
 
 <div align="center">
 
+<a href="https://sajid-sec.github.io/sajid-sec/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/kinetic-btn-experience.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/kinetic-btn-experience-light.svg" />
+    <img alt="View portfolio page with interactive sakuga-vfx controls" src="./assets/kinetic-btn-experience.svg" width="270" />
+  </picture>
+</a>
+&nbsp;
 <a href="https://www.linkedin.com/in/sajid-ali-ansari-466644288">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/kinetic-btn-linkedin.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/kinetic-btn-linkedin-light.svg" />
-    <img alt="LinkedIn profile for Sajid Ali Ansari" src="./assets/kinetic-btn-linkedin.svg" width="180" />
+    <img alt="LinkedIn profile for Sajid Ali Ansari" src="./assets/kinetic-btn-linkedin.svg" width="170" />
   </picture>
 </a>
-&nbsp;&nbsp;
+&nbsp;
 <a href="mailto:sajidali20071901@gmail.com">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/kinetic-btn-email.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/kinetic-btn-email-light.svg" />
-    <img alt="Email sajidali20071901@gmail.com" src="./assets/kinetic-btn-email.svg" width="180" />
+    <img alt="Email sajidali20071901@gmail.com" src="./assets/kinetic-btn-email.svg" width="170" />
   </picture>
 </a>
 

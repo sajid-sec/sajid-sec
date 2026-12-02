@@ -72,7 +72,12 @@ jobs:
           set +e
           LOG_PATH="${{ github.workspace }}/.github/samples/sample_access.log"
           OUT_PNG="/tmp/skewsentry-latest.png"
-          (cd /tmp/tools/Skewsentry && python3 skewsentry.py "$LOG_PATH" --format apache --window 30 --plot --outfile "$OUT_PNG")
+          python3 .github/scripts/render_skewsentry_chart.py \
+            --skewsentry-dir /tmp/tools/Skewsentry \
+            --logfile "$LOG_PATH" \
+            --outfile "$OUT_PNG" \
+            --window 30 \
+            --threshold 1.5
           if [ $? -eq 0 ] && [ -s "$OUT_PNG" ]; then
             mkdir -p assets
             cp "$OUT_PNG" assets/skewsentry-latest.png

@@ -1,32 +1,32 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="252" viewBox="0 0 860 252" role="img" aria-label="Sajid Ali Ansari (sajid-sec) — KINETIC INK Security &amp; Detection Engineering">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="224" viewBox="0 0 860 224" role="img" aria-label="Sajid Ali Ansari (sajid-sec) — Security Engineering, Detection Engineering, Python">
   <defs>
     <style>
       .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace; }
       .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
       @media (prefers-reduced-motion: no-preference) {
         @keyframes smearSnap {
-          0% { opacity: 0; transform: translateX(-56px) skewX(-20deg) scaleX(1.24); }
-          48% { opacity: 1; transform: translateX(8px) skewX(6deg) scaleX(0.97); }
-          78% { transform: translateX(-2px) skewX(-1.5deg) scaleX(1.01); }
+          0% { opacity: 0; transform: translateX(-52px) skewX(-18deg) scaleX(1.22); }
+          50% { opacity: 1; transform: translateX(6px) skewX(5deg) scaleX(0.98); }
+          80% { transform: translateX(-2px) skewX(-1deg) scaleX(1.01); }
           100% { opacity: 1; transform: translateX(0) skewX(0deg) scaleX(1); }
         }
         @keyframes brushStreak {
-          0% { stroke-dashoffset: 520; opacity: 0.25; }
+          0% { stroke-dashoffset: 500; opacity: 0.25; }
           35% { stroke-dashoffset: 0; opacity: 1; }
           100% { stroke-dashoffset: 0; opacity: 0.9; }
         }
         @keyframes impactFrame {
           0%, 100% { opacity: 0.08; transform: scale(0.96); }
-          12% { opacity: 0.52; transform: scale(1.04); }
+          12% { opacity: 0.50; transform: scale(1.04); }
           26% { opacity: 0.14; transform: scale(1.0); }
         }
         @keyframes subReveal {
           0% { clip-path: inset(0 100% 0 0); }
           100% { clip-path: inset(0 0 0 0); }
         }
-        .name-smear { transform-origin: 42px 118px; animation: smearSnap 0.9s cubic-bezier(0.22, 1.28, 0.36, 1) 0.2s both; }
-        .brush-cut { stroke-dasharray: 520; animation: brushStreak 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.45s both; }
-        .impact-arc { transform-origin: 705px 128px; animation: impactFrame 10s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
+        .name-smear { transform-origin: 42px 108px; animation: smearSnap 0.9s cubic-bezier(0.22, 1.28, 0.36, 1) 0.2s both; }
+        .brush-cut { stroke-dasharray: 500; animation: brushStreak 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.45s both; }
+        .impact-arc { transform-origin: 705px 116px; animation: impactFrame 10s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
         .sub-reveal { animation: subReveal 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.85s both; }
       }
       @media (prefers-reduced-motion: reduce) {
@@ -35,87 +35,61 @@
     </style>
   </defs>
 
-  <!-- Editorial sumi-e / washi surface -->
-  <rect width="860" height="252" rx="6" fill="#101014" stroke="#2D2E35" stroke-width="1"/>
+  <rect width="860" height="224" rx="6" fill="#101014" stroke="#2D2E35" stroke-width="1"/>
+  <rect x="572" y="1" width="287" height="222" rx="4" fill="#1B1B20" opacity="0.68"/>
+  <line x1="572" y1="16" x2="572" y2="208" stroke="#687C80" stroke-width="1" stroke-opacity="0.45"/>
 
-  <!-- Asymmetrical stepped editorial block on right -->
-  <rect x="572" y="1" width="287" height="250" rx="4" fill="#1B1B20" opacity="0.68"/>
-  <line x1="572" y1="18" x2="572" y2="234" stroke="#687C80" stroke-width="1" stroke-opacity="0.45"/>
+  <text x="42" y="40" fill="#687C80" font-size="11.5" font-weight="700" letter-spacing="1.2" class="mono">sajid-sec</text>
+  <text x="546" y="40" text-anchor="end" fill="#687C80" font-size="11.5" class="mono">Kolkata, India</text>
+  <line x1="42" y1="52" x2="546" y2="52" stroke="#2D2E35" stroke-width="1"/>
 
-  <!-- Top asymmetrical metadata bar -->
-  <text x="42" y="42" fill="#687C80" font-size="11" font-weight="700" letter-spacing="2" class="mono">00 // SAJID-SEC</text>
-  <text x="546" y="42" text-anchor="end" fill="#687C80" font-size="11" letter-spacing="1.4" class="mono">KOLKATA, IN</text>
-  <line x1="42" y1="54" x2="546" y2="54" stroke="#2D2E35" stroke-width="1"/>
-
-  <!-- Right flank: abstract sumi-e brush arc & impact frame (no kanji/petals) -->
   <g class="impact-arc">
-    <path d="M 622 184 Q 690 66 812 84" fill="none" stroke="#B83A45" stroke-width="14" stroke-linecap="round" opacity="0.22"/>
-    <path d="M 606 168 L 818 96" fill="none" stroke="#D6D0C4" stroke-width="1.5" stroke-opacity="0.35"/>
-    <polygon points="710,58 724,106 774,98 730,126 762,168 712,138 666,176 694,126 644,116 698,104"
-             fill="none" stroke="#B83A45" stroke-width="1.2" opacity="0.5"/>
+    <path d="M 622 164 Q 690 54 812 72" fill="none" stroke="#B83A45" stroke-width="13" stroke-linecap="round" opacity="0.22"/>
+    <path d="M 606 150 L 818 82" fill="none" stroke="#D6D0C4" stroke-width="1.5" stroke-opacity="0.35"/>
+    <polygon points="710,46 724,94 774,86 730,114 762,156 712,126 666,164 694,114 644,104 698,92"
+             fill="none" stroke="#B83A45" stroke-width="1.2" opacity="0.48"/>
   </g>
-  <!-- Static core sumi-e dry-brush curve (always visible) -->
-  <path d="M 614 176 C 658 124, 728 84, 816 86" fill="none" stroke="#B83A45" stroke-width="4.5" stroke-linecap="round"/>
-  <path d="M 640 190 C 696 146, 744 128, 804 126" fill="none" stroke="#687C80" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.7"/>
+  <path d="M 614 156 C 658 108, 728 70, 816 72" fill="none" stroke="#B83A45" stroke-width="4.2" stroke-linecap="round"/>
+  <path d="M 640 170 C 696 128, 744 112, 804 110" fill="none" stroke="#687C80" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.7"/>
 
   <g class="ink-drift">
-    <circle cx="648" cy="88" r="4.2" fill="#B83A45" opacity="0.55">
+    <circle cx="652" cy="80" r="4.0" fill="#B83A45" opacity="0.55">
       <animateTransform attributeName="transform" type="translate" values="0,0; 14,-18; 0,0" dur="10s" begin="0s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0.25;0.7;0.25" dur="10s" begin="0s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="686" cy="124" r="2.8" fill="#687C80" opacity="0.55">
+    <circle cx="690" cy="118" r="2.8" fill="#687C80" opacity="0.55">
       <animateTransform attributeName="transform" type="translate" values="0,0; 22,10; 0,0" dur="11.5s" begin="1.5s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0.25;0.7;0.25" dur="11.5s" begin="1.5s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="722" cy="72" r="3.4" fill="#B83A45" opacity="0.55">
+    <circle cx="728" cy="66" r="3.4" fill="#B83A45" opacity="0.55">
       <animateTransform attributeName="transform" type="translate" values="0,0; 18,-14; 0,0" dur="9.5s" begin="0.7s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0.25;0.7;0.25" dur="9.5s" begin="0.7s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="760" cy="146" r="5.0" fill="#687C80" opacity="0.55">
+    <circle cx="764" cy="140" r="4.8" fill="#687C80" opacity="0.55">
       <animateTransform attributeName="transform" type="translate" values="0,0; 16,14; 0,0" dur="12s" begin="2.4s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0.25;0.7;0.25" dur="12s" begin="2.4s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="792" cy="98" r="2.4" fill="#B83A45" opacity="0.55">
+    <circle cx="796" cy="94" r="2.4" fill="#B83A45" opacity="0.55">
       <animateTransform attributeName="transform" type="translate" values="0,0; 12,-12; 0,0" dur="10.5s" begin="3.1s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0.25;0.7;0.25" dur="10.5s" begin="3.1s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="634" cy="168" r="3.0" fill="#687C80" opacity="0.55">
+    <circle cx="638" cy="162" r="3.0" fill="#687C80" opacity="0.55">
       <animateTransform attributeName="transform" type="translate" values="0,0; -12,16; 0,0" dur="13s" begin="1.1s" repeatCount="indefinite"/>
       <animate attributeName="opacity" values="0.25;0.7;0.25" dur="13s" begin="1.1s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="742" cy="194" r="2.2" fill="#B83A45" opacity="0.55">
-      <animateTransform attributeName="transform" type="translate" values="0,0; 20,-10; 0,0" dur="11s" begin="4.0s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.25;0.7;0.25" dur="11s" begin="4.0s" repeatCount="indefinite"/>
-    </circle>
   </g>
 
-  <!-- Right-side asymmetrical editorial index -->
-  <text x="600" y="42" fill="#B83A45" font-size="11" font-weight="700" letter-spacing="1.6" class="mono">KINETIC INK // V.03</text>
-  <text x="600" y="218" fill="#687C80" font-size="11" class="mono">B.Tech–M.Tech CSE-CyberSecurity</text>
-  <text x="600" y="234" fill="#D6D0C4" font-size="11" font-weight="700" class="mono">UPSIFS · NFSU Gandhinagar</text>
+  <text x="600" y="186" fill="#687C80" font-size="11" class="mono">B.Tech–M.Tech CSE-CyberSecurity</text>
+  <text x="600" y="202" fill="#D6D0C4" font-size="11" font-weight="700" class="mono">UPSIFS Lucknow · NFSU Gandhinagar</text>
 
-  <!-- Primary Display Typography with Directional Smear -->
   <g class="name-smear">
-    <text x="42" y="122" fill="#E8E0D2" font-size="44" font-weight="800" letter-spacing="-0.5" class="sans">SAJID ALI ANSARI</text>
+    <text x="42" y="114" fill="#E8E0D2" font-size="44" font-weight="800" letter-spacing="-0.5" class="sans">SAJID ALI ANSARI</text>
   </g>
 
-  <!-- Directional sumi-e brush cut -->
-  <path class="brush-cut" d="M 42 142 L 492 138 L 534 134" fill="none" stroke="#B83A45" stroke-width="3.2" stroke-linecap="round"/>
+  <path class="brush-cut" d="M 42 134 L 492 130 L 534 126" fill="none" stroke="#B83A45" stroke-width="3.2" stroke-linecap="round"/>
 
-  <!-- Editorial Subtitle -->
   <g class="sub-reveal">
-    <text x="42" y="172" fill="#D6D0C4" font-size="15" font-weight="600" letter-spacing="0.4" class="mono">Security Engineering  /  Detection Engineering  /  Python</text>
+    <text x="42" y="164" fill="#D6D0C4" font-size="15" font-weight="600" class="mono">Security Engineering · Detection Engineering · Python</text>
   </g>
-
-  <!-- Bottom technical chips -->
-  <g font-size="11" class="mono">
-    <rect x="42" y="198" width="150" height="26" rx="3" fill="#1B1B20" stroke="#2D2E35"/>
-    <text x="117" y="215" text-anchor="middle" fill="#D6D0C4">Top 2% TryHackMe</text>
-
-    <rect x="202" y="198" width="166" height="26" rx="3" fill="#1B1B20" stroke="#2D2E35"/>
-    <text x="285" y="215" text-anchor="middle" fill="#D6D0C4">Google Cyber Cert</text>
-
-    <rect x="378" y="198" width="160" height="26" rx="3" fill="#B83A45"/>
-    <text x="458" y="215" text-anchor="middle" fill="#FFFFFF" font-weight="700">Open to SOC Roles</text>
-  </g>
+  <text x="42" y="192" fill="#687C80" font-size="12" class="mono">Log anomaly detection · Supply chain auditing · Blue-team tooling</text>
 </svg>

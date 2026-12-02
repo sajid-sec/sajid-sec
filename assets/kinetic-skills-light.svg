@@ -1,58 +1,47 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="282" viewBox="0 0 860 282" role="img" aria-label="Technical Skills Index: Detection and Telemetry, Scripting and Systems, Offensive and Triage, Frameworks and Environment">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="278" viewBox="0 0 860 278" role="img" aria-label="Technical skills grouped by Detection and SIEM, Offensive and Analysis, Scripting, and Frameworks and Environment">
   <defs>
     <style>
       .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace; }
-      @media (prefers-reduced-motion: no-preference) {
-        @keyframes barSweep {
-          0% { transform: scaleX(0); opacity: 0.4; }
-          100% { transform: scaleX(1); opacity: 1; }
-        }
-        .ink-bar { animation: barSweep 0.8s cubic-bezier(0.22, 1.28, 0.36, 1) both; }
-      }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
     </style>
   </defs>
-  <rect width="860" height="282" rx="6" fill="#F0EDE5" stroke="#CFC9BD" stroke-width="1"/>
-  <text x="16" y="28" fill="#171719" font-size="12" font-weight="700" letter-spacing="1.8" class="mono">TECHNICAL CAPABILITY INDEX</text>
-  <text x="844" y="28" text-anchor="end" fill="#64777A" font-size="11" class="mono">VERIFIED STACK</text>
-  <line x1="16" y1="38" x2="844" y2="38" stroke="#CFC9BD" stroke-width="1"/>
+  <rect width="860" height="278" rx="6" fill="#F0EDE5" stroke="#CFC9BD" stroke-width="1"/>
+  <text x="16" y="28" fill="#171719" font-size="13.5" font-weight="700" class="sans">Technical skills</text>
+  <line x1="16" y1="36" x2="844" y2="36" stroke="#CFC9BD" stroke-width="1"/>
   <g>
-    <rect x="16" y="48" width="408" height="104" rx="4" fill="#E5E0D6" stroke="#CFC9BD" stroke-width="1"/>
-    <rect x="16" y="48" width="3" height="104" fill="#A52D3A"/>
-    <text x="32" y="72" fill="#A52D3A" font-size="11" font-weight="700" letter-spacing="1.2" class="mono">01 / DETECTION &amp; TELEMETRY</text>
-    <text x="408" y="72" text-anchor="end" fill="#64777A" font-size="11" class="mono">88%</text>
-    <rect x="32" y="82" width="376" height="4" rx="2" fill="#DCD6CA"/>
-    <rect class="ink-bar" style="animation-delay:0.15s; transform-origin:32px 0;" x="32" y="82" width="330" height="4" rx="2" fill="#A52D3A"/>
-    <text x="32" y="110" fill="#171719" font-size="12" class="mono">Splunk · Google Chronicle · Wazuh · Wireshark ·</text>
-    <text x="32" y="130" fill="#64777A" font-size="12" class="mono">tcpdump</text>
+    <rect x="16" y="46" width="408" height="104" rx="4" fill="#E5E0D6" stroke="#CFC9BD" stroke-width="1"/>
+    <rect x="16" y="46" width="3" height="104" fill="#A52D3A"/>
+    <text x="32" y="70" fill="#A52D3A" font-size="12.5" font-weight="700" class="sans">Detection &amp; SIEM</text>
+    <line x1="32" y1="80" x2="408" y2="80" stroke="#CFC9BD" stroke-width="1"/>
+    <text x="32" y="100" fill="#171719" font-size="11.5" class="mono">Splunk · Google Chronicle · Wazuh · Wireshark ·</text>
+    <text x="32" y="118" fill="#64777A" font-size="11.5" class="mono">tcpdump</text>
+    <text x="32" y="136" fill="#64777A" font-size="11.5" class="mono"></text>
   </g>
   <g>
-    <rect x="436" y="48" width="408" height="104" rx="4" fill="#E5E0D6" stroke="#CFC9BD" stroke-width="1"/>
-    <rect x="436" y="48" width="3" height="104" fill="#64777A"/>
-    <text x="452" y="72" fill="#64777A" font-size="11" font-weight="700" letter-spacing="1.2" class="mono">02 / SCRIPTING &amp; SYSTEMS</text>
-    <text x="828" y="72" text-anchor="end" fill="#64777A" font-size="11" class="mono">92%</text>
-    <rect x="452" y="82" width="376" height="4" rx="2" fill="#DCD6CA"/>
-    <rect class="ink-bar" style="animation-delay:0.27s; transform-origin:452px 0;" x="452" y="82" width="345" height="4" rx="2" fill="#64777A"/>
-    <text x="452" y="110" fill="#171719" font-size="12" class="mono">Python (scipy, matplotlib, rich, pytest,</text>
-    <text x="452" y="130" fill="#64777A" font-size="12" class="mono">Requests, Flask, Regex) · C · C++ · Bash · SQL</text>
+    <rect x="436" y="46" width="408" height="104" rx="4" fill="#E5E0D6" stroke="#CFC9BD" stroke-width="1"/>
+    <rect x="436" y="46" width="3" height="104" fill="#64777A"/>
+    <text x="452" y="70" fill="#64777A" font-size="12.5" font-weight="700" class="sans">Offensive &amp; Analysis</text>
+    <line x1="452" y1="80" x2="828" y2="80" stroke="#CFC9BD" stroke-width="1"/>
+    <text x="452" y="100" fill="#171719" font-size="11.5" class="mono">Nmap · Burp Suite · Metasploit · John the Ripper</text>
+    <text x="452" y="118" fill="#64777A" font-size="11.5" class="mono">· Hashcat · CyberChef · ExifTool · fcrackzip</text>
+    <text x="452" y="136" fill="#64777A" font-size="11.5" class="mono"></text>
   </g>
   <g>
-    <rect x="16" y="164" width="408" height="104" rx="4" fill="#E5E0D6" stroke="#CFC9BD" stroke-width="1"/>
-    <rect x="16" y="164" width="3" height="104" fill="#A52D3A"/>
-    <text x="32" y="188" fill="#A52D3A" font-size="11" font-weight="700" letter-spacing="1.2" class="mono">03 / OFFENSIVE &amp; TRIAGE</text>
-    <text x="408" y="188" text-anchor="end" fill="#64777A" font-size="11" class="mono">82%</text>
-    <rect x="32" y="198" width="376" height="4" rx="2" fill="#DCD6CA"/>
-    <rect class="ink-bar" style="animation-delay:0.39s; transform-origin:32px 0;" x="32" y="198" width="308" height="4" rx="2" fill="#A52D3A"/>
-    <text x="32" y="226" fill="#171719" font-size="12" class="mono">Nmap · Burp Suite · Metasploit · John the Ripper</text>
-    <text x="32" y="246" fill="#64777A" font-size="12" class="mono">· Hashcat · CyberChef</text>
+    <rect x="16" y="160" width="408" height="104" rx="4" fill="#E5E0D6" stroke="#CFC9BD" stroke-width="1"/>
+    <rect x="16" y="160" width="3" height="104" fill="#A52D3A"/>
+    <text x="32" y="184" fill="#A52D3A" font-size="12.5" font-weight="700" class="sans">Scripting</text>
+    <line x1="32" y1="194" x2="408" y2="194" stroke="#CFC9BD" stroke-width="1"/>
+    <text x="32" y="214" fill="#171719" font-size="11.5" class="mono">Python (scipy, matplotlib, rich, pytest,</text>
+    <text x="32" y="232" fill="#64777A" font-size="11.5" class="mono">Requests, python-Levenshtein, Flask, Regex,</text>
+    <text x="32" y="250" fill="#64777A" font-size="11.5" class="mono">JSON) · C · C++ · Bash · SQL</text>
   </g>
   <g>
-    <rect x="436" y="164" width="408" height="104" rx="4" fill="#E5E0D6" stroke="#CFC9BD" stroke-width="1"/>
-    <rect x="436" y="164" width="3" height="104" fill="#64777A"/>
-    <text x="452" y="188" fill="#64777A" font-size="11" font-weight="700" letter-spacing="1.2" class="mono">04 / FRAMEWORKS &amp; ENV</text>
-    <text x="828" y="188" text-anchor="end" fill="#64777A" font-size="11" class="mono">86%</text>
-    <rect x="452" y="198" width="376" height="4" rx="2" fill="#DCD6CA"/>
-    <rect class="ink-bar" style="animation-delay:0.51s; transform-origin:452px 0;" x="452" y="198" width="323" height="4" rx="2" fill="#64777A"/>
-    <text x="452" y="226" fill="#171719" font-size="12" class="mono">NIST CSF · OWASP Top 10 · Linux (Ubuntu, Kali) ·</text>
-    <text x="452" y="246" fill="#64777A" font-size="12" class="mono">Git / GitHub</text>
+    <rect x="436" y="160" width="408" height="104" rx="4" fill="#E5E0D6" stroke="#CFC9BD" stroke-width="1"/>
+    <rect x="436" y="160" width="3" height="104" fill="#64777A"/>
+    <text x="452" y="184" fill="#64777A" font-size="12.5" font-weight="700" class="sans">Frameworks &amp; Environment</text>
+    <line x1="452" y1="194" x2="828" y2="194" stroke="#CFC9BD" stroke-width="1"/>
+    <text x="452" y="214" fill="#171719" font-size="11.5" class="mono">NIST CSF · OWASP Top 10 · Defense in Depth ·</text>
+    <text x="452" y="232" fill="#64777A" font-size="11.5" class="mono">Linux (Ubuntu, Kali) · Git · GitHub</text>
+    <text x="452" y="250" fill="#64777A" font-size="11.5" class="mono"></text>
   </g>
 </svg>
