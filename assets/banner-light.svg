@@ -1,162 +1,77 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="250" viewBox="0 0 860 250" role="img" aria-label="Sajid Ali Ansari (sajid-sec) — Samurai Ink Security Engineering Banner">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="215" viewBox="0 0 860 215" role="img" aria-label="Sajid Ali Ansari (sajid-sec) — Animated SOC Terminal Banner">
   <defs>
-    <linearGradient id="slashGrad_light" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#c1121f" stop-opacity="0"/>
-      <stop offset="45%" stop-color="#c1121f"/>
-      <stop offset="85%" stop-color="#e63946"/>
-      <stop offset="100%" stop-color="#111827" stop-opacity="0"/>
+    <linearGradient id="accentGradLight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#047857"/>
+      <stop offset="100%" stop-color="#0969da"/>
     </linearGradient>
-    <radialGradient id="burstGrad_light" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#e63946" stop-opacity="0.45"/>
-      <stop offset="55%" stop-color="#c1121f" stop-opacity="0.18"/>
-      <stop offset="100%" stop-color="#c1121f" stop-opacity="0"/>
-    </radialGradient>
+    <pattern id="gridLight" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#d0d7de" stroke-width="0.6"/>
+    </pattern>
+    <clipPath id="cmdClipLight">
+      <rect x="24" y="76" width="0" height="32">
+        <animate attributeName="width" from="0" to="610" begin="0.5s" dur="1.3s" fill="freeze"/>
+      </rect>
+    </clipPath>
     <style>
-      .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace; }
-      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
-      @media (prefers-reduced-motion: no-preference) {
-        @keyframes subReveal {
-          0% { clip-path: inset(0 100% 0 0); }
-          100% { clip-path: inset(0 0 0 0); }
-        }
-        .sub-type { animation: subReveal 1.0s steps(36, end) 1.0s both; }
-        @keyframes speedSweep {
-          0% { transform: translateX(-260px); opacity: 0; }
-          15% { opacity: 0.85; }
-          45% { transform: translateX(920px); opacity: 0; }
-          100% { transform: translateX(920px); opacity: 0; }
-        }
-        @keyframes impactBurst {
-          0%, 100% { transform: scale(0.92); opacity: 0.25; }
-          18% { transform: scale(1.08); opacity: 0.85; }
-          35% { transform: scale(1.0); opacity: 0.35; }
-        }
-        @keyframes nameSmear {
-          0% { opacity: 0; transform: translateX(-64px) skewX(-24deg) scaleX(1.25); }
-          45% { opacity: 1; transform: translateX(10px) skewX(8deg) scaleX(0.96); }
-          75% { transform: translateX(-3px) skewX(-2deg) scaleX(1.01); }
-          100% { opacity: 1; transform: translateX(0) skewX(0deg) scaleX(1); }
-        }
-        @keyframes slashCut {
-          0% { stroke-dashoffset: 820; opacity: 0.2; }
-          35% { stroke-dashoffset: 0; opacity: 1; }
-          100% { stroke-dashoffset: 0; opacity: 0.9; }
-        }
-        @keyframes sealDrop {
-          0% { opacity: 0; transform: scale(1.45) rotate(-8deg); }
-          70% { opacity: 1; transform: scale(0.96) rotate(2deg); }
-          100% { opacity: 1; transform: scale(1) rotate(0deg); }
-        }
-        @keyframes blink {
-          0%, 49% { opacity: 1; }
-          50%, 100% { opacity: 0; }
-        }
-        .speed-1 { animation: speedSweep 8s cubic-bezier(0.16, 1, 0.3, 1) infinite; }
-        .speed-2 { animation: speedSweep 8s cubic-bezier(0.16, 1, 0.3, 1) 0.14s infinite; }
-        .speed-3 { animation: speedSweep 8s cubic-bezier(0.16, 1, 0.3, 1) 0.28s infinite; }
-        .burst { transform-origin: 215px 104px; animation: impactBurst 8s cubic-bezier(0.22, 1.28, 0.36, 1) infinite; }
-        .name-smear { transform-origin: 44px 108px; animation: nameSmear 0.95s cubic-bezier(0.22, 1.28, 0.36, 1) 0.25s both; }
-        .slash-line { stroke-dasharray: 820; animation: slashCut 0.9s cubic-bezier(0.22, 1, 0.36, 1) 0.55s both; }
-        .seal { transform-origin: 760px 108px; animation: sealDrop 0.65s cubic-bezier(0.22, 1.28, 0.36, 1) 0.85s both; }
-        .cursor { animation: blink 1.1s step-end infinite; }
-      }
-      @media (prefers-reduced-motion: reduce) {
-        .petal-anim { display: none; }
-      }
+      .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      .cursor { animation: blink 1s step-end infinite; }
     </style>
   </defs>
 
-  <!-- Sumi-e / Washi canvas -->
-  <rect width="860" height="250" rx="12" fill="#faf7f2" stroke="#d6cfc7" stroke-width="1.5"/>
+  <!-- Terminal frame -->
+  <rect width="860" height="215" rx="10" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1.2"/>
+  <rect width="860" height="215" rx="10" fill="url(#gridLight)" opacity="0.45"/>
 
-  <!-- Subtle ink brush diagonal backdrop shapes -->
-  <polygon points="0,0 320,0 180,250 0,250" fill="#ffffff" opacity="0.72"/>
-  <polygon points="560,0 860,0 860,250 470,250" fill="#f2ece4" opacity="0.45"/>
+  <!-- Title bar -->
+  <path d="M 0 10 Q 0 0 10 0 L 850 0 Q 860 0 860 10 L 860 32 L 0 32 Z" fill="#eaeef2"/>
+  <line x1="0" y1="32" x2="860" y2="32" stroke="#d0d7de" stroke-width="1"/>
+  <circle cx="22" cy="16" r="5.5" fill="#ff5f56"/>
+  <circle cx="40" cy="16" r="5.5" fill="#ffbd2e"/>
+  <circle cx="58" cy="16" r="5.5" fill="#27c93f"/>
+  <text x="430" y="20" text-anchor="middle" fill="#57606a" font-size="12" class="mono">sajid-sec@soc-console:~ — zsh</text>
 
-  <!-- Speed lines -->
-  <g opacity="0.8">
-    <rect class="speed-1" x="0" y="42" width="220" height="2.5" rx="1.2" fill="url(#slashGrad_light)"/>
-    <rect class="speed-2" x="0" y="96" width="290" height="3" rx="1.5" fill="url(#slashGrad_light)"/>
-    <rect class="speed-3" x="0" y="182" width="190" height="2" rx="1" fill="url(#slashGrad_light)"/>
+  <!-- Line 1: Boot -->
+  <text x="24" y="64" font-size="13.5" class="mono" opacity="0">
+    <tspan fill="#0969da" font-weight="600">[BOOT]</tspan>
+    <tspan fill="#57606a"> soc-kernel v2.6 :: telemetry, skewsentry &amp; chainsentry modules ready</tspan>
+    <animate attributeName="opacity" from="0" to="1" begin="0.1s" dur="0.3s" fill="freeze"/>
+  </text>
+
+  <!-- Line 2: Command typing -->
+  <g clip-path="url(#cmdClipLight)">
+    <text x="24" y="98" font-size="15.5" font-weight="600" class="mono">
+      <tspan fill="#047857">$</tspan>
+      <tspan fill="#0f172a"> sajid-sec --role </tspan>
+      <tspan fill="#047857">"Security / Detection Engineer"</tspan>
+    </text>
+  </g>
+  <rect x="24" y="83" width="9" height="17" fill="#047857" class="cursor">
+    <animate attributeName="x" from="24" to="608" begin="0.5s" dur="1.3s" fill="freeze"/>
+  </rect>
+
+  <!-- Line 3: SkewSentry-style alert -->
+  <g opacity="0">
+    <rect x="24" y="116" width="675" height="28" rx="5" fill="#fff8c5" stroke="#d4a72c" stroke-width="0.9"/>
+    <text x="34" y="135" font-size="13.5" class="mono">
+      <tspan fill="#cf222e" font-weight="700">[ALERT]</tspan>
+      <tspan fill="#9a6700" font-weight="600"> skewness +1.34 -&gt; BRUTE FORCE WARNING</tspan>
+      <tspan fill="#57606a">  |  window=30m  mode=pearson-median</tspan>
+    </text>
+    <animate attributeName="opacity" from="0" to="1" begin="2.0s" dur="0.35s" fill="freeze"/>
   </g>
 
-  <!-- Impact burst polygon & radial glow behind nameplate -->
-  <g class="burst">
-    <circle cx="215" cy="104" r="95" fill="url(#burstGrad_light)"/>
-    <polygon points="215,28 228,82 282,62 240,98 292,126 234,120 248,174 212,130 176,170 190,118 134,122 184,96 146,56 198,82"
-             fill="none" stroke="#c1121f" stroke-width="1.2" opacity="0.45"/>
-  </g>
+  <!-- Line 4: Identity -->
+  <text x="24" y="176" font-size="13.5" class="mono" opacity="0">
+    <tspan fill="#047857" font-weight="700">[OK]</tspan>
+    <tspan fill="#1f2328">    Sajid Ali Ansari  </tspan>
+    <tspan fill="#0969da">|</tspan>
+    <tspan fill="#1f2328">  Kolkata, India  </tspan>
+    <tspan fill="#0969da">|</tspan>
+    <tspan fill="#1f2328">  Python Security &amp; Detection Tooling</tspan>
+    <animate attributeName="opacity" from="0" to="1" begin="2.5s" dur="0.35s" fill="freeze"/>
+  </text>
 
-  <!-- Top HUD tag line -->
-  <text x="44" y="44" fill="#c1121f" font-size="11.5" font-weight="700" letter-spacing="2" class="mono">SYS://SAJID-SEC  ·  KOLKATA, INDIA</text>
-
-  <!-- Kanji stamps (防 defense · 検知 detection · 守 guard) -->
-  <g class="seal">
-    <rect x="650" y="34" width="166" height="44" rx="6" fill="#f2ece4" stroke="#c1121f" stroke-width="1.2"/>
-    <rect x="658" y="42" width="28" height="28" rx="4" fill="#c1121f"/>
-    <text x="672" y="62" text-anchor="middle" fill="#faf7f2" font-size="16" font-weight="700" class="sans">防</text>
-    <rect x="694" y="42" width="44" height="28" rx="4" fill="#c1121f"/>
-    <text x="716" y="61" text-anchor="middle" fill="#faf7f2" font-size="14" font-weight="700" class="sans">検知</text>
-    <rect x="746" y="42" width="28" height="28" rx="4" fill="#c1121f"/>
-    <text x="760" y="62" text-anchor="middle" fill="#faf7f2" font-size="16" font-weight="700" class="sans">守</text>
-    <text x="795" y="60" text-anchor="middle" fill="#4b5563" font-size="10.5" font-weight="700" class="mono">SOC</text>
-  </g>
-
-  <!-- Main Name with Sakuga Smear & Snap -->
-  <g class="name-smear">
-    <text x="44" y="114" fill="#111827" font-size="44" font-weight="900" letter-spacing="1.5" class="sans">SAJID ALI ANSARI</text>
-  </g>
-
-  <!-- Katana slash underline -->
-  <path class="slash-line" d="M 42 134 L 580 130 L 620 126" fill="none" stroke="url(#slashGrad_light)" stroke-width="3.5" stroke-linecap="round"/>
-
-  <!-- Typed Subtitle -->
-  <g class="sub-type">
-    <text x="44" y="169" fill="#e63946" font-size="15.5" font-weight="700" class="mono">&gt; Security Engineering | Detection Engineering | Python</text>
-  </g>
-  <rect x="582" y="155" width="9" height="17" fill="#c1121f" class="cursor"/>
-
-  <!-- Bottom info chips -->
-  <g font-size="11.5" class="mono">
-    <rect x="44" y="194" width="218" height="26" rx="4" fill="#fdf2f3" stroke="#e5a3aa"/>
-    <text x="153" y="211" text-anchor="middle" fill="#111827">B.Tech–M.Tech CSE-CyberSecurity</text>
-
-    <rect x="272" y="194" width="166" height="26" rx="4" fill="#fdf2f3" stroke="#e5a3aa"/>
-    <text x="355" y="211" text-anchor="middle" fill="#111827">TryHackMe Top 2%</text>
-
-    <rect x="448" y="194" width="176" height="26" rx="4" fill="#fdf2f3" stroke="#e5a3aa"/>
-    <text x="536" y="211" text-anchor="middle" fill="#c1121f" font-weight="700">Open to SOC Roles</text>
-  </g>
-
-  <!-- Drifting sakura/ember petals -->
-  <g class="petal-anim">
-    <path d="M 110 -16.3 C 114.5 -13.6, 115.4 -6.4, 110 -3.7 C 104.6 -6.4, 105.5 -13.6, 110 -16.3 Z" fill="#e63946" opacity="0.65">
-      <animateTransform attributeName="transform" type="translate" values="0,0; 35,280" dur="9s" begin="0s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;0.75;0.75;0" dur="9s" begin="0s" repeatCount="indefinite"/>
-    </path>
-    <path d="M 260 -19.2 C 263.8 -17.0, 264.5 -11.0, 260 -8.8 C 255.5 -11.0, 256.2 -17.0, 260 -19.2 Z" fill="#e63946" opacity="0.65">
-      <animateTransform attributeName="transform" type="translate" values="0,0; -28,280" dur="11s" begin="2.1s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;0.75;0.75;0" dur="11s" begin="2.1s" repeatCount="indefinite"/>
-    </path>
-    <path d="M 430 -19.0 C 435.0 -16.0, 436.0 -8.0, 430 -5.0 C 424.0 -8.0, 425.0 -16.0, 430 -19.0 Z" fill="#e63946" opacity="0.65">
-      <animateTransform attributeName="transform" type="translate" values="0,0; 42,280" dur="10s" begin="1.0s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;0.75;0.75;0" dur="10s" begin="1.0s" repeatCount="indefinite"/>
-    </path>
-    <path d="M 610 -15.6 C 614.0 -13.2, 614.8 -6.8, 610 -4.4 C 605.2 -6.8, 606.0 -13.2, 610 -15.6 Z" fill="#e63946" opacity="0.65">
-      <animateTransform attributeName="transform" type="translate" values="0,0; -35,280" dur="9.5s" begin="3.4s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;0.75;0.75;0" dur="9.5s" begin="3.4s" repeatCount="indefinite"/>
-    </path>
-    <path d="M 760 -22.6 C 764.8 -19.8, 765.7 -12.2, 760 -9.4 C 754.3 -12.2, 755.2 -19.8, 760 -22.6 Z" fill="#e63946" opacity="0.65">
-      <animateTransform attributeName="transform" type="translate" values="0,0; 30,280" dur="10.5s" begin="0.6s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;0.75;0.75;0" dur="10.5s" begin="0.6s" repeatCount="indefinite"/>
-    </path>
-    <path d="M 820 -16.9 C 823.5 -14.8, 824.2 -9.2, 820 -7.1 C 815.8 -9.2, 816.5 -14.8, 820 -16.9 Z" fill="#e63946" opacity="0.65">
-      <animateTransform attributeName="transform" type="translate" values="0,0; -22,280" dur="8.5s" begin="4.2s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0;0.75;0.75;0" dur="8.5s" begin="4.2s" repeatCount="indefinite"/>
-    </path>
-  </g>
-
-  <!-- Ink frame corners -->
-  <path d="M 16 28 L 16 16 L 34 16" fill="none" stroke="#c1121f" stroke-width="2"/>
-  <path d="M 826 234 L 844 234 L 844 216" fill="none" stroke="#c1121f" stroke-width="2"/>
+  <!-- Bottom accent bar -->
+  <rect x="0" y="211" width="860" height="4" rx="2" fill="url(#accentGradLight)"/>
 </svg>
