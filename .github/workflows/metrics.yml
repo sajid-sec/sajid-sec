@@ -29,3 +29,28 @@ jobs:
           plugin_languages: yes
           plugin_languages_limit: 6
           plugin_lines: yes
+
+      - name: Checkout repository to reveal metrics block if hidden
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Reveal metrics block in README when SVG exists
+        run: |
+          if [ -s assets/metrics.svg ]; then
+            python3 -c '
+          from pathlib import Path
+          p = Path("README.md")
+          text = p.read_text(encoding="utf-8")
+          text = text.replace("<!-- METRICS_BLOCK_START\n", "<!-- METRICS_BLOCK_START -->\n")
+          text = text.replace("\nMETRICS_BLOCK_END -->", "\n<!-- METRICS_BLOCK_END -->")
+          p.write_text(text, encoding="utf-8")
+          '
+            git config user.name "github-actions[bot]"
+            git config user.email "github-actions[bot]@users.noreply.github.com"
+            git add README.md
+            if ! git diff --cached --quiet; then
+              git commit -m "chore: display generated GitHub metrics SVG [skip ci]"
+              git push
+            fi
+          fi

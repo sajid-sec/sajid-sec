@@ -24,11 +24,24 @@ jobs:
             assets/snake-dark.svg?palette=github-dark&color_snake=#00ff9c
             assets/snake-light.svg?palette=github-light&color_snake=#0969da
 
+      - name: Reveal snake block in README when SVGs exist
+        run: |
+          if [ -s assets/snake-dark.svg ] && [ -s assets/snake-light.svg ]; then
+            python3 -c '
+          from pathlib import Path
+          p = Path("README.md")
+          text = p.read_text(encoding="utf-8")
+          text = text.replace("<!-- SNAKE_BLOCK_START\n", "<!-- SNAKE_BLOCK_START -->\n")
+          text = text.replace("\nSNAKE_BLOCK_END -->", "\n<!-- SNAKE_BLOCK_END -->")
+          p.write_text(text, encoding="utf-8")
+          '
+          fi
+
       - name: Commit and push snake SVGs
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add assets/snake-dark.svg assets/snake-light.svg
+          git add assets/snake-dark.svg assets/snake-light.svg README.md
           if ! git diff --cached --quiet; then
             git commit -m "chore: update contribution snake SVGs [skip ci]"
             git push

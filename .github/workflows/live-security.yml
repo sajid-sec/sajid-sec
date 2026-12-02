@@ -1,0 +1,87 @@
+name: Live Security Telemetry
+
+on:
+  schedule:
+    - cron: "30 2 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run-tools:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Clone ChainSentry and Skewsentry
+        run: |
+          mkdir -p /tmp/tools
+          git clone --depth 1 https://github.com/sajid-sec/ChainSentry.git /tmp/tools/ChainSentry
+          git clone --depth 1 https://github.com/sajid-sec/Skewsentry.git /tmp/tools/Skewsentry
+
+      - name: Install tool dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r /tmp/tools/ChainSentry/requirements.txt
+          pip install -r /tmp/tools/Skewsentry/requirements.txt
+
+      - name: Run ChainSentry on public repo dependencies (fail-graceful)
+        run: |
+          set +e
+          mkdir -p /tmp/cs_out /tmp/cs_assets
+          cs_ok=0
+          reports=""
+          for repo in ChainSentry Skewsentry; do
+            req="/tmp/tools/${repo}/requirements.txt"
+            out="/tmp/cs_out/${repo}.json"
+            if [ -f "$req" ]; then
+              (cd /tmp/tools/ChainSentry && python3 main.py --file "$req" --output "$out")
+              if [ $? -eq 0 ] && [ -s "$out" ]; then
+                reports="$reports $out"
+                cs_ok=1
+              fi
+            fi
+          done
+          if [ "$cs_ok" -eq 1 ]; then
+            python3 .github/scripts/render_chainsentry_badge.py --reports $reports --out-dir /tmp/cs_assets
+            if [ $? -eq 0 ] && [ -s /tmp/cs_assets/chainsentry-badge.svg ] && [ -s /tmp/cs_assets/chainsentry-badge-light.svg ]; then
+              mkdir -p assets
+              cp /tmp/cs_assets/chainsentry-badge.svg assets/chainsentry-badge.svg
+              cp /tmp/cs_assets/chainsentry-badge-light.svg assets/chainsentry-badge-light.svg
+              cp /tmp/cs_assets/chainsentry-summary.json assets/chainsentry-summary.json
+            else
+              echo "::warning::Badge rendering failed; preserving previous ChainSentry assets."
+            fi
+          else
+            echo "::warning::ChainSentry execution failed; preserving previous ChainSentry assets."
+          fi
+
+      - name: Run SkewSentry on bundled sample log (fail-graceful)
+        run: |
+          set +e
+          LOG_PATH="${{ github.workspace }}/.github/samples/sample_access.log"
+          OUT_PNG="/tmp/skewsentry-latest.png"
+          (cd /tmp/tools/Skewsentry && python3 skewsentry.py "$LOG_PATH" --format apache --window 30 --plot --outfile "$OUT_PNG")
+          if [ $? -eq 0 ] && [ -s "$OUT_PNG" ]; then
+            mkdir -p assets
+            cp "$OUT_PNG" assets/skewsentry-latest.png
+          else
+            echo "::warning::SkewSentry execution failed; preserving previous SkewSentry chart."
+          fi
+
+      - name: Commit and push updated telemetry assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A assets/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: update live ChainSentry and SkewSentry assets [skip ci]"
+            git push
+          fi
