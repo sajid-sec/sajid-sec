@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="194" viewBox="0 0 880 194" role="img" aria-label="Cybersecurity learning journey, degree, certifications, and competition milestones">
+  <style>
+  .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace; }
+  @media (prefers-reduced-motion: reduce) { .anim-fx { display: none; } }
+</style>
+  <rect width="880" height="194" rx="12" fill="#ffffff" stroke="#f0d4e1" stroke-width="1"/>
+  <line x1="126" y1="26" x2="126" y2="168" stroke="#f0d4e1" stroke-width="2"/>
+
+  <text x="22" y="42" fill="#e05780" font-size="11.5" font-weight="700" class="mono">2025 - 2030</text>
+  <circle cx="126" cy="38" r="5" fill="#e05780" stroke="#ffffff" stroke-width="2"/>
+  <text x="150" y="42" fill="#231627" font-size="14" font-weight="700" class="sans">B.Tech-M.Tech Integrated CSE (Cybersecurity)</text>
+  <text x="150" y="61" fill="#6c5973" font-size="12" class="sans">UPSIFS Lucknow (affiliated with NFSU Gandhinagar) · Awarded Dean's Letter of Recommendation</text>
+
+  <line x1="150" y1="74" x2="856" y2="74" stroke="#f0d4e1" stroke-width="1"/>
+
+  <text x="22" y="99" fill="#0ea5e9" font-size="11.5" font-weight="700" class="mono">FEB 2026</text>
+  <circle cx="126" cy="95" r="5" fill="#0ea5e9" stroke="#ffffff" stroke-width="2"/>
+  <text x="150" y="99" fill="#231627" font-size="14" font-weight="700" class="sans">Certifications &amp; Structured Training</text>
+  <text x="150" y="118" fill="#6c5973" font-size="12" class="sans">Google Professional Cybersecurity Certificate · TryHackMe Cyber Security 101 · Deloitte Cyber Job Simulation (Forage)</text>
+
+  <line x1="150" y1="131" x2="856" y2="131" stroke="#f0d4e1" stroke-width="1"/>
+
+  <text x="22" y="156" fill="#e05780" font-size="11.5" font-weight="700" class="mono">2026</text>
+  <circle cx="126" cy="152" r="5" fill="#e05780" stroke="#ffffff" stroke-width="2"/>
+  <text x="150" y="156" fill="#231627" font-size="14" font-weight="700" class="sans">Competitions &amp; Applied Security Practice</text>
+  <text x="150" y="175" fill="#6c5973" font-size="12" class="sans">SIH Qualifier Winner (NER-SAFE 2026, team of 6) · Digital Domination 2.0 (14th/60, Byte Battalion) · Terrier Cyber Quest · THM Top 2%</text>
+</svg>

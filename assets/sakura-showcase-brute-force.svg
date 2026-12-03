@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="154" viewBox="0 0 880 154" role="img" aria-label="brute-force-simulator — Controlled local Flask authentication lab">
+  <style>
+  .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace; }
+  @media (prefers-reduced-motion: reduce) { .anim-fx { display: none; } }
+</style>
+  <rect width="880" height="154" rx="12" fill="#221c30" stroke="#3c3152" stroke-width="1"/>
+  <rect x="734" y="0" width="128" height="3" rx="1.5" fill="#ff9ebb"/>
+
+  <rect x="22" y="16" width="368" height="122" rx="10" fill="#2a223b" stroke="#3c3152" stroke-width="1"/>
+  <text x="38" y="34" fill="#ff9ebb" font-size="10.5" font-weight="700" class="mono">127.0.0.1 · CONTROLLED LOCAL LAB ONLY</text>
+  <rect x="38" y="54" width="90" height="44" rx="7" fill="#221c30" stroke="#ff9ebb" stroke-width="1.3"/>
+  <text x="83" y="73" text-anchor="middle" fill="#ffe5ec" font-size="10.5" font-weight="700" class="mono">Requests</text>
+  <text x="83" y="88" text-anchor="middle" fill="#b9aec8" font-size="9.5" class="mono">driver</text>
+  <line x1="130" y1="76" x2="156" y2="76" stroke="#ff9ebb" stroke-width="1.5" stroke-dasharray="3 3"/>
+  <rect x="158" y="54" width="96" height="44" rx="7" fill="#221c30" stroke="#7ee8fa" stroke-width="1.4"/>
+  <text x="206" y="73" text-anchor="middle" fill="#7ee8fa" font-size="10.5" font-weight="700" class="mono">Flask App</text>
+  <text x="206" y="88" text-anchor="middle" fill="#b9aec8" font-size="9.5" class="mono">local auth</text>
+  <line x1="256" y1="76" x2="282" y2="76" stroke="#7ee8fa" stroke-width="1.5"/>
+  <rect x="284" y="54" width="90" height="44" rx="7" fill="#221c30" stroke="#3c3152" stroke-width="1.3"/>
+  <text x="329" y="73" text-anchor="middle" fill="#ffe5ec" font-size="10.5" font-weight="700" class="mono">Test Logs</text>
+  <text x="329" y="88" text-anchor="middle" fill="#ff9ebb" font-size="9.5" class="mono">study</text>
+  <text x="38" y="122" fill="#b9aec8" font-size="9.5" class="mono">Pairs with detection scripts to benchmark alert rules</text>
+
+  <text x="416" y="30" fill="#ff9ebb" font-size="11" font-weight="700" letter-spacing="1.2" class="mono">04 // EDUCATIONAL AUTHENTICATION LAB</text>
+  <text x="416" y="59" fill="#ffe5ec" font-size="24" font-weight="800" class="sans">brute-force-simulator</text>
+  <text x="416" y="84" fill="#f7eef4" font-size="12.5" class="sans">Local-only learning environment pairing a minimal Flask login page</text>
+  <text x="416" y="102" fill="#f7eef4" font-size="12.5" class="sans">with a Python Requests runner to study attacks and emit clean test logs.</text>
+  <text x="416" y="132" fill="#7ee8fa" font-size="11.5" font-weight="700" class="mono">Python · Flask · Requests · Safe localhost sandbox</text>
+</svg>

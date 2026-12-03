@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="154" viewBox="0 0 880 154" role="img" aria-label="SkewSentry — Statistical anomaly detection using Pearson median skewness">
+  <style>
+  .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace; }
+  @media (prefers-reduced-motion: reduce) { .anim-fx { display: none; } }
+</style>
+  <rect width="880" height="154" rx="12" fill="#221c30" stroke="#3c3152" stroke-width="1"/>
+  <rect x="18" y="0" width="128" height="3" rx="1.5" fill="#ff9ebb"/>
+  <text x="24" y="30" fill="#ff9ebb" font-size="11" font-weight="700" letter-spacing="1.2" class="mono">01 // STATISTICAL DETECTION</text>
+  <text x="24" y="59" fill="#ffe5ec" font-size="24" font-weight="800" class="sans">SkewSentry</text>
+  <text x="24" y="84" fill="#f7eef4" font-size="12.5" class="sans">Computes Pearson median skewness on sliding SSH and Apache/Nginx</text>
+  <text x="24" y="102" fill="#f7eef4" font-size="12.5" class="sans">log windows to catch brute-force spikes &amp; slow exfiltration (no ML).</text>
+  <text x="24" y="132" fill="#7ee8fa" font-size="11.5" font-weight="700" class="mono">Python · SciPy · Rich · pytest · 68 automated tests</text>
+
+  <rect x="506" y="16" width="352" height="122" rx="10" fill="#2a223b" stroke="#3c3152" stroke-width="1"/>
+  <text x="522" y="34" fill="#b9aec8" font-size="10.5" class="mono">|sk| WINDOW DISTRIBUTION</text>
+  <text x="842" y="34" text-anchor="end" fill="#ff9ebb" font-size="10.5" font-weight="700" class="mono">CRITICAL &gt;= 2.5</text>
+  <line x1="522" y1="54" x2="842" y2="54" stroke="#ff9ebb" stroke-width="1" stroke-dasharray="3 3" opacity="0.5"/>
+  <line x1="522" y1="76" x2="842" y2="76" stroke="#7ee8fa" stroke-width="1" stroke-dasharray="3 3" opacity="0.45"/>
+  <line x1="522" y1="118" x2="842" y2="118" stroke="#3c3152" stroke-width="1.2"/>
+  <path d="M 526 118 C 562 116, 586 76, 616 76 C 646 76, 670 116, 718 118" fill="none" stroke="#7ee8fa" stroke-width="2" opacity="0.8"/>
+  <path d="M 526 118 C 635 117, 706 113, 748 80 C 770 62, 788 42, 808 50 C 824 58, 830 98, 838 118" fill="none" stroke="#ff9ebb" stroke-width="2.4"/>
+  <circle cx="800" cy="48" r="4.2" fill="#ff9ebb">
+    <animate class="anim-fx" attributeName="r" values="3.5;5.4;3.5" dur="3.6s" repeatCount="indefinite"/>
+  </circle>
+  <text x="616" y="131" text-anchor="middle" fill="#b9aec8" font-size="9.5" class="mono">baseline μ</text>
+  <text x="798" y="131" text-anchor="middle" fill="#ff9ebb" font-size="9.5" font-weight="700" class="mono">burst spike |sk|</text>
+</svg>

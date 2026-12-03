@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="106" viewBox="0 0 880 106" role="img" aria-label="Sajid Ali Ansari — Closing profile plate">
+  <defs>
+    <linearGradient id="cBar_dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff9ebb"/>
+      <stop offset="50%" stop-color="#7ee8fa"/>
+      <stop offset="100%" stop-color="#3c3152" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+  .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace; }
+  @media (prefers-reduced-motion: reduce) { .anim-fx { display: none; } }
+</style>
+  </defs>
+  <rect width="880" height="106" rx="12" fill="#1d172a" stroke="#3c3152" stroke-width="1"/>
+  <rect x="0" y="0" width="880" height="3" rx="1.5" fill="url(#cBar_dark)"/>
+  <g fill="#ff9ebb" opacity="0.34"><ellipse cx="48.0" cy="42.8" rx="6.5" ry="10.4" transform="rotate(0 48.0 54.0)"/><ellipse cx="48.0" cy="42.8" rx="6.5" ry="10.4" transform="rotate(72 48.0 54.0)"/><ellipse cx="48.0" cy="42.8" rx="6.5" ry="10.4" transform="rotate(144 48.0 54.0)"/><ellipse cx="48.0" cy="42.8" rx="6.5" ry="10.4" transform="rotate(216 48.0 54.0)"/><ellipse cx="48.0" cy="42.8" rx="6.5" ry="10.4" transform="rotate(288 48.0 54.0)"/><circle cx="48.0" cy="54.0" r="3.6" fill="#7ee8fa"/></g>
+  <g class="anim-fx" transform="translate(836,-10)">
+      <g opacity="0.65">
+        <animateTransform attributeName="transform" type="translate" values="0,0; -18,48; -32,120" dur="8.5s" begin="-2.0s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.65;0.65;0" keyTimes="0;0.15;0.82;1" dur="8.5s" begin="-2.0s" repeatCount="indefinite"/>
+        <path d="M 0 5.3 C -4.2 3.6, -5.1 -1.5, -2.2 -4.9 Q -0.7 -5.2, 0 -3.3 Q 0.7 -5.2, 2.2 -4.9 C 5.1 -1.5, 4.2 3.6, 0 5.3 Z" fill="#ffe5ec"><animateTransform attributeName="transform" type="rotate" values="-18;38;-18" dur="5.9s" begin="-2.0s" repeatCount="indefinite"/></path>
+      </g>
+    </g>
+  <g class="anim-fx" transform="translate(796,-10)">
+      <g opacity="0.45">
+        <animateTransform attributeName="transform" type="translate" values="0,0; 14,47; -8,118" dur="9.8s" begin="-5.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.45;0.45;0" keyTimes="0;0.15;0.82;1" dur="9.8s" begin="-5.4s" repeatCount="indefinite"/>
+        <path d="M 0 4.0 C -3.2 2.7, -3.9 -1.2, -1.7 -3.8 Q -0.5 -4.0, 0 -2.5 Q 0.5 -4.0, 1.7 -3.8 C 3.9 -1.2, 3.2 2.7, 0 4.0 Z" fill="#7ee8fa"><animateTransform attributeName="transform" type="rotate" values="-18;38;-18" dur="6.9s" begin="-5.4s" repeatCount="indefinite"/></path>
+      </g>
+    </g>
+  <text x="86" y="46" fill="#ffe5ec" font-size="15.5" font-weight="800" letter-spacing="0.4" class="sans">SAJID ALI ANSARI · sajid-sec</text>
+  <text x="86" y="68" fill="#b9aec8" font-size="12" class="mono">Cybersecurity Student (UPSIFS Lucknow) · Detection Engineering &amp; Python Security Tooling</text>
+  <text x="844" y="46" text-anchor="end" fill="#7ee8fa" font-size="11" font-weight="700" class="mono">KOLKATA, INDIA</text>
+</svg>

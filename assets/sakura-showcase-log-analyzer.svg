@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="154" viewBox="0 0 880 154" role="img" aria-label="log-analyzer — Apache and Nginx authentication compromise triage">
+  <style>
+  .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace; }
+  @media (prefers-reduced-motion: reduce) { .anim-fx { display: none; } }
+</style>
+  <rect width="880" height="154" rx="12" fill="#221c30" stroke="#3c3152" stroke-width="1"/>
+  <rect x="18" y="0" width="128" height="3" rx="1.5" fill="#7ee8fa"/>
+  <text x="24" y="30" fill="#7ee8fa" font-size="11" font-weight="700" letter-spacing="1.2" class="mono">03 // SOC LOG INVESTIGATION</text>
+  <text x="24" y="59" fill="#ffe5ec" font-size="24" font-weight="800" class="sans">log-analyzer</text>
+  <text x="24" y="84" fill="#f7eef4" font-size="12.5" class="sans">Detects 4+ failed HTTP logins in 5-minute windows, correlates IPs</text>
+  <text x="24" y="102" fill="#f7eef4" font-size="12.5" class="sans">that later receive HTTP 200/302 as compromised, and outputs JSON.</text>
+  <text x="24" y="132" fill="#ff9ebb" font-size="11.5" font-weight="700" class="mono">Python · Regex · Structured JSON threat reports</text>
+
+  <rect x="506" y="16" width="352" height="122" rx="10" fill="#2a223b" stroke="#3c3152" stroke-width="1"/>
+  <text x="522" y="34" fill="#b9aec8" font-size="10.5" class="mono">AUTH EVENT CORRELATION (5m WINDOW)</text>
+  <rect x="522" y="44" width="320" height="18" rx="4" fill="#221c30" stroke="#3c3152" stroke-width="0.8"/>
+  <text x="532" y="57" fill="#b9aec8" font-size="10" class="mono">POST /login · 401 FAIL x4 within 5m</text>
+  <rect x="522" y="67" width="320" height="18" rx="4" fill="#221c30" stroke="#ff9ebb" stroke-width="0.9"/>
+  <text x="532" y="80" fill="#ff9ebb" font-size="10" font-weight="700" class="mono">[FLAG] Brute-force threshold exceeded</text>
+  <rect x="522" y="90" width="320" height="22" rx="4" fill="#221c30" stroke="#7ee8fa" stroke-width="1.3">
+    <animate class="anim-fx" attributeName="opacity" values="0.72;1;0.72" dur="3.8s" repeatCount="indefinite"/>
+  </rect>
+  <text x="532" y="105" fill="#7ee8fa" font-size="10.2" font-weight="700" class="mono">[ALERT] Subsequent HTTP 200/302 -&gt; JSON</text>
+  <text x="522" y="129" fill="#b9aec8" font-size="9.5" class="mono">Apache / Nginx access log parser · no external agents</text>
+</svg>

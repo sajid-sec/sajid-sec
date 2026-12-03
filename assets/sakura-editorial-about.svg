@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="156" viewBox="0 0 880 156" role="img" aria-label="About Sajid Ali Ansari and technical focus areas">
+  <style>
+  .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace; }
+  @media (prefers-reduced-motion: reduce) { .anim-fx { display: none; } }
+</style>
+  <rect width="880" height="156" rx="12" fill="#221c30" stroke="#3c3152" stroke-width="1"/>
+  <rect x="0" y="18" width="4" height="120" rx="2" fill="#ff9ebb"/>
+  <text x="22" y="34" fill="#ff9ebb" font-size="11" font-weight="700" letter-spacing="1.2" class="mono">01 // PROFILE BRIEF</text>
+  <text x="22" y="60" fill="#ffe5ec" font-size="13.5" font-weight="700" class="sans">BTech-MTech Integrated CSE (Cybersecurity)</text>
+  <text x="22" y="82" fill="#f7eef4" font-size="12" class="sans">Student at UPSIFS Lucknow (NFSU Gandhinagar), developing</text>
+  <text x="22" y="100" fill="#f7eef4" font-size="12" class="sans">small, testable Python security tools while building deep</text>
+  <text x="22" y="118" fill="#f7eef4" font-size="12" class="sans">foundations in networking, Linux systems, and detection.</text>
+  <text x="22" y="139" fill="#b9aec8" font-size="11" class="mono">2025-2030 · Focused on defensive engineering clarity</text>
+
+  <line x1="426" y1="18" x2="426" y2="138" stroke="#3c3152" stroke-width="1"/>
+  <text x="444" y="34" fill="#7ee8fa" font-size="11" font-weight="700" letter-spacing="1.2" class="mono">TECHNICAL INTERESTS</text>
+  <rect x="444" y="46" width="202" height="28" rx="6" fill="#2a223b" stroke="#3c3152" stroke-width="1"/><rect x="444" y="51" width="3" height="18" rx="1.5" fill="#ff9ebb"/><text x="455" y="64" fill="#ffe5ec" font-size="11" font-weight="700" class="sans">Detection Eng.</text>
+<rect x="658" y="46" width="202" height="28" rx="6" fill="#2a223b" stroke="#3c3152" stroke-width="1"/><rect x="658" y="51" width="3" height="18" rx="1.5" fill="#7ee8fa"/><text x="669" y="64" fill="#ffe5ec" font-size="11" font-weight="700" class="sans">Threat &amp; Log Analysis</text>
+<rect x="444" y="80" width="202" height="28" rx="6" fill="#2a223b" stroke="#3c3152" stroke-width="1"/><rect x="444" y="85" width="3" height="18" rx="1.5" fill="#7ee8fa"/><text x="455" y="98" fill="#ffe5ec" font-size="11" font-weight="700" class="sans">Dependency Audit</text>
+<rect x="658" y="80" width="202" height="28" rx="6" fill="#2a223b" stroke="#3c3152" stroke-width="1"/><rect x="658" y="85" width="3" height="18" rx="1.5" fill="#ff9ebb"/><text x="669" y="98" fill="#ffe5ec" font-size="11" font-weight="700" class="sans">Network Security</text>
+<rect x="444" y="114" width="202" height="28" rx="6" fill="#2a223b" stroke="#3c3152" stroke-width="1"/><rect x="444" y="119" width="3" height="18" rx="1.5" fill="#ff9ebb"/><text x="455" y="132" fill="#ffe5ec" font-size="11" font-weight="700" class="sans">Python &amp; Systems</text>
+<rect x="658" y="114" width="202" height="28" rx="6" fill="#2a223b" stroke="#3c3152" stroke-width="1"/><rect x="658" y="119" width="3" height="18" rx="1.5" fill="#7ee8fa"/><text x="669" y="132" fill="#ffe5ec" font-size="11" font-weight="700" class="sans">Linux &amp; Ops</text>
+</svg>

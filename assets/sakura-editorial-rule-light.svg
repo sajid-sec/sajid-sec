@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="18" viewBox="0 0 880 18" role="img" aria-label="Editorial section divider">
+  <defs>
+    <linearGradient id="rGrad_light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e05780"/>
+      <stop offset="35%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#f0d4e1" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+  <rect x="0" y="7.5" width="18" height="3" rx="1.5" fill="#e05780"/>
+  <circle cx="26" cy="9" r="2.2" fill="#0ea5e9"/>
+  <line x1="36" y1="9" x2="880" y2="9" stroke="url(#rGrad_light)" stroke-width="1.2"/>
+</svg>

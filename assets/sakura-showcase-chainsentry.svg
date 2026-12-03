@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="154" viewBox="0 0 880 154" role="img" aria-label="ChainSentry — Python software supply-chain dependency auditor">
+  <style>
+  .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace; }
+  @media (prefers-reduced-motion: reduce) { .anim-fx { display: none; } }
+</style>
+  <rect width="880" height="154" rx="12" fill="#221c30" stroke="#3c3152" stroke-width="1"/>
+  <rect x="734" y="0" width="128" height="3" rx="1.5" fill="#7ee8fa"/>
+
+  <rect x="22" y="16" width="368" height="122" rx="10" fill="#2a223b" stroke="#3c3152" stroke-width="1"/>
+  <text x="38" y="34" fill="#b9aec8" font-size="10.5" class="mono">DEPENDENCY AUDIT PIPELINE</text>
+  <path d="M 104 78 L 166 56 M 104 78 L 166 78 M 104 78 L 166 102 M 262 56 L 306 78 M 262 78 L 306 78 M 262 102 L 306 78" stroke="#3c3152" stroke-width="1.4"/>
+  <rect x="38" y="64" width="68" height="28" rx="6" fill="#221c30" stroke="#7ee8fa" stroke-width="1.4"/>
+  <text x="72" y="82" text-anchor="middle" fill="#7ee8fa" font-size="10" font-weight="700" class="mono">reqs.txt</text>
+  <rect x="166" y="44" width="96" height="22" rx="5" fill="#221c30" stroke="#ff9ebb" stroke-width="1.2"/>
+  <text x="214" y="59" text-anchor="middle" fill="#ff9ebb" font-size="10" class="mono">OSV.dev CVE</text>
+  <rect x="166" y="70" width="96" height="22" rx="5" fill="#221c30" stroke="#7ee8fa" stroke-width="1.2"/>
+  <text x="214" y="85" text-anchor="middle" fill="#ffe5ec" font-size="10" class="mono">Levenshtein</text>
+  <rect x="166" y="96" width="96" height="22" rx="5" fill="#221c30" stroke="#3c3152" stroke-width="1.2"/>
+  <text x="214" y="111" text-anchor="middle" fill="#b9aec8" font-size="10" class="mono">PyPI age</text>
+  <rect x="306" y="61" width="68" height="34" rx="6" fill="#221c30" stroke="#ff9ebb" stroke-width="1.5"/>
+  <text x="340" y="76" text-anchor="middle" fill="#ffe5ec" font-size="9.5" font-weight="700" class="mono">HIGH/MED</text>
+  <text x="340" y="89" text-anchor="middle" fill="#7ee8fa" font-size="9.5" class="mono">/ LOW</text>
+  <rect class="anim-fx" x="34" y="42" width="10" height="82" rx="4" fill="#7ee8fa" opacity="0">
+    <animateTransform attributeName="transform" type="translate" values="0,0;320,0;320,0" keyTimes="0;0.35;1" dur="7s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0.24;0;0" keyTimes="0;0.18;0.35;1" dur="7s" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="416" y="30" fill="#7ee8fa" font-size="11" font-weight="700" letter-spacing="1.2" class="mono">02 // SUPPLY-CHAIN SECURITY</text>
+  <text x="416" y="59" fill="#ffe5ec" font-size="24" font-weight="800" class="sans">ChainSentry</text>
+  <text x="416" y="84" fill="#f7eef4" font-size="12.5" class="sans">Checks Python requirements.txt manifests against OSV.dev CVEs,</text>
+  <text x="416" y="102" fill="#f7eef4" font-size="12.5" class="sans">Levenshtein typosquatting distance, and PyPI release staleness.</text>
+  <text x="416" y="132" fill="#ff9ebb" font-size="11.5" font-weight="700" class="mono">Python · OSV.dev · Levenshtein · Rich · Severity risk scoring</text>
+</svg>

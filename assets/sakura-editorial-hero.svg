@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="304" viewBox="0 0 880 304" role="img" aria-label="Sajid Ali Ansari — Cybersecurity Student, Detection Engineering and Python Tooling">
+  <defs>
+    <linearGradient id="hBg_dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#16121e"/>
+      <stop offset="55%" stop-color="#1d172a"/>
+      <stop offset="100%" stop-color="#221c30"/>
+    </linearGradient>
+    <linearGradient id="hAccent_dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff9ebb"/>
+      <stop offset="65%" stop-color="#7ee8fa"/>
+      <stop offset="100%" stop-color="#7ee8fa" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+  .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace; }
+  @media (prefers-reduced-motion: reduce) { .anim-fx { display: none; } }
+</style>
+  </defs>
+
+  <rect width="880" height="304" rx="14" fill="url(#hBg_dark)" stroke="#3c3152" stroke-width="1"/>
+  <rect x="24" y="26" width="3" height="252" rx="1.5" fill="#ff9ebb" opacity="0.85"/>
+  <path d="M 485 0 L 535 0 L 470 304 L 420 304 Z" fill="#ff9ebb" opacity="0.045"/>
+  <path d="M 520 0 L 542 0 L 477 304 L 455 304 Z" fill="#7ee8fa" opacity="0.055"/>
+
+  <g>
+    <animateTransform class="anim-fx" attributeName="transform" type="rotate" values="-0.6 870 20; 0.7 870 20; -0.6 870 20" dur="12s" repeatCount="indefinite"/>
+    <path d="M 790 295 C 825 225, 845 145, 878 58" fill="none" stroke="#3c3152" stroke-width="1.8" stroke-linecap="round"/>
+    <g fill="#ff9ebb" opacity="0.25"><ellipse cx="858.0" cy="64.1" rx="5.8" ry="9.3" transform="rotate(0 858.0 74.0)"/><ellipse cx="858.0" cy="64.1" rx="5.8" ry="9.3" transform="rotate(72 858.0 74.0)"/><ellipse cx="858.0" cy="64.1" rx="5.8" ry="9.3" transform="rotate(144 858.0 74.0)"/><ellipse cx="858.0" cy="64.1" rx="5.8" ry="9.3" transform="rotate(216 858.0 74.0)"/><ellipse cx="858.0" cy="64.1" rx="5.8" ry="9.3" transform="rotate(288 858.0 74.0)"/><circle cx="858.0" cy="74.0" r="3.2" fill="#7ee8fa"/></g>
+    <g fill="#ffe5ec" opacity="0.24"><ellipse cx="824.0" cy="145.2" rx="4.0" ry="6.4" transform="rotate(0 824.0 152.0)"/><ellipse cx="824.0" cy="145.2" rx="4.0" ry="6.4" transform="rotate(72 824.0 152.0)"/><ellipse cx="824.0" cy="145.2" rx="4.0" ry="6.4" transform="rotate(144 824.0 152.0)"/><ellipse cx="824.0" cy="145.2" rx="4.0" ry="6.4" transform="rotate(216 824.0 152.0)"/><ellipse cx="824.0" cy="145.2" rx="4.0" ry="6.4" transform="rotate(288 824.0 152.0)"/><circle cx="824.0" cy="152.0" r="2.2" fill="#ff9ebb"/></g>
+  </g>
+
+  <g class="anim-fx" transform="translate(490,-14)">
+      <g opacity="0.55">
+        <animateTransform attributeName="transform" type="translate" values="0,0; 22,130; 10,325" dur="11s" begin="-2.1s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.55;0.55;0" keyTimes="0;0.15;0.82;1" dur="11s" begin="-2.1s" repeatCount="indefinite"/>
+        <path d="M 0 5.3 C -4.2 3.6, -5.1 -1.5, -2.2 -4.9 Q -0.7 -5.2, 0 -3.3 Q 0.7 -5.2, 2.2 -4.9 C 5.1 -1.5, 4.2 3.6, 0 5.3 Z" fill="#ff9ebb"><animateTransform attributeName="transform" type="rotate" values="-18;38;-18" dur="7.7s" begin="-2.1s" repeatCount="indefinite"/></path>
+      </g>
+    </g>
+  <g class="anim-fx" transform="translate(536,-16)">
+      <g opacity="0.48">
+        <animateTransform attributeName="transform" type="translate" values="0,0; -16,132; 14,330" dur="12.8s" begin="-6.5s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.48;0.48;0" keyTimes="0;0.15;0.82;1" dur="12.8s" begin="-6.5s" repeatCount="indefinite"/>
+        <path d="M 0 4.0 C -3.2 2.7, -3.9 -1.2, -1.7 -3.8 Q -0.5 -4.0, 0 -2.5 Q 0.5 -4.0, 1.7 -3.8 C 3.9 -1.2, 3.2 2.7, 0 4.0 Z" fill="#ffe5ec"><animateTransform attributeName="transform" type="rotate" values="-18;38;-18" dur="9.0s" begin="-6.5s" repeatCount="indefinite"/></path>
+      </g>
+    </g>
+  <g class="anim-fx" transform="translate(835,-14)">
+      <g opacity="0.4">
+        <animateTransform attributeName="transform" type="translate" values="0,0; -18,128; 8,320" dur="10.2s" begin="-4.0s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0;0.4;0.4;0" keyTimes="0;0.15;0.82;1" dur="10.2s" begin="-4.0s" repeatCount="indefinite"/>
+        <path d="M 0 5.6 C -4.5 3.8, -5.4 -1.6, -2.3 -5.2 Q -0.7 -5.5, 0 -3.5 Q 0.7 -5.5, 2.3 -5.2 C 5.4 -1.6, 4.5 3.8, 0 5.6 Z" fill="#7ee8fa"><animateTransform attributeName="transform" type="rotate" values="-18;38;-18" dur="7.1s" begin="-4.0s" repeatCount="indefinite"/></path>
+      </g>
+    </g>
+
+  <text x="44" y="44" fill="#7ee8fa" font-size="11.5" font-weight="700" letter-spacing="1.6" class="mono">00 // SAJID-SEC · KOLKATA, INDIA</text>
+  <line x1="44" y1="56" x2="480" y2="56" stroke="#3c3152" stroke-width="1"/>
+
+  <text x="44" y="114" fill="#b9aec8" font-size="22" font-weight="600" letter-spacing="4" class="sans">SAJID</text>
+  <text x="44" y="166" fill="#ffe5ec" font-size="48" font-weight="800" letter-spacing="-0.8" class="sans">ALI ANSARI</text>
+
+  <rect x="44" y="182" width="380" height="3.5" rx="1.75" fill="url(#hAccent_dark)">
+    <animate class="anim-fx" attributeName="width" values="140;380;380" keyTimes="0;0.14;1" dur="10s" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="44" y="216" fill="#ff9ebb" font-size="14.5" font-weight="700" class="mono">Cybersecurity Student · Detection Engineering</text>
+  <text x="44" y="242" fill="#f7eef4" font-size="12.5" class="sans">Building practical Python tools for statistical log anomaly detection</text>
+  <text x="44" y="261" fill="#b9aec8" font-size="12.5" class="sans">and Python supply-chain auditing without bloated ML signatures.</text>
+
+  <rect x="536" y="28" width="318" height="248" rx="12" fill="#221c30" stroke="#3c3152" stroke-width="1.2"/>
+  <rect x="556" y="28" width="96" height="3" rx="1.5" fill="#7ee8fa"/>
+  <text x="556" y="56" fill="#7ee8fa" font-size="11" font-weight="700" letter-spacing="1.2" class="mono">OPERATOR DOSSIER</text>
+  <g fill="#ff9ebb" opacity="0.45"><ellipse cx="828.0" cy="43.9" rx="4.7" ry="7.5" transform="rotate(0 828.0 52.0)"/><ellipse cx="828.0" cy="43.9" rx="4.7" ry="7.5" transform="rotate(72 828.0 52.0)"/><ellipse cx="828.0" cy="43.9" rx="4.7" ry="7.5" transform="rotate(144 828.0 52.0)"/><ellipse cx="828.0" cy="43.9" rx="4.7" ry="7.5" transform="rotate(216 828.0 52.0)"/><ellipse cx="828.0" cy="43.9" rx="4.7" ry="7.5" transform="rotate(288 828.0 52.0)"/><circle cx="828.0" cy="52.0" r="2.6" fill="#7ee8fa"/></g>
+
+  <line x1="556" y1="68" x2="834" y2="68" stroke="#3c3152" stroke-width="1"/>
+  <text x="556" y="88" fill="#b9aec8" font-size="10.5" class="mono">DEGREE</text>
+  <text x="556" y="106" fill="#ffe5ec" font-size="12.5" font-weight="700" class="sans">B.Tech-M.Tech CSE (Cybersecurity)</text>
+
+  <line x1="556" y1="120" x2="834" y2="120" stroke="#3c3152" stroke-width="1"/>
+  <text x="556" y="140" fill="#b9aec8" font-size="10.5" class="mono">INSTITUTION · COHORT</text>
+  <text x="556" y="158" fill="#ffe5ec" font-size="12.5" font-weight="700" class="sans">UPSIFS Lucknow (NFSU) · 2025-2030</text>
+
+  <line x1="556" y1="172" x2="834" y2="172" stroke="#3c3152" stroke-width="1"/>
+  <text x="556" y="192" fill="#b9aec8" font-size="10.5" class="mono">VERIFIED STANDING</text>
+  <text x="556" y="210" fill="#ff9ebb" font-size="12.5" font-weight="700" class="mono">TryHackMe Top 2% · Dean's LoR</text>
+
+  <line x1="556" y1="224" x2="834" y2="224" stroke="#3c3152" stroke-width="1"/>
+  <text x="556" y="244" fill="#b9aec8" font-size="10.5" class="mono">TARGET ROLES</text>
+  <text x="556" y="262" fill="#7ee8fa" font-size="12.5" font-weight="700" class="mono">SOC Analyst · Junior Detection Eng.</text>
+</svg>
