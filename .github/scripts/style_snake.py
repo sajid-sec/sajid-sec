@@ -12,6 +12,7 @@ def restyle(path: Path, dark: bool) -> None:
     border = "#2D2E35" if dark else "#CFC9BD"
     cs = "#B83A45" if dark else "#A52D3A"
     ce = "#1B1B20" if dark else "#E5E0D6"
+    secondary = "#687C80" if dark else "#64777A"
     c1, c2, c3, c4 = (
         ("#4A2429", "#7D2F37", "#B83A45", "#E8E0D2")
         if dark
@@ -22,21 +23,24 @@ def restyle(path: Path, dark: bool) -> None:
     svg = re.sub(r":root\{[^}]+\}", f":root{{{new_vars}}}", svg, count=1)
     svg = svg.replace("shape-rendering:geometricPrecision", "shape-rendering:crispEdges")
 
-    # Ensure crisp dark/light card background inside the SVG frame if not already added
-    if 'data-kinetic-bg="1"' not in svg:
-        svg = re.sub(
-            r'(<svg\b[^>]*>)',
-            rf'\1<rect data-kinetic-bg="1" x="-16" y="-32" width="880" height="192" rx="6" fill="{bg}" stroke="{border}" stroke-width="1"/>',
-            svg,
-            count=1,
-        )
+    frame = (
+        f'<g data-kinetic-bg="1">'
+        f'<rect x="-16" y="-32" width="880" height="192" rx="6" fill="{bg}" stroke="{border}" stroke-width="1"/>'
+        f'<rect x="-16" y="-32" width="120" height="3" fill="{cs}">'
+        f'<animate attributeName="width" values="90;156;120;90" dur="10s" repeatCount="indefinite"/>'
+        f'</rect>'
+        f'<path d="M 852 -22 L 852 -10 M 840 -22 L 852 -22" fill="none" stroke="{secondary}" stroke-width="1" opacity="0.6"/>'
+        f'<path d="M -4 148 L -4 136 M -4 148 L 8 148" fill="none" stroke="{secondary}" stroke-width="1" opacity="0.6"/>'
+        f'</g>'
+    )
+
+    # Replace any existing data-kinetic-bg block/rect, or insert right after <svg ...>
+    if 'data-kinetic-bg="1"' in svg:
+        svg = re.sub(r'<g data-kinetic-bg="1">.*?</g>', frame, svg, count=1, flags=re.DOTALL)
+        svg = re.sub(r'<rect data-kinetic-bg="1"[^>]*/>', frame, svg, count=1)
     else:
-        svg = re.sub(
-            r'<rect data-kinetic-bg="1"[^>]*/>',
-            f'<rect data-kinetic-bg="1" x="-16" y="-32" width="880" height="192" rx="6" fill="{bg}" stroke="{border}" stroke-width="1"/>',
-            svg,
-            count=1,
-        )
+        svg = re.sub(r'(<svg\b[^>]*>)', rf'\1{frame}', svg, count=1)
+
     path.write_text(svg, encoding="utf-8")
 
 

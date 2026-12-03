@@ -1,95 +1,101 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="224" viewBox="0 0 860 224" role="img" aria-label="Sajid Ali Ansari (sajid-sec) — Security Engineering, Detection Engineering, Python">
-  <defs>
-    <style>
-      .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace; }
-      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
-      @media (prefers-reduced-motion: no-preference) {
-        @keyframes smearSnap {
-          0% { opacity: 0; transform: translateX(-52px) skewX(-18deg) scaleX(1.22); }
-          50% { opacity: 1; transform: translateX(6px) skewX(5deg) scaleX(0.98); }
-          80% { transform: translateX(-2px) skewX(-1deg) scaleX(1.01); }
-          100% { opacity: 1; transform: translateX(0) skewX(0deg) scaleX(1); }
-        }
-        @keyframes brushStreak {
-          0% { stroke-dashoffset: 500; opacity: 0.25; }
-          35% { stroke-dashoffset: 0; opacity: 1; }
-          100% { stroke-dashoffset: 0; opacity: 0.9; }
-        }
-        @keyframes impactFrame {
-          0%, 100% { opacity: 0.08; transform: scale(0.96); }
-          12% { opacity: 0.50; transform: scale(1.04); }
-          26% { opacity: 0.14; transform: scale(1.0); }
-        }
-        @keyframes subReveal {
-          0% { clip-path: inset(0 100% 0 0); }
-          100% { clip-path: inset(0 0 0 0); }
-        }
-        .name-smear { transform-origin: 42px 108px; animation: smearSnap 0.9s cubic-bezier(0.22, 1.28, 0.36, 1) 0.2s both; }
-        .brush-cut { stroke-dasharray: 500; animation: brushStreak 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.45s both; }
-        .impact-arc { transform-origin: 705px 116px; animation: impactFrame 10s cubic-bezier(0.22, 1, 0.36, 1) infinite; }
-        .sub-reveal { animation: subReveal 0.85s cubic-bezier(0.22, 1, 0.36, 1) 0.85s both; }
-      }
-      @media (prefers-reduced-motion: reduce) {
-        .ink-drift { display: none; }
-      }
-    </style>
-  </defs>
+  <style>
+    .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    @media (prefers-reduced-motion: reduce) {
+      .anim-fx { display: none; }
+    }
+  </style>
 
+  <!-- Base editorial surfaces -->
   <rect width="860" height="224" rx="6" fill="#101014" stroke="#2D2E35" stroke-width="1"/>
   <rect x="572" y="1" width="287" height="222" rx="4" fill="#1B1B20" opacity="0.68"/>
   <line x1="572" y1="16" x2="572" y2="208" stroke="#687C80" stroke-width="1" stroke-opacity="0.45"/>
 
+  <!-- Top metadata -->
   <text x="42" y="40" fill="#687C80" font-size="11.5" font-weight="700" letter-spacing="1.2" class="mono">sajid-sec</text>
   <text x="546" y="40" text-anchor="end" fill="#687C80" font-size="11.5" class="mono">Kolkata, India</text>
   <line x1="42" y1="52" x2="546" y2="52" stroke="#2D2E35" stroke-width="1"/>
 
-  <g class="impact-arc">
-    <path d="M 622 164 Q 690 54 812 72" fill="none" stroke="#B83A45" stroke-width="13" stroke-linecap="round" opacity="0.22"/>
-    <path d="M 606 150 L 818 82" fill="none" stroke="#D6D0C4" stroke-width="1.5" stroke-opacity="0.35"/>
+  <!-- Restrained impact burst / radial ink flash behind curve & nameplate -->
+  <g class="anim-fx">
+    <circle cx="705" cy="112" r="64" fill="none" stroke="#B83A45" stroke-width="2" opacity="0.14">
+      <animate attributeName="r" values="36; 78; 64; 64" keyTimes="0; 0.14; 0.28; 1" dur="9s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.06; 0.42; 0.12; 0.06" keyTimes="0; 0.12; 0.28; 1" dur="9s" repeatCount="indefinite"/>
+    </circle>
     <polygon points="710,46 724,94 774,86 730,114 762,156 712,126 666,164 694,114 644,104 698,92"
-             fill="none" stroke="#B83A45" stroke-width="1.2" opacity="0.48"/>
+             fill="none" stroke="#B83A45" stroke-width="1.2" opacity="0.35">
+      <animate attributeName="opacity" values="0.15; 0.58; 0.22; 0.15" keyTimes="0; 0.12; 0.3; 1" dur="9s" repeatCount="indefinite"/>
+    </polygon>
   </g>
-  <path d="M 614 156 C 658 108, 728 70, 816 72" fill="none" stroke="#B83A45" stroke-width="4.2" stroke-linecap="round"/>
+
+  <!-- Right-flank sumi-e ink curves -->
+  <path d="M 614 156 C 658 108, 728 70, 816 72" fill="none" stroke="#B83A45" stroke-width="4.2" stroke-linecap="round" stroke-dasharray="260">
+    <animate attributeName="stroke-dashoffset" values="260; 0; 0" keyTimes="0; 0.14; 1" calcMode="spline" keySplines="0.22 1 0.36 1; 0 0 1 1" dur="9s" repeatCount="indefinite"/>
+  </path>
   <path d="M 640 170 C 696 128, 744 112, 804 110" fill="none" stroke="#687C80" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.7"/>
 
-  <g class="ink-drift">
-    <circle cx="652" cy="80" r="4.0" fill="#B83A45" opacity="0.55">
-      <animateTransform attributeName="transform" type="translate" values="0,0; 14,-18; 0,0" dur="10s" begin="0s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.25;0.7;0.25" dur="10s" begin="0s" repeatCount="indefinite"/>
+  <!-- Subtle ink dispersion particles -->
+  <g class="anim-fx">
+    <circle cx="490" cy="130" r="3.2" fill="#B83A45" opacity="0.55">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 46,-18; 27.6,-10.8; 0,0" keyTimes="0; 0.25; 0.7; 1" dur="9s" begin="0.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.25; 0.85; 0.4; 0.25" keyTimes="0; 0.2; 0.7; 1" dur="9s" begin="0.6s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="690" cy="118" r="2.8" fill="#687C80" opacity="0.55">
-      <animateTransform attributeName="transform" type="translate" values="0,0; 22,10; 0,0" dur="11.5s" begin="1.5s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.25;0.7;0.25" dur="11.5s" begin="1.5s" repeatCount="indefinite"/>
+    <circle cx="536" cy="126" r="2.4" fill="#687C80" opacity="0.55">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 58,12; 34.8,7.2; 0,0" keyTimes="0; 0.25; 0.7; 1" dur="9s" begin="0.7s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.25; 0.85; 0.4; 0.25" keyTimes="0; 0.2; 0.7; 1" dur="9s" begin="0.7s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="728" cy="66" r="3.4" fill="#B83A45" opacity="0.55">
-      <animateTransform attributeName="transform" type="translate" values="0,0; 18,-14; 0,0" dur="9.5s" begin="0.7s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.25;0.7;0.25" dur="9.5s" begin="0.7s" repeatCount="indefinite"/>
+    <circle cx="648" cy="86" r="4.0" fill="#B83A45" opacity="0.55">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 22,-20; 13.2,-12.0; 0,0" keyTimes="0; 0.25; 0.7; 1" dur="9s" begin="0.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.25; 0.85; 0.4; 0.25" keyTimes="0; 0.2; 0.7; 1" dur="9s" begin="0.4s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="764" cy="140" r="4.8" fill="#687C80" opacity="0.55">
-      <animateTransform attributeName="transform" type="translate" values="0,0; 16,14; 0,0" dur="12s" begin="2.4s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.25;0.7;0.25" dur="12s" begin="2.4s" repeatCount="indefinite"/>
+    <circle cx="694" cy="114" r="2.8" fill="#687C80" opacity="0.55">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 26,14; 15.6,8.4; 0,0" keyTimes="0; 0.25; 0.7; 1" dur="9s" begin="1.1s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.25; 0.85; 0.4; 0.25" keyTimes="0; 0.2; 0.7; 1" dur="9s" begin="1.1s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="796" cy="94" r="2.4" fill="#B83A45" opacity="0.55">
-      <animateTransform attributeName="transform" type="translate" values="0,0; 12,-12; 0,0" dur="10.5s" begin="3.1s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.25;0.7;0.25" dur="10.5s" begin="3.1s" repeatCount="indefinite"/>
+    <circle cx="734" cy="68" r="3.4" fill="#B83A45" opacity="0.55">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 20,-14; 12.0,-8.4; 0,0" keyTimes="0; 0.25; 0.7; 1" dur="9s" begin="0.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.25; 0.85; 0.4; 0.25" keyTimes="0; 0.2; 0.7; 1" dur="9s" begin="0.8s" repeatCount="indefinite"/>
     </circle>
-    <circle cx="638" cy="162" r="3.0" fill="#687C80" opacity="0.55">
-      <animateTransform attributeName="transform" type="translate" values="0,0; -12,16; 0,0" dur="13s" begin="1.1s" repeatCount="indefinite"/>
-      <animate attributeName="opacity" values="0.25;0.7;0.25" dur="13s" begin="1.1s" repeatCount="indefinite"/>
+    <circle cx="770" cy="138" r="4.4" fill="#687C80" opacity="0.55">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 18,16; 10.8,9.6; 0,0" keyTimes="0; 0.25; 0.7; 1" dur="9s" begin="1.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.25; 0.85; 0.4; 0.25" keyTimes="0; 0.2; 0.7; 1" dur="9s" begin="1.5s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="802" cy="92" r="2.2" fill="#B83A45" opacity="0.55">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 14,-12; 8.4,-7.2; 0,0" keyTimes="0; 0.25; 0.7; 1" dur="9s" begin="2.0s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.25; 0.85; 0.4; 0.25" keyTimes="0; 0.2; 0.7; 1" dur="9s" begin="2.0s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="634" cy="158" r="2.8" fill="#687C80" opacity="0.55">
+      <animateTransform attributeName="transform" type="translate" values="0,0; -14,18; -8.4,10.8; 0,0" keyTimes="0; 0.25; 0.7; 1" dur="9s" begin="1.2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.25; 0.85; 0.4; 0.25" keyTimes="0; 0.2; 0.7; 1" dur="9s" begin="1.2s" repeatCount="indefinite"/>
     </circle>
   </g>
 
+  <!-- Right-column institution details -->
   <text x="600" y="186" fill="#687C80" font-size="11" class="mono">B.Tech–M.Tech CSE-CyberSecurity</text>
   <text x="600" y="202" fill="#D6D0C4" font-size="11" font-weight="700" class="mono">UPSIFS Lucknow · NFSU Gandhinagar</text>
 
-  <g class="name-smear">
+  <!-- Directional sakuga title reveal (resting at 0,0 for 84% of loop, 100% readable at rest) -->
+  <g>
+    <animateTransform attributeName="transform" type="translate"
+      values="-36,0; 6,0; -1.5,0; 0,0; 0,0"
+      keyTimes="0; 0.07; 0.11; 0.15; 1"
+      calcMode="spline" keySplines="0.22 1 0.36 1; 0.22 1 0.36 1; 0.22 1 0.36 1; 0 0 1 1"
+      dur="9s" repeatCount="indefinite"/>
     <text x="42" y="114" fill="#E8E0D2" font-size="44" font-weight="800" letter-spacing="-0.5" class="sans">SAJID ALI ANSARI</text>
   </g>
 
-  <path class="brush-cut" d="M 42 134 L 492 130 L 534 126" fill="none" stroke="#B83A45" stroke-width="3.2" stroke-linecap="round"/>
+  <!-- Sweeping ink-brush underline -->
+  <path d="M 42 134 L 492 130 L 534 126" fill="none" stroke="#B83A45" stroke-width="3.2" stroke-linecap="round" stroke-dasharray="500">
+    <animate attributeName="stroke-dashoffset" values="500; 0; 0" keyTimes="0; 0.14; 1" calcMode="spline" keySplines="0.22 1 0.36 1; 0 0 1 1" dur="9s" repeatCount="indefinite"/>
+  </path>
+  <!-- Brush tip smear fleck -->
+  <circle class="anim-fx" cx="42" cy="134" r="3" fill="#B83A45" opacity="0">
+    <animate attributeName="cx" values="42; 534; 548" keyTimes="0; 0.14; 0.22" dur="9s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0; 0.95; 0; 0" keyTimes="0; 0.08; 0.22; 1" dur="9s" repeatCount="indefinite"/>
+  </circle>
 
-  <g class="sub-reveal">
-    <text x="42" y="164" fill="#D6D0C4" font-size="15" font-weight="600" class="mono">Security Engineering · Detection Engineering · Python</text>
-  </g>
+  <!-- Subtitle & summary -->
+  <text x="42" y="164" fill="#D6D0C4" font-size="15" font-weight="600" class="mono">Security Engineering · Detection Engineering · Python</text>
   <text x="42" y="192" fill="#687C80" font-size="12" class="mono">Log anomaly detection · Supply chain auditing · Blue-team tooling</text>
 </svg>

@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="278" viewBox="0 0 860 278" role="img" aria-label="Technical skills grouped by Detection and SIEM, Offensive and Analysis, Scripting, and Frameworks and Environment">
-  <defs>
-    <style>
-      .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace; }
-      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
-    </style>
-  </defs>
+  <style>
+    .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  </style>
   <rect width="860" height="278" rx="6" fill="#F0EDE5" stroke="#CFC9BD" stroke-width="1"/>
   <text x="16" y="28" fill="#171719" font-size="13.5" font-weight="700" class="sans">Technical skills</text>
   <line x1="16" y1="36" x2="844" y2="36" stroke="#CFC9BD" stroke-width="1"/>
   <g>
     <rect x="16" y="46" width="408" height="104" rx="4" fill="#E5E0D6" stroke="#CFC9BD" stroke-width="1"/>
-    <rect x="16" y="46" width="3" height="104" fill="#A52D3A"/>
+    <rect x="16" y="46" width="3" height="104" fill="#A52D3A">
+      <animate attributeName="opacity" values="0.7; 1; 0.7" dur="6s" begin="0.0s" repeatCount="indefinite"/>
+    </rect>
     <text x="32" y="70" fill="#A52D3A" font-size="12.5" font-weight="700" class="sans">Detection &amp; SIEM</text>
     <line x1="32" y1="80" x2="408" y2="80" stroke="#CFC9BD" stroke-width="1"/>
     <text x="32" y="100" fill="#171719" font-size="11.5" class="mono">Splunk · Google Chronicle · Wazuh (Exploratory)</text>
@@ -19,7 +19,9 @@
   </g>
   <g>
     <rect x="436" y="46" width="408" height="104" rx="4" fill="#E5E0D6" stroke="#CFC9BD" stroke-width="1"/>
-    <rect x="436" y="46" width="3" height="104" fill="#64777A"/>
+    <rect x="436" y="46" width="3" height="104" fill="#64777A">
+      <animate attributeName="opacity" values="0.7; 1; 0.7" dur="6s" begin="0.4s" repeatCount="indefinite"/>
+    </rect>
     <text x="452" y="70" fill="#64777A" font-size="12.5" font-weight="700" class="sans">Offensive &amp; Analysis</text>
     <line x1="452" y1="80" x2="828" y2="80" stroke="#CFC9BD" stroke-width="1"/>
     <text x="452" y="100" fill="#171719" font-size="11.5" class="mono">Nmap · Burp Suite · Metasploit · John the Ripper</text>
@@ -28,7 +30,9 @@
   </g>
   <g>
     <rect x="16" y="160" width="408" height="104" rx="4" fill="#E5E0D6" stroke="#CFC9BD" stroke-width="1"/>
-    <rect x="16" y="160" width="3" height="104" fill="#A52D3A"/>
+    <rect x="16" y="160" width="3" height="104" fill="#A52D3A">
+      <animate attributeName="opacity" values="0.7; 1; 0.7" dur="6s" begin="0.8s" repeatCount="indefinite"/>
+    </rect>
     <text x="32" y="184" fill="#A52D3A" font-size="12.5" font-weight="700" class="sans">Scripting</text>
     <line x1="32" y1="194" x2="408" y2="194" stroke="#CFC9BD" stroke-width="1"/>
     <text x="32" y="214" fill="#171719" font-size="11.5" class="mono">Python (scipy, matplotlib, rich, pytest,</text>
@@ -37,7 +41,9 @@
   </g>
   <g>
     <rect x="436" y="160" width="408" height="104" rx="4" fill="#E5E0D6" stroke="#CFC9BD" stroke-width="1"/>
-    <rect x="436" y="160" width="3" height="104" fill="#64777A"/>
+    <rect x="436" y="160" width="3" height="104" fill="#64777A">
+      <animate attributeName="opacity" values="0.7; 1; 0.7" dur="6s" begin="1.2s" repeatCount="indefinite"/>
+    </rect>
     <text x="452" y="184" fill="#64777A" font-size="12.5" font-weight="700" class="sans">Frameworks &amp; Environment</text>
     <line x1="452" y1="194" x2="828" y2="194" stroke="#CFC9BD" stroke-width="1"/>
     <text x="452" y="214" fill="#171719" font-size="11.5" class="mono">NIST CSF · OWASP Top 10 · Defense in Depth ·</text>

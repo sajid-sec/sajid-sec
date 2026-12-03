@@ -1,11 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="860" height="88" viewBox="0 0 860 88" role="img" aria-label="Footer quote: Detect anomalies in the noise, verify trust in the chain.">
-  <defs>
-    <style>
-      .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace; }
-    </style>
-  </defs>
+  <style>
+    .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace; }
+    @media (prefers-reduced-motion: reduce) {
+      .anim-fx { display: none; }
+    }
+  </style>
   <rect width="860" height="88" rx="5" fill="#101014" stroke="#2D2E35" stroke-width="1"/>
-  <rect x="0" y="0" width="140" height="3" fill="#B83A45"/>
+  <rect x="0" y="0" width="140" height="3" fill="#B83A45">
+    <animate attributeName="width" values="110; 180; 140; 110" dur="10s" repeatCount="indefinite"/>
+  </rect>
+  <circle class="anim-fx" cx="818" cy="30" r="2.2" fill="#B83A45" opacity="0.55">
+    <animateTransform attributeName="transform" type="translate" values="0,0; -14,10; 0,0" dur="9s" repeatCount="indefinite"/>
+  </circle>
+  <circle class="anim-fx" cx="830" cy="44" r="1.5" fill="#687C80" opacity="0.55">
+    <animateTransform attributeName="transform" type="translate" values="0,0; 8,-10; 0,0" dur="11s" repeatCount="indefinite"/>
+  </circle>
   <text x="430" y="38" text-anchor="middle" fill="#E8E0D2" font-size="13.5" font-weight="700" class="mono">"Detect anomalies in the noise, verify trust in the chain."</text>
   <text x="430" y="62" text-anchor="middle" fill="#687C80" font-size="11" class="mono">sajid-sec · Interactive controls via sakuga-vfx (MIT License, Justin Finkelman)</text>
 </svg>
