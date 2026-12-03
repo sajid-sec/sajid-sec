@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="74" viewBox="0 0 860 74" role="img" aria-label="sajid-sec · Sajid Ali Ansari · Log anomaly detection and supply-chain security tooling">
+  <defs>
+    <linearGradient id="footLine_light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#e05780"/>
+      <stop offset="60%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace; }
+      @media (prefers-reduced-motion: reduce) { .anim-fx { display: none; } }
+    </style>
+  </defs>
+  <rect width="860" height="74" rx="10" fill="#fff7fa" stroke="#f0d4e1" stroke-width="1"/>
+  <rect x="18" y="0" width="220" height="3" rx="1.5" fill="url(#footLine_light)"/>
+  <g fill="#e05780" opacity="0.34">
+    <animateTransform class="anim-fx" attributeName="transform" type="rotate" values="0 40 37; 360 40 37" dur="36s" repeatCount="indefinite"/>
+    <ellipse cx="40.0" cy="29.0" rx="4.6" ry="7.4" transform="rotate(0 40.0 37.0)"/>
+    <ellipse cx="40.0" cy="29.0" rx="4.6" ry="7.4" transform="rotate(72 40.0 37.0)"/>
+    <ellipse cx="40.0" cy="29.0" rx="4.6" ry="7.4" transform="rotate(144 40.0 37.0)"/>
+    <ellipse cx="40.0" cy="29.0" rx="4.6" ry="7.4" transform="rotate(216 40.0 37.0)"/>
+    <ellipse cx="40.0" cy="29.0" rx="4.6" ry="7.4" transform="rotate(288 40.0 37.0)"/>
+    <circle cx="40.0" cy="37.0" r="2.2" fill="#0ea5e9" opacity="0.9"/>
+  </g>
+  <g class="anim-fx">
+    <path d="M 818.0 12.0 C 821.8 14.0, 822.1 19.6, 818.0 21.6 C 813.9 19.6, 814.2 14.0, 818.0 12.0 Z" fill="#fbcfe8" opacity="0.72">
+      <animateTransform attributeName="transform" type="translate" values="0,0; -16,20; -28,46" dur="9s" begin="-1.5s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.78;0.6;0" keyTimes="0;0.15;0.8;1" dur="9s" begin="-1.5s" repeatCount="indefinite"/>
+    </path>
+    <path d="M 786.0 10.0 C 789.0 11.7, 789.2 16.0, 786.0 17.7 C 782.8 16.0, 783.0 11.7, 786.0 10.0 Z" fill="#0ea5e9" opacity="0.45">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 12,24; 2,52" dur="10.5s" begin="-4.8s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;0.55;0.4;0" keyTimes="0;0.15;0.8;1" dur="10.5s" begin="-4.8s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <text x="430" y="33" text-anchor="middle" fill="#231627" font-size="13" font-weight="700" class="mono">sajid-sec · Sajid Ali Ansari · Kolkata, India</text>
+  <text x="430" y="53" text-anchor="middle" fill="#6c5973" font-size="11" class="mono">Building practical security utilities in Python · Open to SOC &amp; Detection Engineering roles</text>
+</svg>

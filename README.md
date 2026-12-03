@@ -4,13 +4,17 @@
   <source media="(prefers-color-scheme: dark)" srcset="./assets/sakura-banner.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/sakura-banner-light.svg" />
   <img
-    alt="Sajid Ali Ansari (sajid-sec) — Security Engineering, Detection Engineering, Python"
+    alt="Sajid Ali Ansari (sajid-sec) — Cybersecurity Student, Detection Engineering and Python Tooling"
     src="./assets/sakura-banner.svg"
     width="100%"
   />
 </picture>
 
 <br/><br/>
+
+Cybersecurity student building practical Python utilities for log anomaly detection and software supply-chain auditing, while developing strong foundations in detection engineering, networking, and Linux systems.
+
+<br/>
 
 <a href="https://tryhackme.com/p/Tzaphkiel">
   <picture>
@@ -48,74 +52,20 @@
 </picture>
 </div>
 
-## About
+## About me
 
-I'm a cybersecurity student at **UPSIFS Lucknow** (affiliated with **NFSU Gandhinagar**) building Python tools for log anomaly detection and supply chain auditing. I enjoy writing small, testable security utilities and practicing blue-team log analysis. I'm aiming for SOC analyst and detection engineering roles.
+I'm a **BTech–MTech Integrated CSE (Cybersecurity)** student (`2025–2030`) at **UPSIFS Lucknow** (affiliated with **NFSU Gandhinagar**). I focus on building small, testable Python security utilities and exploring blue-team detection engineering, log triage, and dependency auditing while strengthening my fundamentals in networking, Linux systems, and systems programming. I'm aiming for **SOC Analyst** and **Junior Detection Engineering** roles.
 
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/sakura-skills.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/sakura-skills-light.svg" />
-  <img
-    alt="Technical skills: Detection & SIEM (Splunk, Google Chronicle, Wazuh Exploratory, Wireshark, tcpdump), Offensive & Analysis (Nmap, Burp Suite, Metasploit, John the Ripper, Hashcat, CyberChef, ExifTool, fcrackzip), Scripting (Python, C, C++, Bash, SQL), Frameworks & Environment (NIST CSF, OWASP Top 10, Defense in Depth, Linux Ubuntu and Kali, Git, GitHub)"
-    src="./assets/sakura-skills.svg"
-    width="100%"
-  />
-</picture>
-</div>
+### Technical interests
 
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/sakura-divider.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/sakura-divider-light.svg" />
-  <img alt="Section divider" src="./assets/sakura-divider.svg" width="100%" />
-</picture>
-</div>
-
-## Projects
-
-<table width="100%">
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/sajid-sec/Skewsentry">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/sakura-card-skewsentry.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/sakura-card-skewsentry-light.svg" />
-          <img alt="Detection: Skewsentry — Computes Pearson's skewness on sliding log windows to catch brute-force spikes and slow exfiltration (68 tests)" src="./assets/sakura-card-skewsentry.svg" width="100%" />
-        </picture>
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/sajid-sec/ChainSentry">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/sakura-card-chainsentry.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/sakura-card-chainsentry-light.svg" />
-          <img alt="Supply chain: ChainSentry — Checks requirements.txt for OSV.dev CVEs, Levenshtein typosquatting, and PyPI staleness" src="./assets/sakura-card-chainsentry.svg" width="100%" />
-        </picture>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/sajid-sec/log-analyzer">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/sakura-card-log-analyzer.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/sakura-card-log-analyzer-light.svg" />
-          <img alt="Log analysis: log-analyzer — Flags 4+ failed HTTP logins in 5m, spots post-attack 200/302 compromises, and exports JSON threat reports" src="./assets/sakura-card-log-analyzer.svg" width="100%" />
-        </picture>
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/sajid-sec/brute-force-simulator">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="./assets/sakura-card-brute-force.svg" />
-          <source media="(prefers-color-scheme: light)" srcset="./assets/sakura-card-brute-force-light.svg" />
-          <img alt="Lab: brute-force-simulator — Local-only educational Flask login page and Python requests script to study attacks and generate test logs" src="./assets/sakura-card-brute-force.svg" width="100%" />
-        </picture>
-      </a>
-    </td>
-  </tr>
-</table>
+| Focus Area | Core Scope |
+|---|---|
+| **Security Operations & Detection Engineering** | Windowed statistical log analysis, alert threshold tuning, and telemetry inspection |
+| **Threat & Log Analysis** | Parsing SSH and Apache/Nginx logs to identify brute-force spikes and post-attack anomalies |
+| **Application & Dependency Security** | Auditing Python requirements against `OSV.dev` CVEs, PyPI metadata, and typosquatting checks |
+| **Network Security** | Packet capture analysis and service inspection using `Wireshark`, `tcpdump`, and `Nmap` |
+| **Python & Systems Programming** | Writing security tooling in `Python`, backed by foundational `C`, `C++`, `Bash`, and `SQL` |
+| **Linux & Operating Systems** | Daily workflows across `Ubuntu`, `Kali Linux`, shell scripting, and `Git` version control |
 
 <div align="center">
 <picture>
@@ -125,7 +75,99 @@ I'm a cybersecurity student at **UPSIFS Lucknow** (affiliated with **NFSU Gandhi
 </picture>
 </div>
 
-## Tools I run daily
+## Featured projects
+
+<div align="center">
+  <a href="https://github.com/sajid-sec/Skewsentry">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/sakura-card-skewsentry.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/sakura-card-skewsentry-light.svg" />
+      <img alt="Detection: Skewsentry — Computes Pearson's skewness on sliding log windows to catch brute-force spikes and slow exfiltration (68 tests)" src="./assets/sakura-card-skewsentry.svg" width="416" />
+    </picture>
+  </a>
+  <a href="https://github.com/sajid-sec/ChainSentry">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/sakura-card-chainsentry.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/sakura-card-chainsentry-light.svg" />
+      <img alt="Supply chain: ChainSentry — Checks requirements.txt for OSV.dev CVEs, Levenshtein typosquatting, and PyPI staleness" src="./assets/sakura-card-chainsentry.svg" width="416" />
+    </picture>
+  </a>
+  <a href="https://github.com/sajid-sec/log-analyzer">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/sakura-card-log-analyzer.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/sakura-card-log-analyzer-light.svg" />
+      <img alt="Log analysis: log-analyzer — Flags 4+ failed HTTP logins in 5m, spots post-attack 200/302 compromises, and exports JSON threat reports" src="./assets/sakura-card-log-analyzer.svg" width="416" />
+    </picture>
+  </a>
+  <a href="https://github.com/sajid-sec/brute-force-simulator">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/sakura-card-brute-force.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/sakura-card-brute-force-light.svg" />
+      <img alt="Lab: brute-force-simulator — Local-only educational Flask login page and Python requests script to study attacks and generate test logs" src="./assets/sakura-card-brute-force.svg" width="416" />
+    </picture>
+  </a>
+</div>
+
+<br/>
+
+| Project | Overview & Verified Stack |
+|---|---|
+| [**SkewSentry**](https://github.com/sajid-sec/Skewsentry)<br/>`Detection` | Computes Pearson's median skewness on sliding SSH & Apache/Nginx log windows to flag brute-force spikes and slow exfiltration without ML or signatures (`68` automated tests).<br/>`Python` · `SciPy` · `Rich` · `pytest` |
+| [**ChainSentry**](https://github.com/sajid-sec/ChainSentry)<br/>`Supply chain` | Audits `requirements.txt` dependencies against `OSV.dev` CVEs, Levenshtein typosquatting distance, and PyPI release staleness, scoring packages `HIGH`, `MEDIUM`, or `LOW`.<br/>`Python` · `OSV.dev` · `Levenshtein` · `Rich` |
+| [**log-analyzer**](https://github.com/sajid-sec/log-analyzer)<br/>`Log monitoring` | Scans Apache/Nginx access logs for `4+` failed logins in `5` minutes, flags IPs that later receive `HTTP 200/302`, and exports JSON threat reports.<br/>`Python` · `Regex` · `JSON` |
+| [**brute-force-simulator**](https://github.com/sajid-sec/brute-force-simulator)<br/>`Security lab` | Controlled local-only educational lab pairing a Flask login page with a `Requests` script to study credential attacks and generate test logs.<br/>`Python` · `Flask` · `Requests` |
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sakura-divider.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/sakura-divider-light.svg" />
+  <img alt="Section divider" src="./assets/sakura-divider.svg" width="100%" />
+</picture>
+</div>
+
+## Skills and tools
+
+| Category | Technologies & Tools |
+|---|---|
+| **Detection & SIEM** | `Splunk` · `Google Chronicle` · `Wazuh (Exploratory)` · `Wireshark` · `tcpdump` |
+| **Analysis & Assessment** | `Nmap` · `Burp Suite` · `Metasploit` · `John the Ripper` · `Hashcat` · `CyberChef` · `ExifTool` · `fcrackzip` |
+| **Languages & Libraries** | `Python` (`scipy`, `matplotlib`, `rich`, `pytest`, `Requests`, `python-Levenshtein`, `Flask`, `Regex`, `JSON`) · `C` · `C++` · `Bash` · `SQL` |
+| **Frameworks & Systems** | `NIST CSF` · `OWASP Top 10` · `Defense in Depth` · `Linux (Ubuntu, Kali)` · `Git` · `GitHub` |
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sakura-divider.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/sakura-divider-light.svg" />
+  <img alt="Section divider" src="./assets/sakura-divider.svg" width="100%" />
+</picture>
+</div>
+
+## Learning and certifications
+
+### Education
+- **B.Tech–M.Tech Integrated CSE (Cybersecurity)** (`2025–2030`) — UPSIFS Lucknow (NFSU Gandhinagar)
+- **Dean's Letter of Recommendation** — UPSIFS Lucknow
+
+### Certifications & Training
+- [Google Professional Cybersecurity Certificate](https://coursera.org/share/e3b2de36af10d1595fd6193c1cb717db) (Feb 2026)
+- TryHackMe Cyber Security 101
+- Deloitte Cyber Job Simulation (Forage)
+
+### Competitions & Practice
+- **Smart India Hackathon:** College-level qualifier winner (`NER-SAFE 2026`, team of 6)
+- **Digital Domination 2.0 (CIC Lucknow):** Placed `14th of 60` as Team Lead of *Byte Battalion*
+- **Indian Army Terrier Cyber Quest 2026:** Participant
+- **TryHackMe:** Top 2% ([Tzaphkiel](https://tryhackme.com/p/Tzaphkiel))
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sakura-divider.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/sakura-divider-light.svg" />
+  <img alt="Section divider" src="./assets/sakura-divider.svg" width="100%" />
+</picture>
+</div>
+
+## Security tooling output & GitHub activity
 
 <div align="center">
 
@@ -139,7 +181,7 @@ I'm a cybersecurity student at **UPSIFS Lucknow** (affiliated with **NFSU Gandhi
   />
 </picture>
 
-<sub>ChainSentry scan of <code>ChainSentry/requirements.txt</code> + <code>Skewsentry/requirements.txt</code>: 36 package entries scanned — 7 flagged (3 high, 4 medium) and 29 low risk.</sub>
+<sub>Sample repository audit via <code>ChainSentry</code> (<code>ChainSentry/requirements.txt</code> + <code>Skewsentry/requirements.txt</code>): 36 package entries scanned — 7 flagged (3 HIGH, 4 MEDIUM), 29 LOW.</sub>
 
 <br/><br/>
 
@@ -157,15 +199,7 @@ I'm a cybersecurity student at **UPSIFS Lucknow** (affiliated with **NFSU Gandhi
 
 </div>
 
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/sakura-divider.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/sakura-divider-light.svg" />
-  <img alt="Section divider" src="./assets/sakura-divider.svg" width="100%" />
-</picture>
-</div>
-
-## GitHub activity
+### Contribution snake
 
 <div align="center">
 
@@ -176,28 +210,6 @@ I'm a cybersecurity student at **UPSIFS Lucknow** (affiliated with **NFSU Gandhi
 </picture>
 
 </div>
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/sakura-divider.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/sakura-divider-light.svg" />
-  <img alt="Section divider" src="./assets/sakura-divider.svg" width="100%" />
-</picture>
-</div>
-
-## Achievements &amp; Certifications
-
-**Achievements**
-- Smart India Hackathon college-level qualifier winner (`NER-SAFE 2026`, team of 6)
-- CTF: placed `14th of 60` at Digital Domination 2.0 (CIC Lucknow) as Team Lead of *Byte Battalion*
-- Indian Army Terrier Cyber Quest 2026 (participant)
-- TryHackMe top 2% ([profile](https://tryhackme.com/p/Tzaphkiel))
-- Dean's Letter of Recommendation (UPSIFS Lucknow)
-
-**Certifications**
-- [Google Professional Cybersecurity Certificate](https://coursera.org/share/e3b2de36af10d1595fd6193c1cb717db) (Feb 2026)
-- TryHackMe Cyber Security 101
-- Deloitte Cyber Job Simulation (Forage)
 
 <div align="center">
 <picture>
@@ -229,10 +241,14 @@ I'm a cybersecurity student at **UPSIFS Lucknow** (affiliated with **NFSU Gandhi
 
 <br/><br/>
 
+<a href="https://github.com/sajid-sec">GitHub</a> · <a href="https://www.linkedin.com/in/sajid-ali-ansari-466644288">LinkedIn</a> · <a href="https://tryhackme.com/p/Tzaphkiel">TryHackMe</a> · <a href="mailto:sajidali20071901@gmail.com">Email</a>
+
+<br/><br/>
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/sakura-footer.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/sakura-footer-light.svg" />
-  <img alt="Footer quote: Detect anomalies in the noise, verify trust in the chain." src="./assets/sakura-footer.svg" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/sakura-readme-footer.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/sakura-readme-footer-light.svg" />
+  <img alt="sajid-sec · Sajid Ali Ansari · Kolkata, India" src="./assets/sakura-readme-footer.svg" width="100%" />
 </picture>
 
 </div>

@@ -194,6 +194,6 @@
     <animate attributeName="width" values="120; 490; 490" keyTimes="0; 0.14; 1" calcMode="spline" keySplines="0.22 1 0.36 1; 0 0 1 1" dur="10s" repeatCount="indefinite"/>
   </rect>
 
-  <text x="42" y="164" fill="#f7eef4" font-size="15" font-weight="600" class="mono">Security Engineering · Detection Engineering · Python</text>
-  <text x="42" y="192" fill="#b9aec8" font-size="12" class="mono">UPSIFS Lucknow (NFSU Gandhinagar) · Log anomaly detection &amp; supply chain auditing</text>
+  <text x="42" y="164" fill="#f7eef4" font-size="14.5" font-weight="600" class="mono">Cybersecurity Student · Detection Engineering &amp; Python Tooling</text>
+  <text x="42" y="192" fill="#b9aec8" font-size="12" class="mono">BTech-MTech CSE (Cybersecurity) · UPSIFS Lucknow (NFSU Gandhinagar)</text>
 </svg>
