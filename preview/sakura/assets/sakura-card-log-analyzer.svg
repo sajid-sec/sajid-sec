@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="172" viewBox="0 0 420 172" role="img" aria-label="Log analysis: log-analyzer — Flags 4+ failed HTTP logins in 5m, spots post-attack 200/302 compromises, and exports JSON threat reports.">
+  <style>
+    .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    @media (prefers-reduced-motion: reduce) {
+      .anim-fx { display: none; }
+    }
+  </style>
+  <rect width="420" height="172" rx="10" fill="#221c30" stroke="#3c3152" stroke-width="1"/>
+  <rect x="16" y="0" width="88" height="3" rx="1.5" fill="#7ee8fa"/>
+  <g fill="#7ee8fa" opacity="0.14"><animateTransform attributeName="transform" type="rotate" values="0 388 144; 360 388 144" dur="24s" repeatCount="indefinite"/><ellipse cx="388.0" cy="133.6" rx="6.1" ry="9.9" transform="rotate(0 388.0 144.0)"/><ellipse cx="388.0" cy="133.6" rx="6.1" ry="9.9" transform="rotate(72 388.0 144.0)"/><ellipse cx="388.0" cy="133.6" rx="6.1" ry="9.9" transform="rotate(144 388.0 144.0)"/><ellipse cx="388.0" cy="133.6" rx="6.1" ry="9.9" transform="rotate(216 388.0 144.0)"/><ellipse cx="388.0" cy="133.6" rx="6.1" ry="9.9" transform="rotate(288 388.0 144.0)"/><circle cx="388.0" cy="144.0" r="3.2" opacity="0.9"/></g>
+
+  <!-- Gentle breeze shimmer on top accent -->
+  <g class="anim-fx">
+    <rect x="16" y="0" width="42" height="3" rx="1.5" fill="#ffe5ec" opacity="0">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 340,0; 340,0" keyTimes="0; 0.25; 1" dur="9s" begin="4.0s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0; 0.85; 0; 0" keyTimes="0; 0.12; 0.25; 1" dur="9s" begin="4.0s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <text x="22" y="30" fill="#7ee8fa" font-size="11.5" font-weight="700" class="mono">Log analysis</text>
+  <text x="398" y="30" text-anchor="end" fill="#b9aec8" font-size="11" class="mono">GitHub -&gt;</text>
+  <text x="22" y="61" fill="#ffe5ec" font-size="21" font-weight="800" class="sans">log-analyzer</text>
+  <text x="22" y="89" fill="#f7eef4" font-size="12" class="sans">Flags 4+ failed HTTP logins in 5m, spots post-attack</text>
+  <text x="22" y="108" fill="#b9aec8" font-size="12" class="sans">200/302 compromises, and exports JSON threat reports.</text>
+
+  <g>
+    <rect x="22" y="132" width="65" height="22" rx="6" fill="#2a223b" stroke="#3c3152"/><text x="54.4" y="147" text-anchor="middle" fill="#f7eef4" font-size="11" class="mono">Python</text>
+<rect x="94.8" y="132" width="57" height="22" rx="6" fill="#2a223b" stroke="#3c3152"/><text x="123.3" y="147" text-anchor="middle" fill="#f7eef4" font-size="11" class="mono">Regex</text>
+<rect x="159.8" y="132" width="54" height="22" rx="6" fill="#2a223b" stroke="#3c3152"/><text x="186.8" y="147" text-anchor="middle" fill="#f7eef4" font-size="11" class="mono">JSON</text>
+  </g>
+</svg>
