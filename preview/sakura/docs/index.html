@@ -80,8 +80,39 @@
       min-height: 100vh;
       transition: background 0.35s ease, color 0.3s ease;
     }
-    a { color: var(--sky); }
+    a {
+      color: var(--sky);
+      border-radius: 5px;
+      transition: color 0.2s ease, opacity 0.2s ease, background-color 0.25s ease, box-shadow 0.28s ease, transform 0.26s cubic-bezier(0.22, 1.28, 0.36, 1);
+    }
     html[data-theme="light"] a { color: var(--pink); }
+    .meta-v a, .hire-links a, footer a { display: inline-block; }
+    .meta-v a:active, .hire-links a:active, footer a:active { transform: scale(0.95); }
+    @keyframes sakuraLinkImpact {
+      0% {
+        box-shadow: 0 0 0 0 rgba(255, 158, 187, 0.55);
+        background-color: rgba(255, 158, 187, 0.22);
+      }
+      50% {
+        box-shadow: 0 0 0 8px rgba(126, 232, 250, 0.24);
+        background-color: rgba(126, 232, 250, 0.14);
+      }
+      100% {
+        box-shadow: 0 0 0 14px rgba(126, 232, 250, 0);
+        background-color: transparent;
+      }
+    }
+    @keyframes sakuraLinkSpring {
+      0% { transform: scale(0.94); }
+      50% { transform: scale(1.04); }
+      100% { transform: scale(1); }
+    }
+    a.sakura-link-hit {
+      animation: sakuraLinkImpact 0.38s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .meta-v a.sakura-link-hit, .hire-links a.sakura-link-hit, footer a.sakura-link-hit {
+      animation: sakuraLinkImpact 0.38s cubic-bezier(0.22, 1, 0.36, 1) forwards, sakuraLinkSpring 0.34s cubic-bezier(0.22, 1.28, 0.36, 1);
+    }
     .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace; }
 
     #sakura-canvas {
@@ -418,9 +449,9 @@
       .hero, .projects, .skills-grid, .cred-grid { grid-template-columns: 1fr; }
     }
     @media (prefers-reduced-motion: reduce) {
-      h1, .sakura-bar, .aside-blossom { animation: none !important; }
+      h1, .sakura-bar, .aside-blossom, a.sakura-link-hit { animation: none !important; }
       .breeze-wave { display: none !important; }
-      .theme-toggle, .dot, .p-card, .p-card::before, .hire-card, .sandbox, .skill-block, .cred-card, .role-pill, sakuga-button {
+      .theme-toggle, .dot, a, .p-card, .p-card::before, .hire-card, .sandbox, .skill-block, .cred-card, .role-pill, sakuga-button {
         transition: none !important;
         transform: none !important;
         opacity: 1 !important;
@@ -634,6 +665,25 @@
     let ambientEngine = null;
     let heroEngine = null;
 
+    function syncSakugaPalette(mode) {
+      if (!window.SakugaFX || !window.SakugaFX.P) return;
+      if (mode === 'light') {
+        Object.assign(window.SakugaFX.P, {
+          fill: '#ffffff',
+          shade: '#fbcfe8',
+          line: '#0ea5e9',
+          accent: '#e05780',
+        });
+      } else {
+        Object.assign(window.SakugaFX.P, {
+          fill: '#ffe5ec',
+          shade: '#ff9ebb',
+          line: '#7ee8fa',
+          accent: '#ff9ebb',
+        });
+      }
+    }
+
     function applyTheme(mode, animate) {
       if (animate && !reduce.matches) {
         breezeWave.classList.remove('active');
@@ -647,23 +697,69 @@
       themeBtn.setAttribute('aria-pressed', mode === 'light' ? 'true' : 'false');
       if (ambientEngine) ambientEngine.setTheme(mode);
       if (heroEngine) heroEngine.setTheme(mode);
+      syncSakugaPalette(mode);
     }
     applyTheme(matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark', false);
     themeBtn.addEventListener('click', () => {
       applyTheme(rootEl.dataset.theme === 'light' ? 'dark' : 'light', true);
     });
 
+    const impactCooldowns = new WeakMap();
+    function getInteractionCoords(el, ev) {
+      if (ev && (ev.clientX || ev.clientY)) {
+        return { vx: ev.clientX, vy: ev.clientY };
+      }
+      const rect = el.getBoundingClientRect();
+      return { vx: rect.left + rect.width * 0.5, vy: rect.top + rect.height * 0.5 };
+    }
+
+    function emitLinkSakuraImpact(el, ev, burstCount) {
+      if (reduce.matches || (window.SakugaFX && window.SakugaFX.calm)) return;
+      const now = performance.now();
+      const last = impactCooldowns.get(el) || 0;
+      if (now - last < 200) return;
+      impactCooldowns.set(el, now);
+
+      if (el.tagName === 'A') {
+        el.classList.remove('sakura-link-hit');
+        void el.offsetWidth;
+        el.classList.add('sakura-link-hit');
+        setTimeout(() => el.classList.remove('sakura-link-hit'), 400);
+      }
+
+      const { vx, vy } = getInteractionCoords(el, ev);
+      if (ambientEngine) {
+        ambientEngine.spawnBurst(vx, vy, burstCount || 6);
+      }
+      if (window.SakugaFX && typeof window.SakugaFX.ring === 'function') {
+        const px = vx + window.scrollX;
+        const py = vy + window.scrollY;
+        window.SakugaFX.ring(px, py, { rx: 22, ry: 10, life: 0.36, w: 2.4 });
+        if (typeof window.SakugaFX.kira === 'function') {
+          window.SakugaFX.kira(px + 10, py - 8, { r: 7, life: 0.4 });
+        }
+      }
+    }
+
+    // Single reusable delegated handler for all eligible hyperlinks (mouse, touch, keyboard Enter)
+    document.addEventListener('click', (event) => {
+      if (event.button && event.button !== 0) return;
+      const anchor = event.target instanceof Element ? event.target.closest('a[href]') : null;
+      if (!anchor || anchor.getAttribute('aria-hidden') === 'true' || anchor.hasAttribute('data-no-sakura')) return;
+      emitLinkSakuraImpact(anchor, event, 6);
+    }, { passive: true });
+
     document.querySelectorAll('sakuga-button[data-href]').forEach((btn) => {
-      btn.addEventListener('click', () => {
+      btn.addEventListener('click', (event) => {
         const href = btn.getAttribute('data-href');
+        if (!href) return;
         btn.done();
-        setTimeout(() => {
-          if (href.startsWith('mailto:')) {
-            location.href = href;
-          } else {
-            window.open(href, '_blank', 'noopener,noreferrer');
-          }
-        }, 280);
+        emitLinkSakuraImpact(btn, event, 5);
+        if (href.startsWith('mailto:')) {
+          location.href = href;
+        } else {
+          window.open(href, '_blank', 'noopener,noreferrer');
+        }
       });
     });
 
@@ -723,13 +819,22 @@
       window.__sakuraEngines = { ambient: ambientEngine, hero: heroEngine };
     }
 
-    // Delicate corner petal puff when hovering desktop project cards (throttled)
+    // Delicate corner petal puff only when pointer genuinely moves onto desktop project cards
     if (!reduce.matches) {
       const cardCooldowns = new WeakMap();
+      let lastPointerMoveTs = 0;
+      let lastMoveScrollY = window.scrollY;
+      addEventListener('pointermove', (e) => {
+        if (e.pointerType !== 'touch') {
+          lastPointerMoveTs = performance.now();
+          lastMoveScrollY = window.scrollY;
+        }
+      }, { passive: true });
       document.querySelectorAll('.p-card').forEach((card) => {
         card.addEventListener('mouseenter', () => {
           if (!ambientEngine || reduce.matches) return;
           const now = performance.now();
+          if (now - lastPointerMoveTs > 150 || Math.abs(window.scrollY - lastMoveScrollY) > 4) return;
           const last = cardCooldowns.get(card) || 0;
           if (now - last < 650) return;
           cardCooldowns.set(card, now);
