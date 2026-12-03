@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="26" viewBox="0 0 860 26" role="img" aria-label="Section divider">
+  <defs>
+    <linearGradient id="divGrad_light" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f0d4e1" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#e05780"/>
+      <stop offset="65%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#f0d4e1" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      @media (prefers-reduced-motion: reduce) { .anim-fx { display: none; } }
+    </style>
+  </defs>
+  <line x1="20" y1="13" x2="840" y2="13" stroke="url(#divGrad_light)" stroke-width="1.4" opacity="0.8"/>
+  <rect class="anim-fx" x="60" y="12.2" width="44" height="1.8" rx="0.9" fill="#fbcfe8" opacity="0">
+    <animateTransform attributeName="transform" type="translate" values="0,0; 700,0; 700,0" keyTimes="0; 0.35; 1" dur="8s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0; 0.75; 0; 0" keyTimes="0; 0.17; 0.35; 1" dur="8s" repeatCount="indefinite"/>
+  </rect>
+  <g fill="#e05780" opacity="0.85">
+    <animateTransform attributeName="transform" type="rotate" values="0 430 13; 360 430 13" dur="28s" repeatCount="indefinite"/>
+    <ellipse cx="430.0" cy="7.8" rx="3.1" ry="5.0" transform="rotate(0 430.0 13.0)"/><ellipse cx="430.0" cy="7.8" rx="3.1" ry="5.0" transform="rotate(72 430.0 13.0)"/><ellipse cx="430.0" cy="7.8" rx="3.1" ry="5.0" transform="rotate(144 430.0 13.0)"/><ellipse cx="430.0" cy="7.8" rx="3.1" ry="5.0" transform="rotate(216 430.0 13.0)"/><ellipse cx="430.0" cy="7.8" rx="3.1" ry="5.0" transform="rotate(288 430.0 13.0)"/><circle cx="430.0" cy="13.0" r="1.6" opacity="0.9"/>
+  </g>
+</svg>

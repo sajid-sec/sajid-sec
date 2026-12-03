@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="278" viewBox="0 0 860 278" role="img" aria-label="Technical skills grouped by Detection and SIEM, Offensive and Analysis, Scripting, and Frameworks and Environment">
+  <style>
+    .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+  </style>
+  <rect width="860" height="278" rx="10" fill="#fff7fa" stroke="#f0d4e1" stroke-width="1"/>
+  <text x="16" y="28" fill="#231627" font-size="13.5" font-weight="700" class="sans">Technical skills</text>
+  <line x1="16" y1="36" x2="844" y2="36" stroke="#f0d4e1" stroke-width="1"/>
+  <g>
+    <rect x="16" y="46" width="408" height="104" rx="8" fill="#ffffff" stroke="#f0d4e1" stroke-width="1"/>
+    <rect x="16" y="56" width="3.5" height="84" rx="1.5" fill="#e05780"/>
+    <text x="32" y="71" fill="#e05780" font-size="12.5" font-weight="700" class="sans">Detection &amp; SIEM</text>
+    <line x1="32" y1="81" x2="408" y2="81" stroke="#f0d4e1" stroke-width="1"/>
+    <text x="32" y="101" fill="#2c1e30" font-size="11.5" class="mono">Splunk · Google Chronicle · Wazuh (Exploratory)</text>
+    <text x="32" y="119" fill="#6c5973" font-size="11.5" class="mono">Wireshark · tcpdump</text>
+    <text x="32" y="137" fill="#6c5973" font-size="11.5" class="mono"></text>
+  </g>
+  <g>
+    <rect x="436" y="46" width="408" height="104" rx="8" fill="#ffffff" stroke="#f0d4e1" stroke-width="1"/>
+    <rect x="436" y="56" width="3.5" height="84" rx="1.5" fill="#0ea5e9"/>
+    <text x="452" y="71" fill="#0ea5e9" font-size="12.5" font-weight="700" class="sans">Offensive &amp; Analysis</text>
+    <line x1="452" y1="81" x2="828" y2="81" stroke="#f0d4e1" stroke-width="1"/>
+    <text x="452" y="101" fill="#2c1e30" font-size="11.5" class="mono">Nmap · Burp Suite · Metasploit · John the Ripper</text>
+    <text x="452" y="119" fill="#6c5973" font-size="11.5" class="mono">Hashcat · CyberChef · ExifTool · fcrackzip</text>
+    <text x="452" y="137" fill="#6c5973" font-size="11.5" class="mono"></text>
+  </g>
+  <g>
+    <rect x="16" y="160" width="408" height="104" rx="8" fill="#ffffff" stroke="#f0d4e1" stroke-width="1"/>
+    <rect x="16" y="170" width="3.5" height="84" rx="1.5" fill="#e05780"/>
+    <text x="32" y="185" fill="#e05780" font-size="12.5" font-weight="700" class="sans">Scripting</text>
+    <line x1="32" y1="195" x2="408" y2="195" stroke="#f0d4e1" stroke-width="1"/>
+    <text x="32" y="215" fill="#2c1e30" font-size="11.5" class="mono">Python (scipy, matplotlib, rich, pytest, Requests,</text>
+    <text x="32" y="233" fill="#6c5973" font-size="11.5" class="mono">python-Levenshtein, Flask, Regex, JSON) · C · C++</text>
+    <text x="32" y="251" fill="#6c5973" font-size="11.5" class="mono">Bash · SQL</text>
+  </g>
+  <g>
+    <rect x="436" y="160" width="408" height="104" rx="8" fill="#ffffff" stroke="#f0d4e1" stroke-width="1"/>
+    <rect x="436" y="170" width="3.5" height="84" rx="1.5" fill="#0ea5e9"/>
+    <text x="452" y="185" fill="#0ea5e9" font-size="12.5" font-weight="700" class="sans">Frameworks &amp; Environment</text>
+    <line x1="452" y1="195" x2="828" y2="195" stroke="#f0d4e1" stroke-width="1"/>
+    <text x="452" y="215" fill="#2c1e30" font-size="11.5" class="mono">NIST CSF · OWASP Top 10 · Defense in Depth</text>
+    <text x="452" y="233" fill="#6c5973" font-size="11.5" class="mono">Linux (Ubuntu, Kali) · Git · GitHub</text>
+    <text x="452" y="251" fill="#6c5973" font-size="11.5" class="mono"></text>
+  </g>
+</svg>

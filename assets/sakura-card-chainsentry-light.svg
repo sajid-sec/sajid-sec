@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="172" viewBox="0 0 420 172" role="img" aria-label="Supply chain: ChainSentry — Checks requirements.txt for OSV.dev CVEs, Levenshtein typosquatting, and PyPI staleness with HIGH/MED/LOW scores.">
+  <style>
+    .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace; }
+    .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+    @media (prefers-reduced-motion: reduce) {
+      .anim-fx { display: none; }
+    }
+  </style>
+  <rect width="420" height="172" rx="10" fill="#ffffff" stroke="#f0d4e1" stroke-width="1"/>
+  <rect x="16" y="0" width="88" height="3" rx="1.5" fill="#0ea5e9"/>
+  <g fill="#0ea5e9" opacity="0.14"><animateTransform attributeName="transform" type="rotate" values="0 388 144; 360 388 144" dur="24s" repeatCount="indefinite"/><ellipse cx="388.0" cy="133.6" rx="6.1" ry="9.9" transform="rotate(0 388.0 144.0)"/><ellipse cx="388.0" cy="133.6" rx="6.1" ry="9.9" transform="rotate(72 388.0 144.0)"/><ellipse cx="388.0" cy="133.6" rx="6.1" ry="9.9" transform="rotate(144 388.0 144.0)"/><ellipse cx="388.0" cy="133.6" rx="6.1" ry="9.9" transform="rotate(216 388.0 144.0)"/><ellipse cx="388.0" cy="133.6" rx="6.1" ry="9.9" transform="rotate(288 388.0 144.0)"/><circle cx="388.0" cy="144.0" r="3.2" opacity="0.9"/></g>
+
+  <!-- Gentle breeze shimmer on top accent -->
+  <g class="anim-fx">
+    <rect x="16" y="0" width="42" height="3" rx="1.5" fill="#fbcfe8" opacity="0">
+      <animateTransform attributeName="transform" type="translate" values="0,0; 340,0; 340,0" keyTimes="0; 0.25; 1" dur="9s" begin="2.0s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0; 0.85; 0; 0" keyTimes="0; 0.12; 0.25; 1" dur="9s" begin="2.0s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <text x="22" y="30" fill="#0ea5e9" font-size="11.5" font-weight="700" class="mono">Supply chain</text>
+  <text x="398" y="30" text-anchor="end" fill="#6c5973" font-size="11" class="mono">GitHub -&gt;</text>
+  <text x="22" y="61" fill="#231627" font-size="21" font-weight="800" class="sans">ChainSentry</text>
+  <text x="22" y="89" fill="#2c1e30" font-size="12" class="sans">Checks requirements.txt for OSV.dev CVEs, Levenshtein</text>
+  <text x="22" y="108" fill="#6c5973" font-size="12" class="sans">typosquatting, and PyPI staleness with HIGH/MED/LOW scores.</text>
+
+  <g>
+    <rect x="22" y="132" width="65" height="22" rx="6" fill="#fef0f5" stroke="#f0d4e1"/><text x="54.4" y="147" text-anchor="middle" fill="#2c1e30" font-size="11" class="mono">Python</text>
+<rect x="94.8" y="132" width="73" height="22" rx="6" fill="#fef0f5" stroke="#f0d4e1"/><text x="131.1" y="147" text-anchor="middle" fill="#2c1e30" font-size="11" class="mono">OSV.dev</text>
+<rect x="175.39999999999998" y="132" width="104" height="22" rx="6" fill="#fef0f5" stroke="#f0d4e1"/><text x="227.3" y="147" text-anchor="middle" fill="#2c1e30" font-size="11" class="mono">Levenshtein</text>
+<rect x="287.2" y="132" width="54" height="22" rx="6" fill="#fef0f5" stroke="#f0d4e1"/><text x="314.2" y="147" text-anchor="middle" fill="#2c1e30" font-size="11" class="mono">Rich</text>
+  </g>
+</svg>

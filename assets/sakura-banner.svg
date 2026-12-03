@@ -1,0 +1,199 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="232" viewBox="0 0 860 232" role="img" aria-label="Sajid Ali Ansari (sajid-sec) — Security Engineering, Detection Engineering, Python">
+  <defs>
+    <linearGradient id="skyWash_dark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#16121e"/>
+      <stop offset="65%" stop-color="#1f192c"/>
+      <stop offset="100%" stop-color="#221c30"/>
+    </linearGradient>
+    <linearGradient id="sakuraLine_dark" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff9ebb"/>
+      <stop offset="65%" stop-color="#7ee8fa"/>
+      <stop offset="100%" stop-color="#7ee8fa" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; }
+      @media (prefers-reduced-motion: reduce) {
+        .anim-fx { display: none; }
+      }
+    </style>
+  </defs>
+
+  <rect width="860" height="232" rx="12" fill="url(#skyWash_dark)" stroke="#3c3152" stroke-width="1"/>
+
+  <!-- Gently swaying botanical blossom branch -->
+  <g>
+    <animateTransform attributeName="transform" type="rotate"
+      values="-0.7 845 54; 0.8 845 54; -0.7 845 54"
+      calcMode="spline" keySplines="0.45 0 0.55 1; 0.45 0 0.55 1"
+      dur="12s" repeatCount="indefinite"/>
+    <path d="M 610 210 C 665 150, 735 90, 845 54" fill="none" stroke="#3c3152" stroke-width="2.2" stroke-linecap="round"/>
+    <path d="M 702 128 C 728 112, 756 108, 792 114" fill="none" stroke="#3c3152" stroke-width="1.4" stroke-linecap="round"/>
+    <g fill="#ff9ebb" opacity="0.24"><ellipse cx="740.0" cy="70.9" rx="8.8" ry="14.3" transform="rotate(0 740.0 86.0)"/><ellipse cx="740.0" cy="70.9" rx="8.8" ry="14.3" transform="rotate(72 740.0 86.0)"/><ellipse cx="740.0" cy="70.9" rx="8.8" ry="14.3" transform="rotate(144 740.0 86.0)"/><ellipse cx="740.0" cy="70.9" rx="8.8" ry="14.3" transform="rotate(216 740.0 86.0)"/><ellipse cx="740.0" cy="70.9" rx="8.8" ry="14.3" transform="rotate(288 740.0 86.0)"/><circle cx="740.0" cy="86.0" r="4.7" opacity="0.9"/></g>
+    <g fill="#ffe5ec" opacity="0.3"><ellipse cx="792.0" cy="57.0" rx="6.5" ry="10.5" transform="rotate(0 792.0 68.0)"/><ellipse cx="792.0" cy="57.0" rx="6.5" ry="10.5" transform="rotate(72 792.0 68.0)"/><ellipse cx="792.0" cy="57.0" rx="6.5" ry="10.5" transform="rotate(144 792.0 68.0)"/><ellipse cx="792.0" cy="57.0" rx="6.5" ry="10.5" transform="rotate(216 792.0 68.0)"/><ellipse cx="792.0" cy="57.0" rx="6.5" ry="10.5" transform="rotate(288 792.0 68.0)"/><circle cx="792.0" cy="68.0" r="3.4" opacity="0.9"/></g>
+    <g fill="#7ee8fa" opacity="0.22"><ellipse cx="684.0" cy="124.7" rx="5.4" ry="8.8" transform="rotate(0 684.0 134.0)"/><ellipse cx="684.0" cy="124.7" rx="5.4" ry="8.8" transform="rotate(72 684.0 134.0)"/><ellipse cx="684.0" cy="124.7" rx="5.4" ry="8.8" transform="rotate(144 684.0 134.0)"/><ellipse cx="684.0" cy="124.7" rx="5.4" ry="8.8" transform="rotate(216 684.0 134.0)"/><ellipse cx="684.0" cy="124.7" rx="5.4" ry="8.8" transform="rotate(288 684.0 134.0)"/><circle cx="684.0" cy="134.0" r="2.9" opacity="0.9"/></g>
+    <g fill="#ff9ebb" opacity="0.2"><ellipse cx="788.0" cy="113.9" rx="4.8" ry="7.7" transform="rotate(0 788.0 122.0)"/><ellipse cx="788.0" cy="113.9" rx="4.8" ry="7.7" transform="rotate(72 788.0 122.0)"/><ellipse cx="788.0" cy="113.9" rx="4.8" ry="7.7" transform="rotate(144 788.0 122.0)"/><ellipse cx="788.0" cy="113.9" rx="4.8" ry="7.7" transform="rotate(216 788.0 122.0)"/><ellipse cx="788.0" cy="113.9" rx="4.8" ry="7.7" transform="rotate(288 788.0 122.0)"/><circle cx="788.0" cy="122.0" r="2.5" opacity="0.9"/></g>
+  </g>
+
+  <!-- Multi-layer drifting sakura petals -->
+  <g class="anim-fx">
+    <g transform="translate(530,-14)">
+      <g opacity="0.28">
+        <animateTransform attributeName="transform" type="translate"
+          values="0,0; 24,85.8; -8,171.6; 36,260.0"
+          keyTimes="0; 0.35; 0.7; 1" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1; 0.4 0 0.6 1"
+          dur="14.5s" begin="-2.0s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0; 0.28; 0.28; 0" keyTimes="0; 0.14; 0.82; 1" dur="14.5s" begin="-2.0s" repeatCount="indefinite"/>
+        <g>
+          <animateTransform attributeName="transform" type="rotate" values="-15; 32; -15" dur="9.4s" begin="-2.0s" repeatCount="indefinite"/>
+          <path d="M 0 3.77 C -3.02 2.61, -3.71 -1.04, -1.62 -3.48 Q -0.52 -3.71, 0 -2.38 Q 0.52 -3.71, 1.62 -3.48 C 3.71 -1.04, 3.02 2.61, 0 3.77 Z" fill="#ffe5ec">
+            <animateTransform attributeName="transform" type="scale" values="1 1; 1 0.42; 1 1; 1 0.52; 1 1" dur="5.1s" begin="-2.0s" repeatCount="indefinite"/>
+          </path>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(640,-16)">
+      <g opacity="0.24">
+        <animateTransform attributeName="transform" type="translate"
+          values="0,0; -18,86.5; 12,172.9; -26,262.0"
+          keyTimes="0; 0.35; 0.7; 1" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1; 0.4 0 0.6 1"
+          dur="15.5s" begin="-7.5s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0; 0.24; 0.24; 0" keyTimes="0; 0.14; 0.82; 1" dur="15.5s" begin="-7.5s" repeatCount="indefinite"/>
+        <g>
+          <animateTransform attributeName="transform" type="rotate" values="20; -28; 20" dur="10.1s" begin="-7.5s" repeatCount="indefinite"/>
+          <path d="M 0 3.51 C -2.81 2.43, -3.46 -0.97, -1.51 -3.24 Q -0.49 -3.46, 0 -2.21 Q 0.49 -3.46, 1.51 -3.24 C 3.46 -0.97, 2.81 2.43, 0 3.51 Z" fill="#ff9ebb">
+            <animateTransform attributeName="transform" type="scale" values="1 1; 1 0.42; 1 1; 1 0.52; 1 1" dur="5.4s" begin="-7.5s" repeatCount="indefinite"/>
+          </path>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(770,-14)">
+      <g opacity="0.22">
+        <animateTransform attributeName="transform" type="translate"
+          values="0,0; 16,85.1; -10,170.3; 28,258.0"
+          keyTimes="0; 0.35; 0.7; 1" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1; 0.4 0 0.6 1"
+          dur="14.0s" begin="-4.5s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0; 0.22; 0.22; 0" keyTimes="0; 0.14; 0.82; 1" dur="14.0s" begin="-4.5s" repeatCount="indefinite"/>
+        <g>
+          <animateTransform attributeName="transform" type="rotate" values="-10; 26; -10" dur="9.1s" begin="-4.5s" repeatCount="indefinite"/>
+          <path d="M 0 3.90 C -3.12 2.70, -3.84 -1.08, -1.68 -3.60 Q -0.54 -3.84, 0 -2.46 Q 0.54 -3.84, 1.68 -3.60 C 3.84 -1.08, 3.12 2.70, 0 3.90 Z" fill="#7ee8fa">
+            <animateTransform attributeName="transform" type="scale" values="1 1; 1 0.42; 1 1; 1 0.52; 1 1" dur="4.9s" begin="-4.5s" repeatCount="indefinite"/>
+          </path>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(595,-16)">
+      <g opacity="0.58">
+        <animateTransform attributeName="transform" type="translate"
+          values="0,0; 34,87.8; -14,175.6; 48,266.0"
+          keyTimes="0; 0.35; 0.7; 1" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1; 0.4 0 0.6 1"
+          dur="11.2s" begin="-1.2s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0; 0.58; 0.58; 0" keyTimes="0; 0.14; 0.82; 1" dur="11.2s" begin="-1.2s" repeatCount="indefinite"/>
+        <g>
+          <animateTransform attributeName="transform" type="rotate" values="-24; 52; -24" dur="7.3s" begin="-1.2s" repeatCount="indefinite"/>
+          <path d="M 0 5.52 C -4.42 3.82, -5.44 -1.53, -2.38 -5.10 Q -0.77 -5.44, 0 -3.48 Q 0.77 -5.44, 2.38 -5.10 C 5.44 -1.53, 4.42 3.82, 0 5.52 Z" fill="#ffe5ec">
+            <animateTransform attributeName="transform" type="scale" values="1 1; 1 0.42; 1 1; 1 0.52; 1 1" dur="3.9s" begin="-1.2s" repeatCount="indefinite"/>
+          </path>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(685,-18)">
+      <g opacity="0.54">
+        <animateTransform attributeName="transform" type="translate"
+          values="0,0; -22,88.4; 18,176.9; -32,268.0"
+          keyTimes="0; 0.35; 0.7; 1" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1; 0.4 0 0.6 1"
+          dur="12.0s" begin="-5.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0; 0.54; 0.54; 0" keyTimes="0; 0.14; 0.82; 1" dur="12.0s" begin="-5.8s" repeatCount="indefinite"/>
+        <g>
+          <animateTransform attributeName="transform" type="rotate" values="28; -44; 28" dur="7.8s" begin="-5.8s" repeatCount="indefinite"/>
+          <path d="M 0 5.33 C -4.26 3.69, -5.25 -1.48, -2.30 -4.92 Q -0.74 -5.25, 0 -3.36 Q 0.74 -5.25, 2.30 -4.92 C 5.25 -1.48, 4.26 3.69, 0 5.33 Z" fill="#ff9ebb">
+            <animateTransform attributeName="transform" type="scale" values="1 1; 1 0.42; 1 1; 1 0.52; 1 1" dur="4.2s" begin="-5.8s" repeatCount="indefinite"/>
+          </path>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(742,-14)">
+      <g opacity="0.62">
+        <animateTransform attributeName="transform" type="translate"
+          values="0,0; 28,87.1; 4,174.2; 42,264.0"
+          keyTimes="0; 0.35; 0.7; 1" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1; 0.4 0 0.6 1"
+          dur="10.6s" begin="-8.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0; 0.62; 0.62; 0" keyTimes="0; 0.14; 0.82; 1" dur="10.6s" begin="-8.4s" repeatCount="indefinite"/>
+        <g>
+          <animateTransform attributeName="transform" type="rotate" values="-18; 46; -18" dur="6.9s" begin="-8.4s" repeatCount="indefinite"/>
+          <path d="M 0 5.85 C -4.68 4.05, -5.76 -1.62, -2.52 -5.40 Q -0.81 -5.76, 0 -3.69 Q 0.81 -5.76, 2.52 -5.40 C 5.76 -1.62, 4.68 4.05, 0 5.85 Z" fill="#ffe5ec">
+            <animateTransform attributeName="transform" type="scale" values="1 1; 1 0.42; 1 1; 1 0.52; 1 1" dur="3.7s" begin="-8.4s" repeatCount="indefinite"/>
+          </path>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(475,-15)">
+      <g opacity="0.46">
+        <animateTransform attributeName="transform" type="translate"
+          values="0,0; 22,87.5; -6,174.9; 34,265.0"
+          keyTimes="0; 0.35; 0.7; 1" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1; 0.4 0 0.6 1"
+          dur="12.6s" begin="-3.5s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0; 0.46; 0.46; 0" keyTimes="0; 0.14; 0.82; 1" dur="12.6s" begin="-3.5s" repeatCount="indefinite"/>
+        <g>
+          <animateTransform attributeName="transform" type="rotate" values="14; -36; 14" dur="8.2s" begin="-3.5s" repeatCount="indefinite"/>
+          <path d="M 0 5.07 C -4.06 3.51, -4.99 -1.40, -2.18 -4.68 Q -0.70 -4.99, 0 -3.20 Q 0.70 -4.99, 2.18 -4.68 C 4.99 -1.40, 4.06 3.51, 0 5.07 Z" fill="#ff9ebb">
+            <animateTransform attributeName="transform" type="scale" values="1 1; 1 0.42; 1 1; 1 0.52; 1 1" dur="4.4s" begin="-3.5s" repeatCount="indefinite"/>
+          </path>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(808,-18)">
+      <g opacity="0.72">
+        <animateTransform attributeName="transform" type="translate"
+          values="0,0; 26,89.8; -12,179.5; 38,272.0"
+          keyTimes="0; 0.35; 0.7; 1" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1; 0.4 0 0.6 1"
+          dur="8.8s" begin="-2.4s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0; 0.72; 0.72; 0" keyTimes="0; 0.14; 0.82; 1" dur="8.8s" begin="-2.4s" repeatCount="indefinite"/>
+        <g>
+          <animateTransform attributeName="transform" type="rotate" values="-36; 68; -36" dur="5.7s" begin="-2.4s" repeatCount="indefinite"/>
+          <path d="M 0 7.47 C -5.98 5.17, -7.36 -2.07, -3.22 -6.90 Q -1.03 -7.36, 0 -4.71 Q 1.03 -7.36, 3.22 -6.90 C 7.36 -2.07, 5.98 5.17, 0 7.47 Z" fill="#ff9ebb">
+            <animateTransform attributeName="transform" type="scale" values="1 1; 1 0.42; 1 1; 1 0.52; 1 1" dur="3.1s" begin="-2.4s" repeatCount="indefinite"/>
+          </path>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(618,-20)">
+      <g opacity="0.68">
+        <animateTransform attributeName="transform" type="translate"
+          values="0,0; -26,90.4; 16,180.8; -34,274.0"
+          keyTimes="0; 0.35; 0.7; 1" calcMode="spline" keySplines="0.4 0 0.6 1; 0.4 0 0.6 1; 0.4 0 0.6 1"
+          dur="9.4s" begin="-6.1s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values="0; 0.68; 0.68; 0" keyTimes="0; 0.14; 0.82; 1" dur="9.4s" begin="-6.1s" repeatCount="indefinite"/>
+        <g>
+          <animateTransform attributeName="transform" type="rotate" values="40; -64; 40" dur="6.1s" begin="-6.1s" repeatCount="indefinite"/>
+          <path d="M 0 7.15 C -5.72 4.95, -7.04 -1.98, -3.08 -6.60 Q -0.99 -7.04, 0 -4.51 Q 0.99 -7.04, 3.08 -6.60 C 7.04 -1.98, 5.72 4.95, 0 7.15 Z" fill="#ffe5ec">
+            <animateTransform attributeName="transform" type="scale" values="1 1; 1 0.42; 1 1; 1 0.52; 1 1" dur="3.3s" begin="-6.1s" repeatCount="indefinite"/>
+          </path>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- Header meta -->
+  <text x="42" y="42" fill="#7ee8fa" font-size="12" font-weight="700" letter-spacing="1.2" class="mono">sajid-sec</text>
+  <text x="818" y="42" text-anchor="end" fill="#b9aec8" font-size="11.5" class="mono">Kolkata, India</text>
+  <line x1="42" y1="54" x2="540" y2="54" stroke="#3c3152" stroke-width="1"/>
+
+  <!-- Main Name with gentle spring settle -->
+  <g>
+    <animateTransform attributeName="transform" type="translate"
+      values="-22,0; 3,0; 0,0; 0,0"
+      keyTimes="0; 0.09; 0.16; 1"
+      calcMode="spline" keySplines="0.22 1 0.36 1; 0.22 1 0.36 1; 0 0 1 1"
+      dur="10s" repeatCount="indefinite"/>
+    <text x="42" y="116" fill="#ffe5ec" font-size="42" font-weight="800" letter-spacing="-0.4" class="sans">SAJID ALI ANSARI</text>
+  </g>
+
+  <!-- Sakura-to-sky gradient line -->
+  <rect x="42" y="132" width="490" height="3" rx="1.5" fill="url(#sakuraLine_dark)">
+    <animate attributeName="width" values="120; 490; 490" keyTimes="0; 0.14; 1" calcMode="spline" keySplines="0.22 1 0.36 1; 0 0 1 1" dur="10s" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="42" y="164" fill="#f7eef4" font-size="15" font-weight="600" class="mono">Security Engineering · Detection Engineering · Python</text>
+  <text x="42" y="192" fill="#b9aec8" font-size="12" class="mono">UPSIFS Lucknow (NFSU Gandhinagar) · Log anomaly detection &amp; supply chain auditing</text>
+</svg>
