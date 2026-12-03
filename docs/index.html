@@ -165,34 +165,56 @@
     .brand { font-size: 13px; font-weight: 700; color: var(--muted); }
     .brand strong { color: var(--pink); }
 
-    .theme-toggle {
+    .topbar-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+    }
+    .theme-toggle, .term-trigger {
       display: inline-flex;
       align-items: center;
-      gap: 10px;
+      gap: 8px;
       background: var(--surface2);
       border: 1px solid var(--border);
       border-radius: 999px;
-      padding: 6px 14px;
+      padding: 6px 13px;
       color: var(--title);
       cursor: pointer;
       font-size: 12px;
       font-weight: 700;
       transition: transform 0.3s cubic-bezier(0.22, 1.28, 0.36, 1), border-color 0.2s ease, box-shadow 0.25s ease;
     }
-    .theme-toggle:hover { border-color: var(--pink); transform: translateY(-1px) scale(1.02); box-shadow: 0 4px 12px rgba(255, 158, 187, 0.16); }
-    .theme-toggle:active { transform: scale(0.95); }
-    .theme-toggle:focus-visible, a:focus-visible, sakuga-button:focus-visible, sakuga-slider:focus-visible {
+    .theme-toggle:hover, .term-trigger:hover {
+      border-color: var(--pink);
+      transform: translateY(-1px) scale(1.02);
+      box-shadow: 0 4px 12px rgba(255, 158, 187, 0.16);
+    }
+    .term-trigger:hover { border-color: var(--sky); }
+    .theme-toggle:active, .term-trigger:active { transform: scale(0.95); }
+    .theme-toggle:focus-visible, .term-trigger:focus-visible, a:focus-visible, sakuga-button:focus-visible, sakuga-slider:focus-visible, .term-close:focus-visible, .term-chip:focus-visible {
       outline: 2px solid var(--sky);
       outline-offset: 3px;
       border-radius: 6px;
     }
-    .dot {
-      width: 12px; height: 12px;
-      border-radius: 50%;
-      background: var(--pink);
-      transition: transform 0.42s cubic-bezier(0.22, 1.28, 0.36, 1), background-color 0.25s ease;
+    .theme-icon {
+      position: relative;
+      width: 15px;
+      height: 15px;
+      display: inline-grid;
+      place-items: center;
     }
-    html[data-theme="light"] .dot { background: var(--sky); transform: scale(1.15) rotate(180deg); }
+    .theme-icon svg {
+      position: absolute;
+      inset: 0;
+      width: 15px;
+      height: 15px;
+      transition: transform 0.45s cubic-bezier(0.22, 1.28, 0.36, 1), opacity 0.3s ease;
+    }
+    .icon-moon { opacity: 1; transform: rotate(0deg) scale(1); color: var(--pink); }
+    .icon-sun { opacity: 0; transform: rotate(-75deg) scale(0.5); color: var(--sky); }
+    html[data-theme="light"] .icon-moon { opacity: 0; transform: rotate(75deg) scale(0.5); }
+    html[data-theme="light"] .icon-sun { opacity: 1; transform: rotate(0deg) scale(1); }
 
     .hero {
       display: grid;
@@ -207,6 +229,21 @@
       padding: 26px 22px;
       position: relative;
       overflow: hidden;
+    }
+    .hero-main::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background:
+        radial-gradient(circle at 88% 18%, rgba(255, 158, 187, 0.12), transparent 50%),
+        radial-gradient(circle at 12% 88%, rgba(126, 232, 250, 0.08), transparent 46%);
+      z-index: 0;
+    }
+    html[data-theme="light"] .hero-main::after {
+      background:
+        radial-gradient(circle at 88% 18%, rgba(224, 87, 128, 0.08), transparent 50%),
+        radial-gradient(circle at 12% 88%, rgba(14, 165, 233, 0.07), transparent 46%);
     }
     #hero-petals {
       position: absolute;
@@ -289,9 +326,6 @@
     .meta-row { padding-top: 8px; border-top: 1px solid var(--border); }
     .meta-k { color: var(--muted); font-size: 11px; }
     .meta-v { font-weight: 700; color: var(--title); margin-top: 2px; }
-    .meta-v a, .hire-links a, .cred-card a, footer a {
-      transition: color 0.2s ease, opacity 0.2s ease;
-    }
     .meta-v a:hover, .hire-links a:hover, .cred-card a:hover, footer a:hover {
       opacity: 0.85;
       text-decoration-thickness: 2px;
@@ -299,9 +333,39 @@
 
     .sec-head {
       margin: 34px 0 16px;
-      padding-bottom: 8px;
+      padding-bottom: 9px;
       border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      position: relative;
     }
+    .sec-head::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -1px;
+      width: 110px;
+      height: 2px;
+      border-radius: 2px;
+      background: linear-gradient(90deg, var(--pink), var(--sky), transparent);
+      transform-origin: left center;
+      transform: scaleX(0.35);
+      opacity: 0.65;
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.4s ease;
+    }
+    .sec-head.in-view::after {
+      transform: scaleX(1.3);
+      opacity: 1;
+    }
+    .sec-blossom {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+      opacity: 0.85;
+      transition: transform 0.65s cubic-bezier(0.22, 1.28, 0.36, 1);
+    }
+    .sec-head.in-view .sec-blossom { transform: rotate(36deg); }
     .sec-head h2 { margin: 0; font-size: 1.1rem; font-weight: 800; color: var(--title); }
 
     .hire-card {
@@ -323,9 +387,9 @@
       font-size: 12px;
       font-weight: 700;
       color: var(--title);
-      transition: transform 0.25s cubic-bezier(0.22, 1.28, 0.36, 1), background-color 0.2s ease;
+      transition: transform 0.25s cubic-bezier(0.22, 1.28, 0.36, 1), background-color 0.2s ease, border-color 0.2s ease;
     }
-    .role-pill:hover { transform: translateY(-1px); }
+    .role-pill:hover { transform: translateY(-1px); border-color: var(--sky); }
     .hire-links { display: flex; flex-wrap: wrap; gap: 14px; font-size: 13px; }
 
     .projects {
@@ -342,6 +406,7 @@
       flex-direction: column;
       gap: 10px;
       position: relative;
+      overflow: hidden;
       transition: transform 0.34s cubic-bezier(0.22, 1.28, 0.36, 1), border-color 0.25s ease, box-shadow 0.3s ease, opacity 0.48s ease;
     }
     .p-card:nth-child(2) { transition-delay: 0.04s; }
@@ -369,13 +434,99 @@
       box-shadow: 0 10px 24px rgba(126, 232, 250, 0.10);
     }
     .p-card:hover::before, .p-card:focus-within::before { width: calc(100% - 32px); }
-    .p-tag { font-size: 11.5px; font-weight: 700; color: var(--pink); }
+    .p-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .p-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--pink);
+    }
     .p-card:nth-child(2) .p-tag,
     .p-card:nth-child(3) .p-tag { color: var(--sky); }
-    .p-card h3 { margin: 0; font-size: 1.15rem; color: var(--title); }
+    .p-icon {
+      width: 15px;
+      height: 15px;
+      flex-shrink: 0;
+      transition: transform 0.35s cubic-bezier(0.22, 1.28, 0.36, 1);
+    }
+    .p-card:hover .p-icon { transform: scale(1.14) rotate(6deg); }
+    .p-mode {
+      font-size: 10.5px;
+      color: var(--muted);
+      letter-spacing: 0.02em;
+    }
+    .p-visual {
+      background: var(--surface2);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 6px 10px;
+      height: 54px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      overflow: hidden;
+      position: relative;
+    }
+    .p-visual svg {
+      width: 100%;
+      height: 40px;
+      display: block;
+    }
+    .p-card h3 {
+      margin: 0;
+      font-size: 1.15rem;
+      color: var(--title);
+      transition: color 0.24s ease;
+    }
+    .p-card:hover h3 { color: var(--pink); }
+    .p-card:nth-child(2):hover h3,
+    .p-card:nth-child(3):hover h3 { color: var(--sky); }
     .p-card p { margin: 0; font-size: 0.9rem; flex: 1; }
     .chips { display: flex; flex-wrap: wrap; gap: 6px; }
-    .chip { font-size: 11px; padding: 2px 9px; border-radius: 6px; background: var(--surface2); border: 1px solid var(--border); }
+    .chip {
+      font-size: 11px;
+      padding: 2px 9px;
+      border-radius: 6px;
+      background: var(--surface2);
+      border: 1px solid var(--border);
+      transition: transform 0.22s cubic-bezier(0.22, 1.28, 0.36, 1), border-color 0.2s ease, color 0.2s ease;
+    }
+    .chip:hover { transform: translateY(-1px); border-color: var(--pink); color: var(--title); }
+    .p-card:nth-child(2) .chip:hover,
+    .p-card:nth-child(3) .chip:hover { border-color: var(--sky); }
+
+    /* Subtle hover motion for card domain diagrams */
+    .p-scan-beam {
+      transform: translateX(-22px);
+      opacity: 0;
+      transition: transform 0.75s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease;
+    }
+    .p-card:hover .p-scan-beam, .p-card:focus-within .p-scan-beam {
+      transform: translateX(250px);
+      opacity: 0.9;
+    }
+    .p-skew-dot {
+      transition: transform 0.45s cubic-bezier(0.22, 1.28, 0.36, 1);
+      transform-box: fill-box;
+      transform-origin: center;
+    }
+    .p-card:hover .p-skew-dot, .p-card:focus-within .p-skew-dot { transform: scale(1.35); }
+    .p-log-alert {
+      transition: opacity 0.3s ease, transform 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+      opacity: 0.82;
+    }
+    .p-card:hover .p-log-alert, .p-card:focus-within .p-log-alert {
+      opacity: 1;
+      transform: translateX(3px);
+    }
 
     .sandbox {
       background: var(--surface);
@@ -439,19 +590,138 @@
       border-top: 1px solid var(--border);
       display: flex;
       flex-wrap: wrap;
+      align-items: center;
       justify-content: space-between;
-      gap: 10px;
+      gap: 12px;
       font-size: 11.5px;
       color: var(--muted);
+    }
+    .footer-quote {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .footer-blossom {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+      animation: asideFloat 16s ease-in-out infinite;
+    }
+
+    /* Miniature Sakura Cybersecurity Terminal Easter Egg */
+    .term-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(14, 10, 22, 0.56);
+      display: grid;
+      place-items: center;
+      padding: 12px;
+      z-index: 9998;
+      opacity: 0;
+      transition: opacity 0.22s ease;
+    }
+    .term-backdrop[hidden] { display: none; }
+    .term-backdrop.open { opacity: 1; }
+    .term-panel {
+      width: min(680px, 100%);
+      max-height: min(82vh, 540px);
+      background: var(--surface);
+      border: 1.5px solid var(--pink);
+      border-radius: 14px;
+      box-shadow: 0 20px 48px rgba(0, 0, 0, 0.42);
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      transform: translateY(10px) scale(0.98);
+      transition: transform 0.28s cubic-bezier(0.22, 1.24, 0.36, 1);
+    }
+    .term-backdrop.open .term-panel { transform: translateY(0) scale(1); }
+    .term-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 14px;
+      background: var(--surface2);
+      border-bottom: 1px solid var(--border);
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--title);
+    }
+    .term-title { display: inline-flex; align-items: center; gap: 8px; }
+    .term-dots { display: inline-flex; gap: 5px; }
+    .term-dots span { width: 8px; height: 8px; border-radius: 50%; background: var(--pink); }
+    .term-dots span:nth-child(2) { background: var(--sky); }
+    .term-dots span:nth-child(3) { background: var(--muted); }
+    .term-close {
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--title);
+      border-radius: 6px;
+      padding: 2px 9px;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .term-close:hover { border-color: var(--pink); color: var(--pink); }
+    .term-log {
+      padding: 14px;
+      overflow-y: auto;
+      flex: 1;
+      font-size: 12.5px;
+      line-height: 1.5;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      color: var(--text);
+    }
+    .term-entry { white-space: pre-wrap; word-break: break-word; }
+    .term-cmd { color: var(--pink); font-weight: 700; }
+    .term-res-title { color: var(--sky); font-weight: 700; }
+    .term-hints {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding: 8px 14px;
+      border-top: 1px solid var(--border);
+      background: var(--surface2);
+    }
+    .term-chip {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--title);
+      border-radius: 6px;
+      padding: 3px 8px;
+      font-size: 11px;
+      cursor: pointer;
+    }
+    .term-chip:hover { border-color: var(--sky); color: var(--sky); }
+    .term-form {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 14px;
+      border-top: 1px solid var(--border);
+      background: var(--bg);
+    }
+    .term-prompt { color: var(--sky); font-size: 12px; font-weight: 700; flex-shrink: 0; }
+    .term-input {
+      flex: 1;
+      min-width: 0;
+      background: transparent;
+      border: none;
+      color: var(--title);
+      font-size: 13px;
+      outline: none;
     }
 
     @media (max-width: 720px) {
       .hero, .projects, .skills-grid, .cred-grid { grid-template-columns: 1fr; }
     }
     @media (prefers-reduced-motion: reduce) {
-      h1, .sakura-bar, .aside-blossom, a.sakura-link-hit { animation: none !important; }
+      h1, .sakura-bar, .aside-blossom, .footer-blossom, a.sakura-link-hit { animation: none !important; }
       .breeze-wave { display: none !important; }
-      .theme-toggle, .dot, a, .p-card, .p-card::before, .hire-card, .sandbox, .skill-block, .cred-card, .role-pill, sakuga-button {
+      .theme-toggle, .term-trigger, .theme-icon svg, a, .p-card, .p-card::before, .p-icon, .p-scan-beam, .p-skew-dot, .p-log-alert, .chip, .sec-head::after, .sec-blossom, .hire-card, .sandbox, .skill-block, .cred-card, .role-pill, .term-backdrop, .term-panel, sakuga-button {
         transition: none !important;
         transform: none !important;
         opacity: 1 !important;
@@ -468,10 +738,24 @@
   <main class="wrap">
     <header class="topbar">
       <div class="brand mono"><strong>sajid-sec</strong> · Sajid Ali Ansari · Kolkata, India</div>
-      <button id="theme-btn" class="theme-toggle mono" type="button" aria-pressed="false" aria-label="Toggle dark and light theme">
-        <span class="dot" aria-hidden="true"></span>
-        <span id="theme-label">Sakura night</span>
-      </button>
+      <div class="topbar-controls">
+        <button id="term-btn" class="term-trigger mono" type="button" aria-haspopup="dialog" aria-controls="sakura-terminal" aria-expanded="false" aria-label="Open Sakura cybersecurity terminal">
+          <span aria-hidden="true" style="color:var(--sky);">&gt;_</span>
+          <span>Terminal</span>
+        </button>
+        <button id="theme-btn" class="theme-toggle mono" type="button" aria-pressed="false" aria-label="Toggle dark and light theme">
+          <span class="theme-icon" aria-hidden="true">
+            <svg class="icon-moon" viewBox="0 0 16 16" fill="currentColor">
+              <path d="M6.2 1.6a6.4 6.4 0 1 0 8.2 8.2A5.2 5.2 0 0 1 6.2 1.6Z"/>
+            </svg>
+            <svg class="icon-sun" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+              <circle cx="8" cy="8" r="3.1" fill="currentColor" stroke="none"/>
+              <path d="M8 1.5v1.6M8 12.9v1.6M1.5 8h1.6M12.9 8h1.6M3.4 3.4l1.1 1.1M11.5 11.5l1.1 1.1M12.6 3.4l-1.1 1.1M4.5 11.5l-1.1 1.1"/>
+            </svg>
+          </span>
+          <span id="theme-label">Sakura night</span>
+        </button>
+      </div>
     </header>
 
     <section class="hero">
@@ -524,6 +808,7 @@
     </section>
 
     <div class="sec-head" id="hire-me">
+      <svg class="sec-blossom" viewBox="0 0 20 20" aria-hidden="true"><g fill="var(--pink)"><ellipse cx="10" cy="4.8" rx="2.6" ry="4.1" transform="rotate(0 10 10)"/><ellipse cx="10" cy="4.8" rx="2.6" ry="4.1" transform="rotate(72 10 10)"/><ellipse cx="10" cy="4.8" rx="2.6" ry="4.1" transform="rotate(144 10 10)"/><ellipse cx="10" cy="4.8" rx="2.6" ry="4.1" transform="rotate(216 10 10)"/><ellipse cx="10" cy="4.8" rx="2.6" ry="4.1" transform="rotate(288 10 10)"/><circle cx="10" cy="10" r="1.4" fill="var(--sky)"/></g></svg>
       <h2>Hire me / Roles I'm looking for</h2>
     </div>
     <section class="hire-card reveal">
@@ -551,11 +836,29 @@
     </section>
 
     <div class="sec-head">
+      <svg class="sec-blossom" viewBox="0 0 20 20" aria-hidden="true"><g fill="var(--sky)"><ellipse cx="10" cy="4.8" rx="2.6" ry="4.1" transform="rotate(0 10 10)"/><ellipse cx="10" cy="4.8" rx="2.6" ry="4.1" transform="rotate(72 10 10)"/><ellipse cx="10" cy="4.8" rx="2.6" ry="4.1" transform="rotate(144 10 10)"/><ellipse cx="10" cy="4.8" rx="2.6" ry="4.1" transform="rotate(216 10 10)"/><ellipse cx="10" cy="4.8" rx="2.6" ry="4.1" transform="rotate(288 10 10)"/><circle cx="10" cy="10" r="1.4" fill="var(--pink)"/></g></svg>
       <h2>Projects</h2>
     </div>
     <section class="projects">
       <article class="p-card reveal">
-        <div class="p-tag mono">Detection</div>
+        <div class="p-top">
+          <div class="p-tag mono">
+            <svg class="p-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M1.5 12.5h13M2.5 11.5c1.6-6.2 3.2-6.2 4.8-1 1.2 3.8 2.8-5.5 6.2-5.5"/>
+            </svg>
+            <span>Detection</span>
+          </div>
+          <span class="p-mode mono" aria-hidden="true">Pearson |sk|</span>
+        </div>
+        <div class="p-visual" aria-hidden="true">
+          <svg viewBox="0 0 260 40" preserveAspectRatio="none">
+            <line x1="8" y1="34" x2="252" y2="34" stroke="var(--border)" stroke-width="1"/>
+            <line x1="8" y1="13" x2="252" y2="13" stroke="var(--pink)" stroke-width="0.9" stroke-dasharray="3 3" opacity="0.5"/>
+            <path d="M10 34 C 36 33, 52 14, 72 14 C 92 14, 108 33, 140 34" fill="none" stroke="var(--sky)" stroke-width="1.6" opacity="0.72"/>
+            <path d="M10 34 C 95 33, 146 31, 178 19 C 194 13, 206 5, 218 8 C 232 12, 240 28, 250 34" fill="none" stroke="var(--pink)" stroke-width="2"/>
+            <circle class="p-skew-dot" cx="215" cy="7" r="3.4" fill="var(--pink)" stroke="var(--surface)" stroke-width="1.2"/>
+          </svg>
+        </div>
         <h3>Skewsentry</h3>
         <p>Computes Pearson's skewness on sliding windows of SSH and Apache/Nginx logs to catch brute-force spikes and slow exfiltration without ML or signatures (68 automated tests).</p>
         <div class="chips mono"><span class="chip">Python</span><span class="chip">SciPy</span><span class="chip">Rich</span><span class="chip">pytest</span></div>
@@ -563,7 +866,30 @@
       </article>
 
       <article class="p-card reveal">
-        <div class="p-tag mono">Supply chain</div>
+        <div class="p-top">
+          <div class="p-tag mono">
+            <svg class="p-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="3.5" cy="8" r="2"/><circle cx="12.5" cy="4" r="2"/><circle cx="12.5" cy="12" r="2"/>
+              <path d="M5.4 7.3 10.6 4.7M5.4 8.7l5.2 2.6"/>
+            </svg>
+            <span>Supply chain</span>
+          </div>
+          <span class="p-mode mono" aria-hidden="true">OSV.dev · PyPI</span>
+        </div>
+        <div class="p-visual" aria-hidden="true">
+          <svg viewBox="0 0 260 40" preserveAspectRatio="none">
+            <path d="M46 20 L118 11 M46 20 L118 29 M142 11 L210 20 M142 29 L210 20" stroke="var(--border)" stroke-width="1.5"/>
+            <rect x="16" y="12" width="32" height="16" rx="4" fill="var(--surface)" stroke="var(--sky)" stroke-width="1.3"/>
+            <rect x="114" y="4" width="32" height="14" rx="4" fill="var(--surface)" stroke="var(--pink)" stroke-width="1.3"/>
+            <rect x="114" y="22" width="32" height="14" rx="4" fill="var(--surface)" stroke="var(--sky)" stroke-width="1.3"/>
+            <rect x="208" y="11" width="36" height="18" rx="4" fill="var(--surface)" stroke="var(--sky)" stroke-width="1.3"/>
+            <text x="32" y="23" text-anchor="middle" fill="var(--sky)" font-size="7.5" font-family="ui-monospace, monospace">req</text>
+            <text x="130" y="14" text-anchor="middle" fill="var(--pink)" font-size="7" font-family="ui-monospace, monospace">CVE</text>
+            <text x="130" y="32" text-anchor="middle" fill="var(--sky)" font-size="7" font-family="ui-monospace, monospace">typo</text>
+            <text x="226" y="23" text-anchor="middle" fill="var(--title)" font-size="7.5" font-family="ui-monospace, monospace">risk</text>
+            <rect class="p-scan-beam" x="0" y="2" width="16" height="36" rx="3" fill="var(--sky)" opacity="0"/>
+          </svg>
+        </div>
         <h3>ChainSentry</h3>
         <p>Checks requirements.txt dependencies against OSV.dev CVEs, Levenshtein typosquatting, and PyPI staleness, scoring each package HIGH, MEDIUM, or LOW.</p>
         <div class="chips mono"><span class="chip">Python</span><span class="chip">OSV.dev</span><span class="chip">Levenshtein</span><span class="chip">Rich</span></div>
@@ -571,7 +897,28 @@
       </article>
 
       <article class="p-card reveal">
-        <div class="p-tag mono">Log analysis</div>
+        <div class="p-top">
+          <div class="p-tag mono">
+            <svg class="p-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="2.5" width="12" height="11" rx="2"/>
+              <path d="M4.5 6.5 6.5 8l-2 1.5M8 9.8h3.5"/>
+            </svg>
+            <span>Log analysis</span>
+          </div>
+          <span class="p-mode mono" aria-hidden="true">4+ fails / 5m</span>
+        </div>
+        <div class="p-visual" aria-hidden="true">
+          <svg viewBox="0 0 260 40" preserveAspectRatio="none">
+            <rect x="10" y="6" width="108" height="5" rx="2.5" fill="var(--muted)" opacity="0.32"/>
+            <rect x="10" y="15" width="136" height="5" rx="2.5" fill="var(--pink)" opacity="0.58"/>
+            <rect x="10" y="24" width="124" height="5" rx="2.5" fill="var(--pink)" opacity="0.58"/>
+            <g class="p-log-alert">
+              <rect x="10" y="32" width="194" height="5" rx="2.5" fill="var(--sky)"/>
+              <circle cx="236" cy="20" r="7" fill="none" stroke="var(--sky)" stroke-width="1.4"/>
+              <text x="236" y="23" text-anchor="middle" fill="var(--sky)" font-size="7.5" font-weight="700" font-family="ui-monospace, monospace">!</text>
+            </g>
+          </svg>
+        </div>
         <h3>log-analyzer</h3>
         <p>Scans Apache/Nginx access logs for 4+ failed logins in 5 minutes, flags IPs that later receive HTTP 200/302 as compromised, and exports JSON threat reports.</p>
         <div class="chips mono"><span class="chip">Python</span><span class="chip">Regex</span><span class="chip">JSON</span></div>
@@ -579,7 +926,29 @@
       </article>
 
       <article class="p-card reveal">
-        <div class="p-tag mono">Lab</div>
+        <div class="p-top">
+          <div class="p-tag mono">
+            <svg class="p-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M8 1.8 13.5 4v4.2c0 3.1-2.2 5.2-5.5 6.3-3.3-1.1-5.5-3.2-5.5-6.3V4L8 1.8Z"/>
+              <path d="M6.2 8.2 7.5 9.5l2.5-2.8"/>
+            </svg>
+            <span>Lab</span>
+          </div>
+          <span class="p-mode mono" aria-hidden="true">127.0.0.1 local lab</span>
+        </div>
+        <div class="p-visual" aria-hidden="true">
+          <svg viewBox="0 0 260 40" preserveAspectRatio="none">
+            <rect x="12" y="10" width="64" height="20" rx="5" fill="var(--surface)" stroke="var(--pink)" stroke-width="1.3"/>
+            <text x="44" y="23" text-anchor="middle" fill="var(--pink)" font-size="7.5" font-family="ui-monospace, monospace">Flask</text>
+            <path d="M80 20h42" stroke="var(--border)" stroke-width="1.4" stroke-dasharray="3 3"/>
+            <rect x="126" y="10" width="54" height="20" rx="5" fill="var(--surface)" stroke="var(--sky)" stroke-width="1.3"/>
+            <text x="153" y="23" text-anchor="middle" fill="var(--sky)" font-size="7.5" font-family="ui-monospace, monospace">Auth</text>
+            <path d="M184 20h20" stroke="var(--border)" stroke-width="1.4"/>
+            <rect x="206" y="10" width="42" height="20" rx="5" fill="var(--surface)" stroke="var(--pink)" stroke-width="1.3"/>
+            <text x="227" y="23" text-anchor="middle" fill="var(--title)" font-size="7.5" font-family="ui-monospace, monospace">Logs</text>
+            <rect class="p-scan-beam" x="0" y="2" width="14" height="36" rx="3" fill="var(--pink)" opacity="0"/>
+          </svg>
+        </div>
         <h3>brute-force-simulator</h3>
         <p>Local-only educational lab pairing a small Flask login page with a Python requests script to study dictionary attacks and generate test logs.</p>
         <div class="chips mono"><span class="chip">Python</span><span class="chip">Flask</span><span class="chip">Requests</span></div>
@@ -588,6 +957,7 @@
     </section>
 
     <div class="sec-head">
+      <svg class="sec-blossom" viewBox="0 0 20 20" aria-hidden="true"><g fill="var(--pink)"><ellipse cx="10" cy="4.8" rx="2.6" ry="4.1" transform="rotate(0 10 10)"/><ellipse cx="10" cy="4.8" rx="2.6" ry="4.1" transform="rotate(72 10 10)"/><ellipse cx="10" cy="4.8" rx="2.6" ry="4.1" transform="rotate(144 10 10)"/><ellipse cx="10" cy="4.8" rx="2.6" ry="4.1" transform="rotate(216 10 10)"/><ellipse cx="10" cy="4.8" rx="2.6" ry="4.1" transform="rotate(288 10 10)"/><circle cx="10" cy="10" r="1.4" fill="var(--sky)"/></g></svg>
       <h2>SkewSentry skewness threshold check</h2>
     </div>
     <section class="sandbox reveal">
@@ -599,6 +969,7 @@
     </section>
 
     <div class="sec-head">
+      <svg class="sec-blossom" viewBox="0 0 20 20" aria-hidden="true"><g fill="var(--sky)"><ellipse cx="10" cy="4.8" rx="2.6" ry="4.1" transform="rotate(0 10 10)"/><ellipse cx="10" cy="4.8" rx="2.6" ry="4.1" transform="rotate(72 10 10)"/><ellipse cx="10" cy="4.8" rx="2.6" ry="4.1" transform="rotate(144 10 10)"/><ellipse cx="10" cy="4.8" rx="2.6" ry="4.1" transform="rotate(216 10 10)"/><ellipse cx="10" cy="4.8" rx="2.6" ry="4.1" transform="rotate(288 10 10)"/><circle cx="10" cy="10" r="1.4" fill="var(--pink)"/></g></svg>
       <h2>Technical skills</h2>
     </div>
     <section class="skills-grid">
@@ -621,6 +992,7 @@
     </section>
 
     <div class="sec-head">
+      <svg class="sec-blossom" viewBox="0 0 20 20" aria-hidden="true"><g fill="var(--pink)"><ellipse cx="10" cy="4.8" rx="2.6" ry="4.1" transform="rotate(0 10 10)"/><ellipse cx="10" cy="4.8" rx="2.6" ry="4.1" transform="rotate(72 10 10)"/><ellipse cx="10" cy="4.8" rx="2.6" ry="4.1" transform="rotate(144 10 10)"/><ellipse cx="10" cy="4.8" rx="2.6" ry="4.1" transform="rotate(216 10 10)"/><ellipse cx="10" cy="4.8" rx="2.6" ry="4.1" transform="rotate(288 10 10)"/><circle cx="10" cy="10" r="1.4" fill="var(--sky)"/></g></svg>
       <h2>Achievements &amp; Certifications</h2>
     </div>
     <section class="cred-grid">
@@ -645,13 +1017,43 @@
     </section>
 
     <footer class="mono">
-      <span>"Detect anomalies in the noise, verify trust in the chain."</span>
+      <span class="footer-quote">
+        <svg class="footer-blossom" viewBox="0 0 20 20" aria-hidden="true"><g fill="var(--pink)"><ellipse cx="10" cy="4.8" rx="2.6" ry="4.1" transform="rotate(0 10 10)"/><ellipse cx="10" cy="4.8" rx="2.6" ry="4.1" transform="rotate(72 10 10)"/><ellipse cx="10" cy="4.8" rx="2.6" ry="4.1" transform="rotate(144 10 10)"/><ellipse cx="10" cy="4.8" rx="2.6" ry="4.1" transform="rotate(216 10 10)"/><ellipse cx="10" cy="4.8" rx="2.6" ry="4.1" transform="rotate(288 10 10)"/><circle cx="10" cy="10" r="1.4" fill="var(--sky)"/></g></svg>
+        <span>"Detect anomalies in the noise, verify trust in the chain."</span>
+      </span>
       <span>
         UI effects: <a href="https://github.com/finktheartist/sakuga-vfx">sakuga-vfx</a> by Justin Finkelman (MIT License) ·
         <a href="https://github.com/sajid-sec/sajid-sec">Source</a>
       </span>
     </footer>
   </main>
+
+  <!-- Interactive Cybersecurity Terminal Easter Egg (safe static allowlisted commands only) -->
+  <div id="sakura-terminal" class="term-backdrop" role="dialog" aria-modal="true" aria-labelledby="term-dialog-title" hidden>
+    <div class="term-panel">
+      <div class="term-bar mono">
+        <span class="term-title">
+          <span class="term-dots" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span id="term-dialog-title">sajid-sec@sakura — quick inspection shell</span>
+        </span>
+        <button id="term-close" class="term-close mono" type="button" aria-label="Close terminal">×</button>
+      </div>
+      <div id="term-log" class="term-log mono" aria-live="polite"></div>
+      <div class="term-hints mono" aria-label="Quick commands">
+        <button class="term-chip" type="button" data-cmd="help">help</button>
+        <button class="term-chip" type="button" data-cmd="whoami">whoami</button>
+        <button class="term-chip" type="button" data-cmd="projects">projects</button>
+        <button class="term-chip" type="button" data-cmd="skills">skills</button>
+        <button class="term-chip" type="button" data-cmd="contact">contact</button>
+        <button class="term-chip" type="button" data-cmd="date">date</button>
+        <button class="term-chip" type="button" data-cmd="clear">clear</button>
+      </div>
+      <form id="term-form" class="term-form mono">
+        <label for="term-input" class="term-prompt">sajid@sec:~$</label>
+        <input id="term-input" class="term-input mono" type="text" autocomplete="off" spellcheck="false" placeholder="Type help..." aria-label="Terminal command input"/>
+      </form>
+    </div>
+  </div>
 
   <script src="./vendor/sakuga-vfx/button.js"></script>
   <script src="./vendor/sakuga-vfx/slider.js"></script>
@@ -699,9 +1101,16 @@
       if (heroEngine) heroEngine.setTheme(mode);
       syncSakugaPalette(mode);
     }
-    applyTheme(matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark', false);
+    let savedTheme = null;
+    try { savedTheme = localStorage.getItem('sakura-theme'); } catch (_) {}
+    const initialMode = (savedTheme === 'light' || savedTheme === 'dark')
+      ? savedTheme
+      : (matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+    applyTheme(initialMode, false);
     themeBtn.addEventListener('click', () => {
-      applyTheme(rootEl.dataset.theme === 'light' ? 'dark' : 'light', true);
+      const nextMode = rootEl.dataset.theme === 'light' ? 'dark' : 'light';
+      applyTheme(nextMode, true);
+      try { localStorage.setItem('sakura-theme', nextMode); } catch (_) {}
     });
 
     const impactCooldowns = new WeakMap();
@@ -775,7 +1184,7 @@
     slider.addEventListener('input', updateReadout);
     slider.addEventListener('change', updateReadout);
 
-    const revealTargets = document.querySelectorAll('.reveal');
+    const revealTargets = document.querySelectorAll('.reveal, .sec-head');
     if (!reduce.matches && 'IntersectionObserver' in window) {
       rootEl.classList.add('js-anim');
       const io = new IntersectionObserver((entries) => {
@@ -819,22 +1228,20 @@
       window.__sakuraEngines = { ambient: ambientEngine, hero: heroEngine };
     }
 
-    // Delicate corner petal puff only when pointer genuinely moves onto desktop project cards
+    // Delicate corner petal puff only when pointer enters desktop project cards (ignore #anchor scroll jumps)
     if (!reduce.matches) {
       const cardCooldowns = new WeakMap();
-      let lastPointerMoveTs = 0;
-      let lastMoveScrollY = window.scrollY;
-      addEventListener('pointermove', (e) => {
-        if (e.pointerType !== 'touch') {
-          lastPointerMoveTs = performance.now();
-          lastMoveScrollY = window.scrollY;
-        }
+      let suppressHoverUntil = 0;
+      addEventListener('scroll', () => { suppressHoverUntil = performance.now() + 120; }, { passive: true });
+      document.addEventListener('click', (e) => {
+        const a = e.target instanceof Element ? e.target.closest('a[href^="#"]') : null;
+        if (a) suppressHoverUntil = performance.now() + 160;
       }, { passive: true });
       document.querySelectorAll('.p-card').forEach((card) => {
         card.addEventListener('mouseenter', () => {
           if (!ambientEngine || reduce.matches) return;
           const now = performance.now();
-          if (now - lastPointerMoveTs > 150 || Math.abs(window.scrollY - lastMoveScrollY) > 4) return;
+          if (now < suppressHoverUntil) return;
           const last = cardCooldowns.get(card) || 0;
           if (now - last < 650) return;
           cardCooldowns.set(card, now);
@@ -858,6 +1265,172 @@
         }, { passive: true });
       }
     }
+
+    // Miniature Sakura Cybersecurity Terminal Easter Egg (safe static command allowlist)
+    (() => {
+      const termBtn = document.getElementById('term-btn');
+      const termDialog = document.getElementById('sakura-terminal');
+      const termClose = document.getElementById('term-close');
+      const termLog = document.getElementById('term-log');
+      const termForm = document.getElementById('term-form');
+      const termInput = document.getElementById('term-input');
+      if (!termBtn || !termDialog || !termClose || !termLog || !termForm || !termInput) return;
+
+      const history = [];
+      let histIdx = -1;
+
+      function appendTextLine(text, cls) {
+        const div = document.createElement('div');
+        div.className = 'term-entry' + (cls ? ' ' + cls : '');
+        div.textContent = text;
+        termLog.appendChild(div);
+      }
+
+      function appendLinkRow(label, url, desc) {
+        const div = document.createElement('div');
+        div.className = 'term-entry';
+        const a = document.createElement('a');
+        a.href = url;
+        if (!url.startsWith('mailto:')) {
+          a.target = '_blank';
+          a.rel = 'noopener noreferrer';
+        }
+        a.textContent = label;
+        div.appendChild(a);
+        if (desc) {
+          div.appendChild(document.createTextNode(' — ' + desc));
+        }
+        termLog.appendChild(div);
+      }
+
+      const COMMANDS = {
+        help() {
+          appendTextLine('Available commands:', 'term-res-title');
+          appendTextLine('  help      List supported commands');
+          appendTextLine('  whoami    Profile summary and role focus');
+          appendTextLine('  projects  List cybersecurity repositories');
+          appendTextLine('  skills    List verified security tools and languages');
+          appendTextLine('  contact   Verified LinkedIn, Email, GitHub, and credential links');
+          appendTextLine('  date      Display current local date and time');
+          appendTextLine('  clear     Clear terminal output');
+        },
+        whoami() {
+          appendTextLine('Sajid Ali Ansari (sajid-sec) — Kolkata, India', 'term-res-title');
+          appendTextLine('B.Tech-M.Tech CSE-CyberSecurity student (2025-2030) at UPSIFS Lucknow (NFSU Gandhinagar).');
+          appendTextLine('Building Python utilities for log anomaly detection and supply chain auditing; targeting SOC analyst and detection engineering roles.');
+        },
+        projects() {
+          appendTextLine('Verified repositories:', 'term-res-title');
+          appendLinkRow('Skewsentry', 'https://github.com/sajid-sec/Skewsentry', "Pearson's skewness anomaly detection on SSH & Apache/Nginx logs (68 automated tests)");
+          appendLinkRow('ChainSentry', 'https://github.com/sajid-sec/ChainSentry', 'Checks requirements.txt against OSV.dev CVEs, Levenshtein typosquatting, and PyPI staleness');
+          appendLinkRow('log-analyzer', 'https://github.com/sajid-sec/log-analyzer', 'Flags 4+ failed HTTP logins in 5m, post-attack 200/302 compromises, and exports JSON');
+          appendLinkRow('brute-force-simulator', 'https://github.com/sajid-sec/brute-force-simulator', 'Local-only educational Flask login lab + Requests script for test log generation');
+        },
+        skills() {
+          appendTextLine('Technical skills:', 'term-res-title');
+          appendTextLine('  Detection & SIEM: Splunk · Google Chronicle · Wazuh (Exploratory) · Wireshark · tcpdump');
+          appendTextLine('  Offensive & Analysis: Nmap · Burp Suite · Metasploit · John the Ripper · Hashcat · CyberChef · ExifTool · fcrackzip');
+          appendTextLine('  Scripting: Python (scipy, matplotlib, rich, pytest, Requests, python-Levenshtein, Flask, Regex, JSON) · C · C++ · Bash · SQL');
+          appendTextLine('  Frameworks & Env: NIST CSF · OWASP Top 10 · Defense in Depth · Linux (Ubuntu, Kali) · Git · GitHub');
+        },
+        contact() {
+          appendTextLine('Contact & profiles:', 'term-res-title');
+          appendLinkRow('GitHub', 'https://github.com/sajid-sec', 'github.com/sajid-sec');
+          appendLinkRow('LinkedIn', 'https://www.linkedin.com/in/sajid-ali-ansari-466644288', 'linkedin.com/in/sajid-ali-ansari-466644288');
+          appendLinkRow('Email', 'mailto:sajidali20071901@gmail.com', 'sajidali20071901@gmail.com');
+          appendLinkRow('TryHackMe (Top 2%)', 'https://tryhackme.com/p/Tzaphkiel', 'tryhackme.com/p/Tzaphkiel');
+          appendLinkRow('Google Cyber Cert', 'https://coursera.org/share/e3b2de36af10d1595fd6193c1cb717db', 'Coursera verification (Feb 2026)');
+        },
+        date() {
+          appendTextLine(new Date().toString(), 'term-res-title');
+        },
+        clear() {
+          termLog.textContent = '';
+        },
+      };
+
+      function seedBanner() {
+        if (termLog.childElementCount > 0) return;
+        appendTextLine("Sakura inspection shell initialized. Type 'help' or tap a command below.", 'term-res-title');
+      }
+
+      function runCommand(raw) {
+        const cleaned = String(raw || '').trim();
+        if (!cleaned) return;
+        const cmd = cleaned.toLowerCase();
+        history.push(cleaned);
+        histIdx = history.length;
+
+        if (cmd === 'clear') {
+          COMMANDS.clear();
+          return;
+        }
+        appendTextLine('sajid@sec:~$ ' + cleaned, 'term-cmd');
+        const handler = Object.prototype.hasOwnProperty.call(COMMANDS, cmd) ? COMMANDS[cmd] : null;
+        if (handler) {
+          handler();
+        } else {
+          appendTextLine("Unknown command: '" + cleaned.slice(0, 32) + "'. Type 'help' for supported commands.");
+        }
+        termLog.scrollTop = termLog.scrollHeight;
+      }
+
+      function openTerminal() {
+        seedBanner();
+        termDialog.hidden = false;
+        void termDialog.offsetWidth;
+        termDialog.classList.add('open');
+        termBtn.setAttribute('aria-expanded', 'true');
+        termInput.focus();
+      }
+
+      function closeTerminal() {
+        termDialog.classList.remove('open');
+        termDialog.hidden = true;
+        termBtn.setAttribute('aria-expanded', 'false');
+        termBtn.focus();
+      }
+
+      termBtn.addEventListener('click', () => {
+        if (termDialog.hidden) openTerminal();
+        else closeTerminal();
+      });
+      termClose.addEventListener('click', closeTerminal);
+      termDialog.addEventListener('click', (e) => {
+        if (e.target === termDialog) closeTerminal();
+      });
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && !termDialog.hidden) {
+          e.preventDefault();
+          closeTerminal();
+        }
+      });
+
+      termForm.addEventListener('submit', (e) => {
+        e.preventDefault();
+        runCommand(termInput.value);
+        termInput.value = '';
+      });
+
+      termInput.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowUp' && history.length > 0) {
+          e.preventDefault();
+          histIdx = Math.max(0, histIdx - 1);
+          termInput.value = history[histIdx] || '';
+        } else if (e.key === 'ArrowDown' && history.length > 0) {
+          e.preventDefault();
+          histIdx = Math.min(history.length, histIdx + 1);
+          termInput.value = histIdx < history.length ? history[histIdx] : '';
+        }
+      });
+
+      termDialog.querySelectorAll('.term-chip[data-cmd]').forEach((chip) => {
+        chip.addEventListener('click', () => {
+          runCommand(chip.getAttribute('data-cmd'));
+          termInput.focus();
+        });
+      });
+    })();
   </script>
 </body>
 </html>

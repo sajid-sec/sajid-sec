@@ -24,6 +24,20 @@
   <text x="22" y="89" fill="#f7eef4" font-size="12" class="sans">Checks requirements.txt for OSV.dev CVEs, Levenshtein</text>
   <text x="22" y="108" fill="#b9aec8" font-size="12" class="sans">typosquatting, and PyPI staleness with HIGH/MED/LOW scores.</text>
 
+
+  <!-- ChainSentry dependency scan visual -->
+  <g aria-hidden="true">
+    <rect x="292" y="38" width="106" height="30" rx="6" fill="#2a223b" stroke="#3c3152" stroke-width="0.9"/>
+    <path d="M 314 53 L 344 46 M 314 53 L 344 60 M 346 46 L 376 53 M 346 60 L 376 53" stroke="#3c3152" stroke-width="1.2"/>
+    <circle cx="314" cy="53" r="4.2" fill="#7ee8fa"/>
+    <circle cx="345" cy="46" r="3.6" fill="#ff9ebb"/>
+    <circle cx="345" cy="60" r="3.6" fill="#7ee8fa"/>
+    <circle cx="376" cy="53" r="4.5" fill="none" stroke="#7ee8fa" stroke-width="1.5"/>
+    <circle cx="376" cy="53" r="2.2" fill="#ff9ebb">
+      <animate class="anim-fx" attributeName="opacity" values="0.4;1;0.4" dur="3.6s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
   <g>
     <rect x="22" y="132" width="65" height="22" rx="6" fill="#2a223b" stroke="#3c3152"/><text x="54.4" y="147" text-anchor="middle" fill="#f7eef4" font-size="11" class="mono">Python</text>
 <rect x="94.8" y="132" width="73" height="22" rx="6" fill="#2a223b" stroke="#3c3152"/><text x="131.1" y="147" text-anchor="middle" fill="#f7eef4" font-size="11" class="mono">OSV.dev</text>

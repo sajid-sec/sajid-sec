@@ -250,17 +250,21 @@
       this.width = Math.max(1, Math.round(rect.width || global.innerWidth));
       this.height = Math.max(1, Math.round(rect.height || global.innerHeight));
       this.dpr = Math.min(global.devicePixelRatio || 1, 2);
+      // Scale active petal density down cleanly on narrow mobile screens for smooth performance
+      const densityScale = global.innerWidth < 640 ? 0.6 : 1;
+      this.activeAmbientLimit = Math.max(6, Math.round(this.opts.count * densityScale));
 
       this.canvas.width = Math.round(this.width * this.dpr);
       this.canvas.height = Math.round(this.height * this.dpr);
       this.ctx.setTransform(this.dpr, 0, 0, this.dpr, 0, 0);
     }
 
-    _pickLayer(index, total) {
-      const t = index / Math.max(1, total);
-      if (t < LAYER_PRESETS.bg.ratio) return 'bg';
-      if (t < LAYER_PRESETS.bg.ratio + LAYER_PRESETS.mid.ratio) return 'mid';
-      return 'fg';
+    _pickLayer(index) {
+      // Interleave depth tiers so partial mobile slices retain balanced bg/mid/fg depth
+      const slot = index % 20;
+      if (slot === 2 || slot === 9 || slot === 16) return 'fg';
+      if (slot % 2 === 0) return 'bg';
+      return 'mid';
     }
 
     _spawnAmbientPetal(p, initialScatter) {
@@ -296,7 +300,7 @@
       const total = this.opts.count;
       this.ambientPool = [];
       for (let i = 0; i < total; i++) {
-        const layer = this._pickLayer(i, total);
+        const layer = this._pickLayer(i);
         this.ambientPool.push(this._spawnAmbientPetal({ layer }, true));
       }
 
@@ -449,8 +453,10 @@
       const paletteSprites = this.sprites[this.theme];
       const depthWindFactor = { bg: 0.45, mid: 0.85, fg: 1.25 };
       const centerClr = this.opts.centerClearance;
+      const dpr = this.dpr;
+      const limit = Math.min(this.ambientPool.length, this.activeAmbientLimit || this.ambientPool.length);
 
-      for (let i = 0; i < this.ambientPool.length; i++) {
+      for (let i = 0; i < limit; i++) {
         const p = this.ambientPool[i];
         p.swayPhase += p.swayFreq * dt;
         p.flutterPhase += p.flutterFreq * dt;
@@ -492,18 +498,23 @@
         const spriteSet = paletteSprites[p.colorIdx] || paletteSprites[0];
         const img = p.soft ? spriteSet.soft : spriteSet.sharp;
         const scale = p.size / 14;
-        const scaleY = 0.42 + 0.58 * Math.abs(tilt);
+        const scaleY = scale * (0.42 + 0.58 * Math.abs(tilt));
+        const cos = Math.cos(p.rot);
+        const sin = Math.sin(p.rot);
 
-        this.ctx.save();
         this.ctx.globalAlpha = alpha;
-        this.ctx.translate(p.x, p.y);
-        this.ctx.rotate(p.rot);
-        this.ctx.scale(scale, scale * scaleY);
+        this.ctx.setTransform(
+          dpr * cos * scale,
+          dpr * sin * scale,
+          dpr * -sin * scaleY,
+          dpr * cos * scaleY,
+          dpr * p.x,
+          dpr * p.y
+        );
         this.ctx.drawImage(img, -24, -24, 48, 48);
-        this.ctx.restore();
       }
 
-      // Draw optional pooled burst petals (e.g. subtle card hover corners)
+      // Draw optional pooled burst petals (e.g. subtle card hover corners & link impacts)
       for (let i = 0; i < this.burstPool.length; i++) {
         const b = this.burstPool[i];
         if (!b.active) continue;
@@ -525,16 +536,24 @@
 
         const spriteSet = paletteSprites[b.colorIdx] || paletteSprites[0];
         const scale = b.size / 14;
-        const scaleY = 0.45 + 0.55 * Math.abs(Math.cos(b.flutterPhase));
+        const scaleY = scale * (0.45 + 0.55 * Math.abs(Math.cos(b.flutterPhase)));
+        const cos = Math.cos(b.rot);
+        const sin = Math.sin(b.rot);
 
-        this.ctx.save();
         this.ctx.globalAlpha = alpha;
-        this.ctx.translate(b.x, b.y);
-        this.ctx.rotate(b.rot);
-        this.ctx.scale(scale, scale * scaleY);
+        this.ctx.setTransform(
+          dpr * cos * scale,
+          dpr * sin * scale,
+          dpr * -sin * scaleY,
+          dpr * cos * scaleY,
+          dpr * b.x,
+          dpr * b.y
+        );
         this.ctx.drawImage(spriteSet.sharp, -24, -24, 48, 48);
-        this.ctx.restore();
       }
+
+      this.ctx.globalAlpha = 1;
+      this.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
       this.rafId = requestAnimationFrame((nextTs) => this._tick(nextTs));
     }
@@ -544,6 +563,7 @@
         running: this.running,
         frameCount: this.frameCount,
         ambientCount: this.ambientPool.length,
+        activeAmbientCount: Math.min(this.ambientPool.length, this.activeAmbientLimit || this.ambientPool.length),
         activeBurst: this.burstPool.filter((b) => b.active).length,
         theme: this.theme,
         dpr: this.dpr,

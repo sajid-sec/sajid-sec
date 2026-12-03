@@ -24,6 +24,19 @@
   <text x="22" y="89" fill="#f7eef4" font-size="12" class="sans">Local-only educational Flask login page and Python</text>
   <text x="22" y="108" fill="#b9aec8" font-size="12" class="sans">requests script to study attacks and generate test logs.</text>
 
+
+  <!-- brute-force-simulator lab visual -->
+  <g aria-hidden="true">
+    <rect x="292" y="38" width="106" height="30" rx="6" fill="#2a223b" stroke="#3c3152" stroke-width="0.9"/>
+    <rect x="300" y="47" width="24" height="12" rx="3" fill="none" stroke="#ff9ebb" stroke-width="1.2"/>
+    <line x1="326" y1="53" x2="342" y2="53" stroke="#3c3152" stroke-width="1.2" stroke-dasharray="2 2"/>
+    <path d="M 353 43 L 363 46.5 V 53 C 363 58 358.8 61.2 353 63 C 347.2 61.2 343 58 343 53 V 46.5 Z" fill="none" stroke="#7ee8fa" stroke-width="1.3"/>
+    <line x1="365" y1="53" x2="376" y2="53" stroke="#3c3152" stroke-width="1.2"/>
+    <rect x="378" y="47" width="14" height="12" rx="3" fill="#ff9ebb" opacity="0.75">
+      <animate class="anim-fx" attributeName="opacity" values="0.5;0.9;0.5" dur="4.4s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+
   <g>
     <rect x="22" y="132" width="65" height="22" rx="6" fill="#2a223b" stroke="#3c3152"/><text x="54.4" y="147" text-anchor="middle" fill="#f7eef4" font-size="11" class="mono">Python</text>
 <rect x="94.8" y="132" width="57" height="22" rx="6" fill="#2a223b" stroke="#3c3152"/><text x="123.3" y="147" text-anchor="middle" fill="#f7eef4" font-size="11" class="mono">Flask</text>

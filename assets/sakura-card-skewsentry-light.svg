@@ -24,6 +24,18 @@
   <text x="22" y="89" fill="#2c1e30" font-size="12" class="sans">Computes Pearson's skewness on sliding log windows</text>
   <text x="22" y="108" fill="#6c5973" font-size="12" class="sans">to catch brute-force spikes &amp; slow exfiltration (68 tests).</text>
 
+
+  <!-- SkewSentry statistical curve visual -->
+  <g aria-hidden="true">
+    <rect x="292" y="38" width="106" height="30" rx="6" fill="#fef0f5" stroke="#f0d4e1" stroke-width="0.9"/>
+    <line x1="298" y1="62" x2="392" y2="62" stroke="#f0d4e1" stroke-width="1"/>
+    <path d="M 300 62 C 314 61, 322 48, 332 48 C 342 48, 348 61, 362 62" fill="none" stroke="#0ea5e9" stroke-width="1.3" opacity="0.72"/>
+    <path d="M 300 62 C 335 61, 355 59, 368 49 C 375 43, 382 43, 390 62" fill="none" stroke="#e05780" stroke-width="1.7"/>
+    <circle cx="378" cy="45" r="2.6" fill="#e05780">
+      <animate class="anim-fx" attributeName="r" values="2.2;3.5;2.2" dur="4.2s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
   <g>
     <rect x="22" y="132" width="65" height="22" rx="6" fill="#fef0f5" stroke="#f0d4e1"/><text x="54.4" y="147" text-anchor="middle" fill="#2c1e30" font-size="11" class="mono">Python</text>
 <rect x="94.8" y="132" width="57" height="22" rx="6" fill="#fef0f5" stroke="#f0d4e1"/><text x="123.3" y="147" text-anchor="middle" fill="#2c1e30" font-size="11" class="mono">SciPy</text>

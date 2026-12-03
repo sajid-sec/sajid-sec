@@ -24,6 +24,19 @@
   <text x="22" y="89" fill="#f7eef4" font-size="12" class="sans">Flags 4+ failed HTTP logins in 5m, spots post-attack</text>
   <text x="22" y="108" fill="#b9aec8" font-size="12" class="sans">200/302 compromises, and exports JSON threat reports.</text>
 
+
+  <!-- log-analyzer SOC event waterfall visual -->
+  <g aria-hidden="true">
+    <rect x="292" y="38" width="106" height="30" rx="6" fill="#2a223b" stroke="#3c3152" stroke-width="0.9"/>
+    <rect x="300" y="43" width="44" height="3.2" rx="1.6" fill="#3c3152"/>
+    <rect x="300" y="49" width="58" height="3.2" rx="1.6" fill="#ff9ebb" opacity="0.72"/>
+    <rect x="300" y="55" width="52" height="3.2" rx="1.6" fill="#ff9ebb" opacity="0.72"/>
+    <rect x="300" y="61" width="76" height="3.4" rx="1.7" fill="#7ee8fa">
+      <animate class="anim-fx" attributeName="opacity" values="0.65;1;0.65" dur="3.8s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="386" cy="62.5" r="2.5" fill="#7ee8fa"/>
+  </g>
+
   <g>
     <rect x="22" y="132" width="65" height="22" rx="6" fill="#2a223b" stroke="#3c3152"/><text x="54.4" y="147" text-anchor="middle" fill="#f7eef4" font-size="11" class="mono">Python</text>
 <rect x="94.8" y="132" width="57" height="22" rx="6" fill="#2a223b" stroke="#3c3152"/><text x="123.3" y="147" text-anchor="middle" fill="#f7eef4" font-size="11" class="mono">Regex</text>
