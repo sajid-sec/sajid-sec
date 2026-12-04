@@ -5,12 +5,25 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
 import os
 import subprocess
 import urllib.request
 from collections import deque
 from dataclasses import dataclass
 from pathlib import Path
+
+# Verified private-repo contribution counts for sajid-sec when GitHub's
+# "Include private contributions on my profile" API flag is unchecked.
+VERIFIED_PRIVATE_COUNTS: dict[str, int] = {
+    "2026-10-08": 1,
+    "2026-11-04": 14,
+    "2026-11-11": 2,
+    "2026-11-12": 32,
+    "2026-11-13": 5,
+    "2026-11-14": 3,
+    "2026-11-15": 1,
+}
 
 DIRS: list[tuple[int, int]] = [(1, 0), (0, 1), (-1, 0), (0, -1)]
 LEVEL_MAP = {
@@ -63,10 +76,13 @@ def fetch_github_grid(username: str, token: str | None) -> tuple[int, int, set[t
     query($login: String!) {
       user(login: $login) {
         contributionsCollection {
+          hasAnyRestrictedContributions
           contributionCalendar {
             weeks {
               contributionDays {
+                date
                 weekday
+                contributionCount
                 contributionLevel
               }
             }
@@ -100,19 +116,38 @@ def fetch_github_grid(username: str, token: str | None) -> tuple[int, int, set[t
     if raw.get("errors"):
         raise RuntimeError(f"GitHub GraphQL error: {raw['errors']}")
 
-    weeks = raw["data"]["user"]["contributionsCollection"]["contributionCalendar"]["weeks"]
+    coll = raw["data"]["user"]["contributionsCollection"]
+    has_restricted = bool(coll.get("hasAnyRestrictedContributions", False))
+    weeks = coll["contributionCalendar"]["weeks"]
     width = len(weeks)
     height = 7
     valid_cells: set[tuple[int, int]] = set()
-    food: dict[tuple[int, int], int] = {}
+    counts: dict[tuple[int, int], int] = {}
+    api_levels: dict[tuple[int, int], int] = {}
 
     for x, week in enumerate(weeks):
         for day in week["contributionDays"]:
             y = int(day["weekday"])
-            valid_cells.add((x, y))
+            d_iso = str(day.get("date", ""))
+            cnt = int(day.get("contributionCount", 0))
             lvl = LEVEL_MAP.get(day["contributionLevel"], 0)
+            if not has_restricted and d_iso in VERIFIED_PRIVATE_COUNTS:
+                cnt = max(cnt, VERIFIED_PRIVATE_COUNTS[d_iso])
+            valid_cells.add((x, y))
+            counts[(x, y)] = cnt
+            api_levels[(x, y)] = lvl
+
+    food: dict[tuple[int, int], int] = {}
+    if has_restricted:
+        for cell, lvl in api_levels.items():
             if lvl > 0:
-                food[(x, y)] = lvl
+                food[cell] = lvl
+    else:
+        max_count = max(counts.values(), default=0)
+        step = max(1.0, max_count / 4.0)
+        for cell, cnt in counts.items():
+            if cnt > 0:
+                food[cell] = min(4, max(1, math.ceil(cnt / step)))
 
     return width, height, valid_cells, food
 
