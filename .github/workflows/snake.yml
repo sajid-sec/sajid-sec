@@ -19,14 +19,10 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Generate contribution snake SVGs
-        uses: Platane/snk@v3.5.0
-        with:
-          github_user_name: sajid-sec
-          github_token: ${{ secrets.METRICS_TOKEN || github.token }}
-          outputs: |
-            assets/sakura-snake-dark.svg?palette=github-dark&color_snake=#ff9ebb&color_dots=#221c30,#2f2644,#6e466f,#ff9ebb,#7ee8fa
-            assets/sakura-snake-light.svg?palette=github-light&color_snake=#e05780&color_dots=#ffffff,#fce7f3,#fbcfe8,#e05780,#0ea5e9
+      - name: Generate Nokia Snake II contribution SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN || github.token }}
+        run: python3 .github/scripts/nokia_snake.py --user sajid-sec --out-dir assets
 
       - name: Reveal snake block in README when SVGs exist
         run: |
@@ -40,9 +36,6 @@ jobs:
           p.write_text(text, encoding="utf-8")
           '
           fi
-
-      - name: Style snake SVGs cleanly for Soft Pastel Sakura
-        run: python3 .github/scripts/style_snake.py assets
 
       - name: Commit and push snake SVGs
         run: |
