@@ -26,6 +26,7 @@ THEMES = {
         "bg": "#16121e",
         "border": "#3c3152",
         "cs": "#ff9ebb",
+        "ko": "#ff3b6b",
         "ce": "#221c30",
         "eye": "#16121e",
         "c1": "#2f2644",
@@ -37,6 +38,7 @@ THEMES = {
         "bg": "#fff7fa",
         "border": "#f0d4e1",
         "cs": "#e05780",
+        "ko": "#d90429",
         "ce": "#ffffff",
         "eye": "#fff7fa",
         "c1": "#fce7f3",
@@ -52,6 +54,7 @@ class TickState:
     snake: list[tuple[int, int]]
     head_dir: tuple[int, int]
     eaten: tuple[int, int] | None
+    collision: bool = False
 
 
 def fetch_github_grid(username: str, token: str | None) -> tuple[int, int, set[tuple[int, int]], dict[tuple[int, int], int]]:
@@ -226,14 +229,56 @@ def _can_reach_tail(
     return False
 
 
+def _find_self_bite_sequence(
+    snake: list[tuple[int, int]],
+    head_dir: tuple[int, int],
+    valid_cells: set[tuple[int, int]],
+    width: int,
+    height: int,
+) -> list[tuple[int, int]]:
+    """Find a deliberate turn-and-approach sequence (>=3 approach moves) ending in an unmistakable self-bite."""
+    for allow_wrap in (False, True):
+        q: deque[tuple[tuple[tuple[int, int], ...], tuple[int, int], list[tuple[int, int]]]] = deque(
+            [(tuple(snake), head_dir, [])]
+        )
+        seen = {(tuple(snake)[0], head_dir, 0)}
+        while q:
+            body, cur_dir, path = q.popleft()
+            cx, cy = body[0]
+            for d in DIRS:
+                if d[0] == -cur_dir[0] and d[1] == -cur_dir[1]:
+                    continue
+                nx = (cx + d[0]) % width
+                ny = (cy + d[1]) % height
+                if not allow_wrap and (abs(nx - cx) > 1 or abs(ny - cy) > 1):
+                    continue
+                nxt = (nx, ny)
+                if nxt not in valid_cells:
+                    continue
+                # Non-eating move: tail vacates (body[:-1] is the occupied obstacle set).
+                occupied = body[:-1]
+                if nxt in occupied:
+                    hit_idx = occupied.index(nxt)
+                    # Require visible turn/approach (>=3 prior steps) and strike interior segment (>=4).
+                    if len(path) >= 3 and hit_idx >= 4:
+                        return path + [nxt]
+                    continue
+                if len(path) < 10:
+                    next_body = (nxt,) + body[:-1]
+                    key = (nxt, d, len(path) + 1)
+                    if key not in seen:
+                        seen.add(key)
+                        q.append((next_body, d, path + [nxt]))
+    raise RuntimeError("Could not script intentional final self-bite sequence")
+
+
 def simulate_nokia_snake(
     width: int,
     height: int,
     valid_cells: set[tuple[int, int]],
     food: dict[tuple[int, int], int],
-    cruise_ticks: int = 10,
 ) -> list[TickState]:
-    """Run deterministic Nokia Snake II simulation consuming all contribution cells."""
+    """Run deterministic Nokia Snake II simulation consuming all contribution cells, ending in self-bite."""
     snake = _pick_initial_snake(valid_cells, food, width, height)
     init_dir = step_dir(snake[1], snake[0], width, height)
     history: list[TickState] = [TickState(snake=list(snake), head_dir=init_dir, eaten=None)]
@@ -270,24 +315,13 @@ def simulate_nokia_snake(
                 rem.remove(pos)
             history.append(TickState(snake=list(snake), head_dir=cur_dir, eaten=eaten_now))
 
-    # Post-consumption victory cruise without collisions.
-    for _ in range(cruise_ticks):
-        hx, hy = snake[0]
-        cur_dir = history[-1].head_dir
-        moved = False
-        for d in [cur_dir] + DIRS:
-            if d[0] == -cur_dir[0] and d[1] == -cur_dir[1]:
-                continue
-            nx = (hx + d[0]) % width
-            ny = (hy + d[1]) % height
-            nxt = (nx, ny)
-            if nxt in valid_cells and nxt not in set(snake[:-1]):
-                snake = [nxt] + snake[:-1]
-                history.append(TickState(snake=list(snake), head_dir=d, eaten=None))
-                moved = True
-                break
-        if not moved:
-            break
+    # Deliberate final game-over self-bite sequence after all contribution cells are consumed.
+    bite_path = _find_self_bite_sequence(snake, history[-1].head_dir, valid_cells, width, height)
+    for idx_b, pos in enumerate(bite_path):
+        cur_dir = step_dir(snake[0], pos, width, height)
+        is_bite = idx_b == len(bite_path) - 1
+        snake = [pos] + snake[:-1]
+        history.append(TickState(snake=list(snake), head_dir=cur_dir, eaten=None, collision=is_bite))
 
     validate_history(history, food, valid_cells, width, height)
     return history
@@ -300,17 +334,27 @@ def validate_history(
     width: int,
     height: int,
 ) -> None:
-    """Strictly verify Nokia Snake II invariants at every tick."""
-    if not history:
-        raise AssertionError("Empty simulation history")
+    """Strictly verify Nokia Snake II invariants (zero collisions before final scripted self-bite)."""
+    if len(history) < 2:
+        raise AssertionError("Simulation history too short")
 
     remaining = set(food.keys())
     consumed: set[tuple[int, int]] = set()
+    last_idx = len(history) - 1
 
     for idx, state in enumerate(history):
         body = state.snake
-        if len(body) != len(set(body)):
-            raise AssertionError(f"Duplicate occupied cell (self-collision) at tick {idx}: {body}")
+        if idx < last_idx:
+            if state.collision:
+                raise AssertionError(f"Unexpected early collision flag at tick {idx}")
+            if len(body) != len(set(body)):
+                raise AssertionError(f"Duplicate occupied cell (self-collision) at tick {idx}: {body}")
+        else:
+            if not state.collision or remaining:
+                raise AssertionError("Final tick must be an intentional collision after all food is eaten")
+            if body[0] not in set(body[2:]):
+                raise AssertionError(f"Final tick head {body[0]} did not strike non-neck body: {body}")
+
         for cell in body:
             if cell not in valid_cells:
                 raise AssertionError(f"Out-of-bounds cell {cell} at tick {idx}")
@@ -411,15 +455,17 @@ def render_svg(
     theme = THEMES[variant]
     cell = 16
     move_ticks = len(history) - 1
-    # Timeline layout: [0..run_end_pct] gameplay, [run_end..hold_pct] victory hold,
-    # [hold..fade_out_pct] fade-out & reset, [fade_in..100%] fade-in short initial snake.
-    total_units = move_ticks + 16
+    # Timeline layout: [0..run_end_pct] gameplay + intentional self-bite at move_ticks,
+    # [run_end..blink_end_pct] 3 Nokia collision blinks, [blink_end..hold_pct] solid game-over hold,
+    # [hold..fade_out_pct] fade-out & food restore, [fade_in..100%] fade-in initial 2-segment snake.
+    total_units = move_ticks + 22
     tick_pct = 100.0 / total_units
     run_end_pct = move_ticks * tick_pct
-    hold_pct = (move_ticks + 7) * tick_pct
-    fade_out_pct = (move_ticks + 11) * tick_pct
-    reset_swap_pct = (move_ticks + 12.5) * tick_pct
-    fade_in_pct = (move_ticks + 14.5) * tick_pct
+    blink_end_pct = (move_ticks + 6) * tick_pct
+    hold_pct = (move_ticks + 13) * tick_pct
+    fade_out_pct = (move_ticks + 16.5) * tick_pct
+    reset_swap_pct = (move_ticks + 18.0) * tick_pct
+    fade_in_pct = (move_ticks + 20.0) * tick_pct
     duration_ms = total_units * ms_per_tick
 
     eat_tick_map: dict[tuple[int, int], int] = {}
@@ -430,7 +476,7 @@ def render_svg(
             eat_events.append((k, st.eaten, food[st.eaten]))
 
     css: list[str] = [
-        f":root{{--cb:transparent;--cs:{theme['cs']};--ce:{theme['ce']};--eye:{theme['eye']};"
+        f":root{{--cb:transparent;--cs:{theme['cs']};--ko:{theme['ko']};--ce:{theme['ce']};--eye:{theme['eye']};"
         f"--c0:{theme['ce']};--c1:{theme['c1']};--c2:{theme['c2']};--c3:{theme['c3']};--c4:{theme['c4']}}}",
         f".c{{shape-rendering:crispEdges;fill:var(--ce);stroke-width:1px;stroke:var(--cb);width:12px;height:12px;"
         f"animation:none {duration_ms}ms linear infinite}}",
@@ -507,6 +553,52 @@ def render_svg(
     css.append(f".sb{{shape-rendering:crispEdges;animation:none {duration_ms}ms linear infinite}}")
     css.append(f".hrot{{animation:none {duration_ms}ms step-start infinite}}")
 
+    # Game-over collision flash (3 sharp Nokia blinks then solid hold at the bitten pose).
+    b0 = run_end_pct
+    b_span = blink_end_pct - b0
+    blink_kf = (
+        f"0%,{_format_pct(b0)}{{opacity:1}}"
+        f"{_format_pct(b0 + b_span * 0.12)},{_format_pct(b0 + b_span * 0.28)}{{opacity:0.18}}"
+        f"{_format_pct(b0 + b_span * 0.32)},{_format_pct(b0 + b_span * 0.48)}{{opacity:1}}"
+        f"{_format_pct(b0 + b_span * 0.52)},{_format_pct(b0 + b_span * 0.68)}{{opacity:0.18}}"
+        f"{_format_pct(b0 + b_span * 0.72)},{_format_pct(b0 + b_span * 0.88)}{{opacity:1}}"
+        f"{_format_pct(b0 + b_span * 0.90)},{_format_pct(b0 + b_span * 0.96)}{{opacity:0.18}}"
+        f"{_format_pct(blink_end_pct)},{_format_pct(hold_pct)}{{opacity:1}}"
+        f"{_format_pct(fade_out_pct)},100%{{opacity:1}}"
+    )
+    css.append(f"@keyframes goflash{{{blink_kf}}}.ko-flash{{animation:goflash {duration_ms}ms linear infinite}}")
+
+    # Head alert color and knocked-out X-eyes triggered right at exact bite_tick (b0 = run_end_pct).
+    b_pre = max(0.0, b0 - 0.02)
+    css.append(
+        f"@keyframes headko{{"
+        f"0%,{_format_pct(b_pre)}{{fill:var(--cs)}}"
+        f"{_format_pct(b0)},{_format_pct(fade_out_pct)}{{fill:var(--ko)}}"
+        f"{_format_pct(reset_swap_pct)},100%{{fill:var(--cs)}}"
+        f"}}.head-box{{fill:var(--cs);animation:headko {duration_ms}ms linear infinite}}"
+    )
+    css.append(
+        f"@keyframes eyesok{{"
+        f"0%,{_format_pct(b_pre)}{{opacity:1}}"
+        f"{_format_pct(b0)},{_format_pct(reset_swap_pct)}{{opacity:0}}"
+        f"{_format_pct(fade_in_pct)},100%{{opacity:1}}"
+        f"}}.eyes-ok{{opacity:1;animation:eyesok {duration_ms}ms linear infinite}}"
+    )
+    css.append(
+        f"@keyframes eyesko{{"
+        f"0%,{_format_pct(b_pre)}{{opacity:0}}"
+        f"{_format_pct(b0)},{_format_pct(hold_pct)}{{opacity:1}}"
+        f"{_format_pct(fade_out_pct)},100%{{opacity:0}}"
+        f"}}.eyes-ko{{opacity:0;animation:eyesko {duration_ms}ms linear infinite}}"
+    )
+    css.append(
+        f"@keyframes koburst{{"
+        f"0%,{_format_pct(max(0.0, b0 - 0.05))}{{opacity:0}}"
+        f"{_format_pct(b0)},{_format_pct(hold_pct)}{{opacity:1}}"
+        f"{_format_pct(fade_out_pct)},100%{{opacity:0}}"
+        f"}}.ko-burst{{opacity:0;animation:koburst {duration_ms}ms linear infinite}}"
+    )
+
     # Head eye rotation facing travel direction for the active move (k -> k+1)
     rot_kf: list[str] = []
     init_ang = _angle_for_dir(history[1].head_dir if len(history) > 1 else history[0].head_dir)
@@ -558,9 +650,21 @@ def render_svg(
         if seg_i == 0:
             inner = (
                 f'<g class="sb sb0" transform="translate(8,8)"><g class="hrot">'
-                f'<rect x="-7" y="-7" width="14" height="14" rx="2" ry="2"/>'
+                f'<rect class="head-box" x="-7" y="-7" width="14" height="14" rx="2" ry="2"/>'
+                f'<g class="eyes-ok">'
                 f'<rect x="2" y="-4.5" width="2.5" height="2.5" fill="var(--eye)"/>'
                 f'<rect x="2" y="2" width="2.5" height="2.5" fill="var(--eye)"/>'
+                f"</g>"
+                f'<g class="eyes-ko">'
+                f'<rect x="1.5" y="-5" width="1.5" height="1.5" fill="var(--eye)"/>'
+                f'<rect x="3.5" y="-3" width="1.5" height="1.5" fill="var(--eye)"/>'
+                f'<rect x="3.5" y="-5" width="1.5" height="1.5" fill="var(--eye)"/>'
+                f'<rect x="1.5" y="-3" width="1.5" height="1.5" fill="var(--eye)"/>'
+                f'<rect x="1.5" y="2" width="1.5" height="1.5" fill="var(--eye)"/>'
+                f'<rect x="3.5" y="4" width="1.5" height="1.5" fill="var(--eye)"/>'
+                f'<rect x="3.5" y="2" width="1.5" height="1.5" fill="var(--eye)"/>'
+                f'<rect x="1.5" y="4" width="1.5" height="1.5" fill="var(--eye)"/>'
+                f"</g>"
                 f"</g></g>"
             )
         else:
@@ -571,6 +675,21 @@ def render_svg(
                 f"</g>"
             )
         snake_elements.append(f'<g class="s s{seg_i}">{inner}</g>')
+
+    bx, by = history[-1].snake[0]
+    bpx, bpy = bx * cell, by * cell
+    ko_burst = (
+        f'<g class="ko-burst" transform="translate({bpx},{bpy})">'
+        f'<rect x="-2" y="-2" width="4" height="2" fill="var(--ko)"/>'
+        f'<rect x="-2" y="-2" width="2" height="4" fill="var(--ko)"/>'
+        f'<rect x="14" y="-2" width="4" height="2" fill="var(--ko)"/>'
+        f'<rect x="16" y="-2" width="2" height="4" fill="var(--ko)"/>'
+        f'<rect x="-2" y="16" width="4" height="2" fill="var(--ko)"/>'
+        f'<rect x="-2" y="14" width="2" height="4" fill="var(--ko)"/>'
+        f'<rect x="14" y="16" width="4" height="2" fill="var(--ko)"/>'
+        f'<rect x="16" y="14" width="2" height="4" fill="var(--ko)"/>'
+        f"</g>"
+    )
 
     frame = (
         f'<g data-sakura-bg="1">'
@@ -587,7 +706,7 @@ def render_svg(
         f"<style>{''.join(css)}</style>"
         f"{''.join(grid_rects)}"
         f"{''.join(bar_rects)}"
-        f'<g clip-path="url(#nokia-board)">{"".join(snake_elements)}</g>'
+        f'<g clip-path="url(#nokia-board)"><g class="ko-flash">{"".join(snake_elements)}</g>{ko_burst}</g>'
         f"</svg>"
     )
 
