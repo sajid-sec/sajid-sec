@@ -1,9 +1,9 @@
 {
-  "updated_utc": "2026-12-05 UTC",
+  "updated_utc": "2026-12-06 UTC",
   "targets": "ChainSentry/requirements.txt + Skewsentry/requirements.txt",
   "packages_scanned": 36,
-  "findings": 7,
+  "findings": 8,
   "high": 3,
-  "medium": 4,
-  "low": 29
+  "medium": 5,
+  "low": 28
 }
