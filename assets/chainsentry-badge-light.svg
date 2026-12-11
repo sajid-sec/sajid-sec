@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="76" viewBox="0 0 860 76" role="img" aria-label="ChainSentry scan: ChainSentry/requirements.txt + Skewsentry/requirements.txt: 36 package entries scanned, 8 flagged (3 high, 5 medium), 28 low, updated 2026-12-10 UTC">
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="76" viewBox="0 0 860 76" role="img" aria-label="ChainSentry scan: ChainSentry/requirements.txt + Skewsentry/requirements.txt: 36 package entries scanned, 8 flagged (3 high, 5 medium), 28 low, updated 2026-12-11 UTC">
   <rect width="860" height="76" rx="5" fill="#F0EDE5" stroke="#CFC9BD" stroke-width="1"/>
   <rect x="8" y="8" width="844" height="60" rx="4" fill="#E5E0D6" stroke="#CFC9BD" stroke-width="1"/>
   <rect x="8" y="8" width="4" height="60" fill="#A52D3A"/>
   <text x="26" y="33" fill="#171719" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700">ChainSentry scan: ChainSentry/requirements.txt + Skewsentry/requirements.txt</text>
-  <text x="836" y="33" text-anchor="end" fill="#171719" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">2026-12-10 UTC</text>
+  <text x="836" y="33" text-anchor="end" fill="#171719" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11">2026-12-11 UTC</text>
   <text x="26" y="54" fill="#64777A" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8">36 package entries scanned — 8 flagged (3 HIGH, 5 MEDIUM), 28 LOW · OSV.dev + Levenshtein + PyPI</text>
 </svg>
